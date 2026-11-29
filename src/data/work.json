@@ -762,10 +762,6 @@
         "cap": "“Dental services in Turkey”: a circular infographic over footage of Istanbul"
        },
        {
-        "img": "ew-onbrand",
-        "cap": "“Huge discounts on cosmetic procedures”: Arabic kinetic type in black and gold"
-       },
-       {
         "img": "ad-straumann",
         "cap": "Straumann implants at 50% off, €1,500 to €750 (Arabic, 9:16). The Straumann logo and implant render are the manufacturer's."
        }
@@ -3674,11 +3670,6 @@
    "video": true
   },
   "ew-mascot-en": {
-   "w": 720,
-   "h": 720,
-   "video": true
-  },
-  "ew-onbrand": {
    "w": 720,
    "h": 720,
    "video": true
