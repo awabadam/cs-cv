@@ -1,27 +1,54 @@
 ---
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
 import { asset, widthsFor } from "@/data/assets";
 
-/* A responsive WebP from src/assets. `priority` is for the one image that leads the page. */
+/* A responsive WebP from src/assets. `priority` is for the one image that leads the page. `narrow` is a
+   second picture a phone shows instead, for one whose text would be too small at the phone's width. */
 interface Props {
   src: string;
   alt: string;
   sizes: string;
   eager?: boolean;
   priority?: boolean;
+  narrow?: string;
   class?: string;
 }
 
-const { src, alt, sizes, eager = false, priority = false, class: className } = Astro.props;
+const { src, alt, sizes, eager = false, priority = false, narrow, class: className } = Astro.props;
 const img = asset(src);
+const small = narrow ? asset(narrow) : null;
+const phone = small && (await getImage({ src: small, widths: widthsFor(small.width), format: "webp" }));
 ---
 
-<Image
-  src={img}
-  alt={alt}
-  widths={widthsFor(img.width)}
-  sizes={sizes}
-  loading={eager || priority ? "eager" : "lazy"}
-  priority={priority}
-  class={className}
-/>
+{
+  phone ? (
+    <picture>
+      <source
+        media="(max-width: 639px)"
+        srcset={phone.srcSet.attribute}
+        sizes="100vw"
+        width={small.width}
+        height={small.height}
+      />
+      <Image
+        src={img}
+        alt={alt}
+        widths={widthsFor(img.width)}
+        sizes={sizes}
+        loading={eager || priority ? "eager" : "lazy"}
+        priority={priority}
+        class={className}
+      />
+    </picture>
+  ) : (
+    <Image
+      src={img}
+      alt={alt}
+      widths={widthsFor(img.width)}
+      sizes={sizes}
+      loading={eager || priority ? "eager" : "lazy"}
+      priority={priority}
+      class={className}
+    />
+  )
+}

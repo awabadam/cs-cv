@@ -1,4 +1,5 @@
 ---
+import Facts from "@/components/Facts.astro";
 import type { Project } from "@/data/work";
 import { localeOf, ui } from "@/i18n/ui";
 
@@ -15,9 +16,15 @@ const paletteNote = !sampled.length
   : sampled.length === p.palette.length
     ? tx.sampledAll
     : tx.sampledSome(sampled.map((c) => c.name || c.hex.toUpperCase()).join(tx.listSep));
+const facts = [
+  ...(p.disciplines.length ? [{ label: tx.scope, value: p.disciplines.join(tx.listSep) }] : []),
+  ...p.facts.map((f) => ({ label: f.k, value: f.v })),
+];
 ---
 
-<div class="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_340px] mt-14 sm:mt-20">
+<div
+  class="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]"
+>
   <div class="prose max-w-[68ch] space-y-4 text-[17px] leading-relaxed">
     {
       p.copy.map((c) => (
@@ -30,24 +37,7 @@ const paletteNote = !sampled.length
   </div>
 
   <aside class="text-sm space-y-6">
-    <dl class="grid grid-cols-[112px_minmax(0,1fr)] gap-x-4 gap-y-2">
-      {
-        p.disciplines.length > 0 && (
-          <>
-            <dt class="text-muted">{tx.scope}</dt>
-            <dd>{p.disciplines.join(tx.listSep)}</dd>
-          </>
-        )
-      }
-      {
-        p.facts.map((f) => (
-          <div class="contents">
-            <dt class="text-muted">{f.k}</dt>
-            <dd>{f.v}</dd>
-          </div>
-        ))
-      }
-    </dl>
+    <Facts items={facts} />
 
     {
       p.palette.length > 0 && (

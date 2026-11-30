@@ -1,7 +1,7 @@
 /*
  * Work-first and deliberately plain: one sans (Zalando Sans) at a single weight for almost
- * everything, DM Mono for numbers, monochrome tokens, and nothing between the visitor and
- * the images. Hierarchy comes from size, case and grey rather than bold. Arabic pages set
+ * everything, DM Mono for numbers, monochrome tokens (only the case-study diagrams add a few
+ * soft hues), and nothing between the visitor and the images. Hierarchy comes from size, case and grey rather than bold. Arabic pages set
  * their Arabic in IBM Plex Sans Arabic beside it.
  */
 
@@ -24,6 +24,14 @@
   --ease: cubic-bezier(0.16, 1, 0.3, 1);
   --quick: 0.45s;
   --slow: 1s;
+  /* The case-study diagrams' hues, each with one job in a figure; .diagram mixes them into
+     rules and washes against the page. */
+  --d-blue: #3b7be0;
+  --d-violet: #8462d6;
+  --d-green: #2a9a6c;
+  --d-amber: #cc8414;
+  --d-rose: #d6546b;
+  --d-wash: 11%;
 }
 
 /* Auto follows the system; the header switch can pin light or dark (html[data-theme]). */
@@ -34,6 +42,12 @@
     --muted: #8c8c93;
     --line: #232428;
     --panel: #141518;
+    --d-blue: #74a4f4;
+    --d-violet: #a98ff0;
+    --d-green: #56c497;
+    --d-amber: #e3ab4f;
+    --d-rose: #ee8295;
+    --d-wash: 17%;
   }
 }
 :root[data-theme="dark"] {
@@ -42,6 +56,12 @@
   --muted: #8c8c93;
   --line: #232428;
   --panel: #141518;
+  --d-blue: #74a4f4;
+  --d-violet: #a98ff0;
+  --d-green: #56c497;
+  --d-amber: #e3ab4f;
+  --d-rose: #ee8295;
+  --d-wash: 17%;
 }
 
 @theme inline {
@@ -549,9 +569,9 @@ html {
 .card:hover .card-img video {
   transform: scale(1.02);
 }
-/* The home page opens on a row of 3D loops, a screen high less the page edge above and below,
-   so the gap is the same on all four sides. Three upright loops share a laptop screen at close
-   to their own 9:16; a phone takes two, at 4:5 between them. */
+/* The home page opens on a row of three upright pictures (a brand, a product and a 3D loop), a
+   screen high less the page edge above and below, so the gap is the same on all four sides.
+   Three share a laptop screen at close to their own 9:16; a phone takes two, at 4:5 between them. */
 .hero-img {
   width: 100%;
   height: calc(100svh - 2 * var(--gutter));
@@ -560,12 +580,31 @@ html {
   display: flex;
   gap: var(--gap);
 }
-.loops > .card-img {
+.loops > * {
   flex: 1 1 0;
   min-width: 0;
+}
+.loops .card-img {
   aspect-ratio: auto;
 }
-@media (max-width: 640px) {
+/* Mixed tiles: each picture over its own caption, the pair a link to its project. The tiles share
+   two rows, so a caption that wraps takes the same room under each picture and the pictures stay level. */
+.loops:has(> a) {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr) auto;
+  row-gap: 0.75rem;
+}
+.loops > a {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+}
+.loops > a > .card-img {
+  min-height: 0;
+}
+@media (max-width: 639px) {
   .hero-img {
     height: auto;
     aspect-ratio: 4 / 5;
@@ -681,6 +720,11 @@ img.arriving.arrived {
   width: 100%;
   height: auto;
 }
+/* A picture with a second image for the phone (Pic.astro) lays out as its image alone, so the
+   image still fills its frame. */
+picture {
+  display: contents;
+}
 /* The cover runs the width of the window at its own ratio; past 82vh it crops rather than
    letterboxing. The viewer still shows the whole image. */
 .cover .zoom {
@@ -691,6 +735,21 @@ img.arriving.arrived {
 .cover .zoom video {
   height: 100%;
   object-fit: cover;
+}
+/* A system cover (one with a picture made for the phone) has words out to its edges, so where 82vh
+   would crop it, it narrows to fit instead. */
+.cover.whole figure {
+  max-width: calc(82vh * var(--ar));
+  margin-inline: auto;
+}
+/* A cover with a picture made for the phone takes that picture's shape there (Pic.astro). */
+@media (max-width: 639px) {
+  .cover .zoom {
+    aspect-ratio: var(--ar-narrow, var(--ar));
+  }
+  .cover.whole figure {
+    max-width: calc(82vh * var(--ar-narrow, var(--ar)));
+  }
 }
 /* Filter chips scroll sideways on a phone instead of wrapping into rows. */
 .chips {
@@ -795,6 +854,18 @@ img.arriving.arrived {
 }
 
 /* ── Case-study figures ── */
+.diagram {
+  --d-blue-line: color-mix(in srgb, var(--d-blue) 75%, var(--bg));
+  --d-blue-tint: color-mix(in srgb, var(--d-blue) var(--d-wash), var(--bg));
+  --d-violet-line: color-mix(in srgb, var(--d-violet) 75%, var(--bg));
+  --d-violet-tint: color-mix(in srgb, var(--d-violet) var(--d-wash), var(--bg));
+  --d-green-line: color-mix(in srgb, var(--d-green) 75%, var(--bg));
+  --d-green-tint: color-mix(in srgb, var(--d-green) var(--d-wash), var(--bg));
+  --d-amber-line: color-mix(in srgb, var(--d-amber) 75%, var(--bg));
+  --d-amber-tint: color-mix(in srgb, var(--d-amber) var(--d-wash), var(--bg));
+  --d-rose-line: color-mix(in srgb, var(--d-rose) 75%, var(--bg));
+  --d-rose-tint: color-mix(in srgb, var(--d-rose) var(--d-wash), var(--bg));
+}
 .diagram svg {
   width: 100%;
   height: auto;

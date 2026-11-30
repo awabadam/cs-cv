@@ -29,7 +29,10 @@ const projects = projectsFor(l);
 const workIndex = localized("/#work", l);
 const p = projects[at];
 const more = [1, 2, 3].map((n) => projects[(at + n) % projects.length]);
-const hasGallery = !!p.cover || p.sections.length > 0 || p.copy.length > 0;
+const hasGallery = !!p.cover || p.sections.length > 0;
+/* The project is introduced before its pictures: its copy and facts, or for the products told only as a case
+   study, the summary from its card. */
+const hasIntro = p.copy.length > 0 || hasGallery;
 
 const title = `${p.client} ${p.title}`;
 const description = plain(p.summary);
@@ -73,14 +76,20 @@ const share = cover && (await getImage({ src: asset(cover.src), width: Math.min(
     </div>
 
     {
-      hasGallery && (
-        <Gallery cover={p.cover} sections={p.sections}>
-          {p.copy.length > 0 && <ProjectText project={p} />}
-        </Gallery>
+      hasIntro && (
+        <div class="wrap pb-14 sm:pb-20">
+          {p.copy.length > 0 ? (
+            <ProjectText project={p} />
+          ) : (
+            <p class="prose max-w-[68ch] text-[19px] leading-relaxed" set:html={p.summary} />
+          )}
+        </div>
       )
     }
 
-    {p.study && <Writeup slug={p.id} study={p.study} first={!hasGallery} />}
+    {hasGallery && <Gallery cover={p.cover} sections={p.sections} />}
+
+    {p.study && <Writeup slug={p.id} study={p.study} first={!hasIntro} />}
 
     <nav class="wrap section" aria-label={tx.moreWork}>
       <div class="head flex items-baseline justify-between">

@@ -2,8 +2,8 @@
  *
  * work.json is generated from the design-portfolio knowledge base (projects, captions,
  * palettes, image sizes); its images live in public/work/<key>.webp, and motion pieces
- * add a clip at public/work/<key>.mp4. Two products that
- * exist only as written case studies (Vuedent, Saphire Intelligence) are added here,
+ * add a clip at public/work/<key>.mp4. Three products that exist only as written case studies
+ * (Vuedent, the call-coaching platform, the Saphire Dent patient app) are added here,
  * and every project with a long-form write-up in studies.ts carries it as `study`.
  * projectsFor(locale) gives the list with its text translated (src/i18n).
  */
@@ -11,11 +11,14 @@
 import data from "./work.json";
 import { caseStudies } from "./content";
 import { studies, type Study } from "./studies";
+import { narrowCovers as NARROW, systemCovers as SYSTEM } from "./covers";
 import { localize, t } from "@/i18n/data";
 import { localized, ui, type Locale } from "@/i18n/ui";
 
 export type Kind = "brand" | "web" | "product" | "campaign" | "3d" | "motion" | "print" | "photo";
-export type Img = { img: string; cap: string };
+/* narrow: the image a phone shows instead, for a cover whose wide frame would shrink its text away;
+   capNarrow: its caption, when that image shows less. */
+export type Img = { img: string; cap: string; narrow?: string; capNarrow?: string };
 export type Cell = Img | { stack: Img[] };
 export type Section = { title: string; note: string | null; rows: Cell[][] };
 export type Swatch = { hex: string; name?: string | null; source?: string };
@@ -45,7 +48,8 @@ export type Project = {
 const KINDS: Kind[] = ["brand", "web", "product", "campaign", "3d", "motion", "print", "photo"];
 
 /* Projects whose index card shows a composed cover (the brand assets arranged, untouched)
-   rather than a single work image. */
+   rather than a single work image. The sites and products from saphire-dent on had no Behance
+   cover; theirs are their own screens set out the same way. */
 const COVERED = [
   "ubuntu-taxi",
   "burger-chefs",
@@ -59,7 +63,20 @@ const COVERED = [
   "omega-implants",
   "campaign-system",
   "key-visuals",
+  "saphire-dent",
+  "awab-design",
+  "dentbazaar",
+  "vuedent",
+  "saphire-app",
+  "call-coaching",
 ];
+
+const systemCover = (id: string, l: Locale): Img => ({
+  img: `pagecover-${id}`,
+  narrow: `cover-${id}`,
+  cap: t(SYSTEM[id], l),
+  ...(NARROW[id] && { capNarrow: t(NARROW[id], l) }),
+});
 
 /* A motion piece is its poster frame (the webp) plus a clip beside it in public/work. */
 export const images: Record<string, { w: number; h: number; src: string; video?: string }> = {
@@ -69,10 +86,43 @@ export const images: Record<string, { w: number; h: number; src: string; video?:
       { w: v.w, h: v.h, src: `/work/${k}.webp`, video: "video" in v ? `/work/${k}.mp4` : undefined },
     ])
   ),
-  "cs-vuedent": { w: 2880, h: 1520, src: "/images/case-studies/vuedent.jpg" },
-  /* Card covers, the same arrangements as the Behance covers, cut to the card's 4:3. */
+  /* Vuedent: its public marketing page after the redesign; the study shows the one before. */
+  ...Object.fromEntries(
+    (
+      [
+        ["hero", 1035],
+        ["juggle", 1139],
+        ["dash", 1222],
+        ["built", 1333],
+        ["pricing", 1250],
+      ] as const
+    ).map(([k, h]) => [`cs-vd-${k}`, { w: 2000, h, src: `/images/case-studies/vuedent/${k}.webp` }])
+  ),
+  /* The call-coaching platform and the patient app: rebuilds of the screens with invented data. */
+  "cs-care-patient": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-patient.webp" },
+  "cs-home-ceo": { w: 2400, h: 1500, src: "/images/case-studies/call-coaching/home-ceo.webp" },
+  "cs-care-coach": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-coach.webp" },
+  "cs-care-leaderboard": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-leaderboard.webp" },
+  "cs-care-insights": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-insights.webp" },
+  "cs-home-rep": { w: 2400, h: 1050, src: "/images/case-studies/call-coaching/home-rep.webp" },
+  "cs-home-manager": { w: 2400, h: 1500, src: "/images/case-studies/call-coaching/home-manager.webp" },
+  "cs-care-patients": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-patients.webp" },
+  "cs-care-team": { w: 2160, h: 1350, src: "/images/case-studies/call-coaching/care-team.webp" },
+  ...Object.fromEntries(
+    ["welcome", "home", "estimate", "trip", "chat", "visits"].map((k) => [
+      `cs-app-${k}`,
+      { w: 816, h: 1770, src: `/images/case-studies/saphire-app/${k}.webp` },
+    ])
+  ),
+  "cs-app-lp-hero": { w: 2400, h: 1500, src: "/images/case-studies/saphire-app/lp-hero.webp" },
+  /* Card covers at the card's 4:3: the Behance covers recut, and for the products and sites, the parts of
+     each set out in order. */
   ...Object.fromEntries(
     COVERED.map((id) => [`cover-${id}`, { w: 1616, h: 1212, src: `/work/cover-${id}.webp` }])
+  ),
+  /* The same story, wide, opening each of those project pages. */
+  ...Object.fromEntries(
+    Object.keys(SYSTEM).map((id) => [`pagecover-${id}`, { w: 3168, h: 1440, src: `/work/pagecover-${id}.webp` }])
   ),
 };
 
@@ -84,7 +134,8 @@ function fromStudy(
   st: Record<string, Study>,
   slug: string,
   kind: Kind[],
-  cover: Img | null
+  cover: Img | null,
+  sections: Section[] = []
 ): Source {
   const s = st[slug];
   const card = caseStudies.find((c) => c.slug === slug)!;
@@ -102,25 +153,138 @@ function fromStudy(
     facts: [],
     link: s.url ? { href: s.url, label: s.url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "") } : null,
     cover,
-    sections: [],
+    sections,
   };
 }
 
 const THUMBS: Record<string, string> = Object.fromEntries(COVERED.map((id) => [id, `cover-${id}`]));
+
+/* The index opens on a mix of the work, each row a brand, a campaign, picture or loop, and a site or
+   product; everything else keeps the order of work.json. */
+const LEAD = [
+  "saphire-dent-identity",
+  "campaign-system",
+  "saphire-dent",
+  "yasmina-beauty",
+  "motion",
+  "vuedent",
+  "bespoke-clinics",
+  "photography",
+  "jouvence",
+  "saphire-app",
+  "omega-implants",
+  "key-visuals",
+  "esteexpert",
+  "call-coaching",
+  "omar-marketing",
+  "awab-design",
+  "dentbazaar",
+];
 
 /* Every project in index order, its text in one language. */
 function ordered(l: Locale): Source[] {
   const st = localize(studies, l);
   const list = [...localize(data.projects as unknown as Source[], l)];
   const products = [
-    fromStudy(l, st, "vuedent", ["product", "web"], {
-      img: "cs-vuedent",
-      cap: t('<a href="https://vuedent.com">vuedent.com</a> — the product homepage', l),
-    }),
-    fromStudy(l, st, "saphire-intelligence", ["product"], null),
+    fromStudy(
+      l,
+      st,
+      "vuedent",
+      ["product", "web"],
+      systemCover("vuedent", l),
+      [
+        {
+          title: t("The marketing site, redesigned", l),
+          note: t("The public marketing page only; the app behind the login holds patient records and stays private.", l),
+          rows: [
+            [{ img: "cs-vd-hero", cap: t('<a href="https://vuedent.com">vuedent.com</a> after the redesign: light, rounded, clinical blue', l) }],
+            [
+              { img: "cs-vd-juggle", cap: t("What a solo dentist juggles, gathered in one place", l) },
+              { img: "cs-vd-dash", cap: t("The dashboard on the homepage: the day’s schedule at a glance", l) },
+            ],
+            [
+              { img: "cs-vd-built", cap: t("Built for the practice, starting with the solo dentist", l) },
+              { img: "cs-vd-pricing", cap: t("Two plans and a custom one, priced in the open", l) },
+            ],
+          ],
+        },
+      ]
+    ),
+    fromStudy(
+      l,
+      st,
+      "saphire-app",
+      ["product", "web"],
+      systemCover("saphire-app", l),
+      [
+        {
+          title: t("The screens", l),
+          note: t("Rebuilt in HTML from the app's design with an invented patient, not captured from a phone.", l),
+          rows: [
+            [
+              { img: "cs-app-welcome", cap: t("Welcome", l) },
+              { img: "cs-app-home", cap: t("The journey, a quarter done", l) },
+              { img: "cs-app-estimate", cap: t("The estimate against the cost at home", l) },
+            ],
+            [
+              { img: "cs-app-trip", cap: t("The trip, with hotel and transfer", l) },
+              { img: "cs-app-chat", cap: t("The assistant, its replies ending in next steps", l) },
+              { img: "cs-app-visits", cap: t("Visits and calls", l) },
+            ],
+            [{ img: "cs-app-lp-hero", cap: t("The launch page the app is downloaded from", l) }],
+          ],
+        },
+      ]
+    ),
+    fromStudy(
+      l,
+      st,
+      "call-coaching",
+      ["product"],
+      systemCover("call-coaching", l),
+      [
+        {
+          title: t("The screens", l),
+          note: t("Rebuilt in HTML with invented patients and staff; the clinic's real calls stay private.", l),
+          rows: [
+            [{ img: "cs-care-patient", cap: t("One patient's file, built from every call and message", l) }],
+            [
+              { img: "cs-home-rep", cap: t("A coordinator's Home: who to call back, and one line to try on the next call", l) },
+              { img: "cs-home-manager", cap: t("A manager's Home: one work list, each patient once, every reason as a tag", l) },
+            ],
+            [
+              { img: "cs-home-ceo", cap: t("The CEO's Home: the week against the last, and an Ask bar", l) },
+              { img: "cs-care-coach", cap: t("A coordinator's coaching: what to work on, better phrasing, what they do well", l) },
+            ],
+            [
+              { img: "cs-care-leaderboard", cap: t("The leaderboard holds back anyone with too few calls to rank", l) },
+              { img: "cs-care-insights", cap: t("What patients ask for, and what holds them back", l) },
+            ],
+            [
+              { img: "cs-care-patients", cap: t("Patients: one row per person rather than per call", l) },
+              { img: "cs-care-team", cap: t("The team: calls, handling score and high-risk conversations for each coordinator", l) },
+            ],
+          ],
+        },
+      ]
+    ),
   ];
-  list.splice(list.findIndex((p) => p.id === "awab-design") + 1, 0, ...products);
-  return list.map((p) => ({ ...p, study: st[p.id] }));
+  /* A site from work.json opens on its system cover; the screenshot that was its cover leads the
+     gallery instead, in the section about the site. */
+  const site = (p: Source): Source => {
+    if (!(p.id in SYSTEM) || !p.cover) return p;
+    const lead = [p.cover];
+    const title = t("The Site", l);
+    const sections =
+      p.sections[0]?.title === title
+        ? [{ ...p.sections[0], rows: [lead, ...p.sections[0].rows] }, ...p.sections.slice(1)]
+        : [{ title, note: null, rows: [lead] }, ...p.sections];
+    return { ...p, cover: systemCover(p.id, l), sections };
+  };
+  const rank = (id: string) => (LEAD.includes(id) ? LEAD.indexOf(id) : LEAD.length);
+  return [...products, ...list.map(site)]
+    .sort((a, b) => rank(a.id) - rank(b.id))
+    .map((p) => ({ ...p, study: st[p.id] }));
 }
 
 const NUM = Object.fromEntries(ordered("en").map((p, i) => [p.id, String(i + 1).padStart(2, "0")]));

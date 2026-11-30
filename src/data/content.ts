@@ -7,7 +7,7 @@ export const experience = [
     location: "Istanbul, Turkiye",
     period: "2025 – Present",
     description:
-      "Sole builder of the clinic's digital ecosystem — five production systems around one dental tourism practice. The flagship platform runs in nine languages with a custom CMS, an AI chatbot, and Odoo CRM integration, self-hosted on Docker with blue-green deploys.",
+      "Designed and built, alone, what the clinic's ads lead to: the site in ten languages, a landing page for each campaign, the lead pipeline into its Odoo CRM, a chat assistant with a human handover, and a patient app. Self-hosted on Docker with blue-green deploys.",
   },
   {
     role: "Full-Stack Developer & Designer",
@@ -15,7 +15,7 @@ export const experience = [
     location: "Istanbul, Turkiye",
     period: "2024 – Present",
     description:
-      "End-to-end delivery for clinics, agencies, and small businesses: strategy, brand, interface, code, deployment. Jouvence, EsteExpert, Omar Marketing, Prestij Emlak — solo, on fixed deadlines, most of them Arabic-first.",
+      "Brands, sites and products for clinics, agencies and small businesses, from the first question to the server they run on. Vuedent, my own practice software for dentists; sites for Jouvence, EsteExpert, Omar Marketing and Prestij Emlak. Solo, on fixed deadlines, most of them with Arabic.",
   },
   {
     role: "Lead Graphic Designer & Media Team Lead",
@@ -62,16 +62,18 @@ export const experience = [
 export const expertise = {
   design: [
     "Brand Identity Systems",
-    "Editorial & Publication Design",
     "Typography & Type Setting",
-    "UI/UX & Digital Product Design",
-    "Motion Graphics & Animation",
-    "Art Direction & Photography",
+    "Editorial & Publication Design",
     "Packaging & Print Production",
+    "Motion Graphics & Animation",
+    "3D Modelling & Rendering",
+    "Art Direction & Photography",
+    "UI/UX & Digital Product Design",
+    "UX Audits & Design Systems",
   ],
   technical: [
     "Next.js, React & TypeScript",
-    "Tailwind CSS & Design Systems",
+    "Tailwind CSS",
     "Three.js & WebGL",
     "PostgreSQL, Prisma & Drizzle",
     "Expo & React Native",
@@ -87,47 +89,57 @@ export const expertise = {
 export const caseStudies = [
   {
     slug: "saphire-dent",
-    number: "I",
-    headline: "One Clinic, Five Products, One Builder",
+    number: "IV",
+    headline: "From the Logo to the Lead",
     subtitle: "Saphire Dent & Estetik World",
     description:
-      "Five years as the designer, then the developer, for two dental tourism brands. Logos and identity first; then a website, an admin platform, a patient app, a portal, and a call-intelligence system — all shipped solo.",
-    category: "Brand, Web & Product",
+      "Five years as the designer, then the developer, for two dental tourism brands. Logos and identity first; then the site in ten languages, a landing-page system designed with the owner, and the lead pipeline behind them, all built solo.",
+    category: "Web Product & Brand",
     year: "2020 – Present",
   },
   {
-    slug: "saphire-intelligence",
-    number: "II",
-    headline: "Teaching a Clinic to Hear Itself",
-    subtitle: "Saphire Intelligence",
+    slug: "saphire-app",
+    number: "III",
+    headline: "A Clinic in the Patient's Pocket",
+    subtitle: "Saphire Dent Patient App",
     description:
-      "Sales calls and WhatsApp threads pass through transcription, translation, and analysis, then come back as coaching notes in the margin of the exact conversation turn they belong to.",
-    category: "AI Product Engineering",
+      "A patient app for dental tourism: concerns, medical details and photos become a free estimate, then a planned trip, with an assistant one tap away and a launch page to download it from.",
+    category: "Mobile Product Design",
+    year: "2026",
+  },
+  {
+    slug: "call-coaching",
+    number: "I",
+    headline: "Teaching a Clinic to Hear Itself",
+    subtitle: "Call Coaching Platform",
+    description:
+      "An internal product that turns a clinic’s sales calls into coaching under the exact turn it is about. Audited against Nielsen’s heuristics, then rebuilt around jobs: a home for each role, a call page in reading order, and colours that each mean one thing.",
+    category: "Product Design · AI",
     year: "2026",
   },
   {
     slug: "vuedent",
-    number: "III",
-    headline: "A Practice Management System, Built Solo",
+    number: "II",
+    headline: "Calm Software for a Dentist With No Time",
     subtitle: "Vuedent",
     description:
-      "Multi-tenant dental practice software: patient records, tooth-region image tagging, scheduling, encryption at rest, and an audit trail for every view of a record.",
-    category: "Product & SaaS",
+      "My own practice software for the solo dentist. A sidebar reorganised around the jobs of a day, a workbench where the chart and the X-ray share one screen, and a redesign from enterprise-cold to calm.",
+    category: "Product Design · SaaS",
     year: "2025 – 2026",
   },
   {
     slug: "jouvence",
-    number: "IV",
-    headline: "Luxury Aesthetics, Translated to Screen",
+    number: "VI",
+    headline: "A Luxury Clinic, and the Page Its Ads Land On",
     subtitle: "Jouvence Medical Aesthetic",
     description:
-      "A premium medical aesthetics clinic needed a website matching the exclusivity of its service. Trilingual with RTL Arabic, motion-led, built with Next.js — luxury minimalism for an international clientele.",
+      "A site in French, English and Arabic for a premium aesthetics clinic in Istanbul, black and gold with motion. Then the page its ads land on: the link names the treatment, the form asks two questions, and every enquiry opens in WhatsApp.",
     category: "Web Design & Development",
     year: "2025 – 2026",
   },
   {
     slug: "omar-marketing",
-    number: "V",
+    number: "VIII",
     headline: "A Media Buyer Makes His Own Case",
     subtitle: "Omar Marketing",
     description:
@@ -137,12 +149,12 @@ export const caseStudies = [
   },
   {
     slug: "awab-design",
-    number: "VI",
-    headline: "Designing the Designer's Own Platform",
+    number: "V",
+    headline: "A Studio Site That Sells One Thing",
     subtitle: "awab.design",
     description:
-      "My own studio platform: four locales with RTL Arabic, an interactive quote builder, an admin panel, a journal, and nine documented projects. The hardest client is yourself.",
-    category: "Portfolio & Platform",
+      "My own studio, selling websites to clinics. A free website check that scores a clinic's site and names three fixes, a 30-day playbook, prices in the open, and a chat assistant, in four languages with RTL Arabic.",
+    category: "Web Product Design",
     year: "2024 – Present",
   },
 ];

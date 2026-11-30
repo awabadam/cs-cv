@@ -87,8 +87,8 @@ export const ui: Record<Locale, Strings> = {
     name: "Awab Elkhalil",
     role: "Designer & Developer",
     description:
-      "Work and CV of Awab Elkhalil — brand identity, campaigns, websites and products, designed and built end to end. Based in Istanbul.",
-    share: "Brand identity, campaigns, websites and products — designed and built end to end.",
+      "Work and CV of Awab Elkhalil — brand identity, campaigns, websites and products, designed and built end to end. Based in Istanbul.",
+    share: "Brand identity, campaigns, websites and products — designed and built end to end.",
     nav: { work: "Work", about: "About", experience: "Experience", skills: "Skills", contact: "Contact" },
     sections: "Sections",
     language: "Language",
@@ -96,7 +96,7 @@ export const ui: Record<Locale, Strings> = {
       title: "I design it, then I build it.",
       muted: "Brand, interface, code — end to end.",
       intro:
-        "Designer and developer in Istanbul. A decade of graphic design, five years building two brands from the ground up, and a practice that now runs the whole distance — brand, interface, code, and the server it ships to. Mostly multilingual, mostly Arabic first.",
+        "Designer and developer in Istanbul. A decade of graphic design — identities, campaigns, print, motion, 3D and photography — five years building two brands from the ground up, and now websites and products too, which I design and build myself, down to the server they run on. Mostly multilingual, mostly with Arabic.",
     },
     about: {
       title: "I am a digital artisan.",
@@ -110,7 +110,7 @@ export const ui: Record<Locale, Strings> = {
         {
           place: "Istanbul",
           years: "2020 – Present",
-          text: "Two brands for a dental company, from logo to social to web, and the team to run them. Then the software: a platform in nine languages, a patient app, an AI that reviews sales calls.",
+          text: "Two brands for a dental company, from logo to social to web, and the team to run them. Then the products: their site in ten languages and a patient app, and Vuedent, practice software of my own.",
         },
       ],
     },
@@ -171,8 +171,8 @@ export const ui: Record<Locale, Strings> = {
     name: "أواب الخليل",
     role: "مصمم ومطوّر",
     description:
-      "أعمال أواب الخليل وسيرته الذاتية — هويات بصرية وحملات ومواقع ومنتجات، صممها وبناها من البداية إلى النهاية. مقيم في إسطنبول.",
-    share: "هويات بصرية وحملات ومواقع ومنتجات — صممها وبناها من البداية إلى النهاية.",
+      "أعمال أواب الخليل وسيرته الذاتية — هويات بصرية وحملات ومواقع ومنتجات، صممها وبناها من البداية إلى النهاية. مقيم في إسطنبول.",
+    share: "هويات بصرية وحملات ومواقع ومنتجات — صممها وبناها من البداية إلى النهاية.",
     nav: { work: "الأعمال", about: "نبذة", experience: "الخبرات", skills: "المهارات", contact: "تواصل" },
     sections: "الأقسام",
     language: "اللغة",
@@ -180,7 +180,7 @@ export const ui: Record<Locale, Strings> = {
       title: "أصممه، ثم أبنيه.",
       muted: "الهوية، والواجهة، والكود — من البداية إلى النهاية.",
       intro:
-        "مصمم ومطوّر في إسطنبول. عشر سنوات في التصميم الجرافيكي، وخمس سنوات في بناء علامتين تجاريتين من الصفر، وممارسة تغطي اليوم المسافة كلها — الهوية، والواجهة، والكود، والخادم الذي يُنشر عليه. أغلب أعمالي متعددة اللغات، وأغلبها بالعربية أولًا.",
+        "مصمم ومطوّر في إسطنبول. عشر سنوات في التصميم الجرافيكي — هويات بصرية وحملات ومطبوعات وموشن وتصميم ثلاثي الأبعاد وتصوير فوتوغرافي — وخمس سنوات في بناء علامتين تجاريتين من الصفر، واليوم المواقع والمنتجات أيضًا، أصممها وأبنيها بنفسي حتى الخادم الذي تعمل عليه. أغلب أعمالي متعددة اللغات، وأغلبها بالعربية أيضًا.",
     },
     about: {
       title: "أنا حِرفي رقمي.",
@@ -194,7 +194,7 @@ export const ui: Record<Locale, Strings> = {
         {
           place: "إسطنبول",
           years: "2020 – حتى الآن",
-          text: "علامتان تجاريتان لشركة طب أسنان، من الشعار إلى التواصل الاجتماعي والويب، وفريق يديرهما. ثم البرمجيات: منصة بتسع لغات، وتطبيق للمرضى، وذكاء اصطناعي يراجع مكالمات المبيعات.",
+          text: "علامتان تجاريتان لشركة طب أسنان، من الشعار إلى التواصل الاجتماعي والويب، وفريق يديرهما. ثم المنتجات: موقعهما بعشر لغات وتطبيق للمرضى، وVuedent، برنامج عيادات من صنعي.",
         },
       ],
     },
@@ -255,8 +255,8 @@ export const ui: Record<Locale, Strings> = {
     name: "Awab Elkhalil",
     role: "Tasarımcı ve Geliştirici",
     description:
-      "Awab Elkhalil'in işleri ve özgeçmişi — marka kimliği, kampanyalar, web siteleri ve ürünler; uçtan uca tasarlandı ve geliştirildi. İstanbul'da.",
-    share: "Marka kimliği, kampanyalar, web siteleri ve ürünler — uçtan uca tasarlandı ve geliştirildi.",
+      "Awab Elkhalil'in işleri ve özgeçmişi — marka kimliği, kampanyalar, web siteleri ve ürünler; uçtan uca tasarlandı ve geliştirildi. İstanbul'da.",
+    share: "Marka kimliği, kampanyalar, web siteleri ve ürünler — uçtan uca tasarlandı ve geliştirildi.",
     nav: { work: "İşler", about: "Hakkımda", experience: "Deneyim", skills: "Yetkinlikler", contact: "İletişim" },
     sections: "Bölümler",
     language: "Dil",
@@ -264,7 +264,7 @@ export const ui: Record<Locale, Strings> = {
       title: "Önce tasarlarım, sonra geliştiririm.",
       muted: "Marka, arayüz, kod — uçtan uca.",
       intro:
-        "İstanbul'da tasarımcı ve geliştirici. On yıllık grafik tasarım, iki markayı sıfırdan kurmaya geçen beş yıl ve artık yolun tamamını kapsayan bir pratik — marka, arayüz, kod ve yayına alındığı sunucu. İşlerimin çoğu çok dilli, çoğu önce Arapça.",
+        "İstanbul'da tasarımcı ve geliştirici. On yıllık grafik tasarım — kimlikler, kampanyalar, basılı işler, hareketli grafik, 3D ve fotoğraf — iki markayı sıfırdan kurmaya geçen beş yıl ve artık web siteleri ve ürünler de; hepsini kendim tasarlayıp geliştiriyorum, çalıştıkları sunucuya kadar. İşlerimin çoğu çok dilli, çoğunda Arapça da var.",
     },
     about: {
       title: "Dijital bir zanaatkârım.",
@@ -278,7 +278,7 @@ export const ui: Record<Locale, Strings> = {
         {
           place: "İstanbul",
           years: "2020 – Günümüz",
-          text: "Bir diş kliniği şirketi için iki marka, logodan sosyal medyaya ve web'e, bir de onları yürüten ekip. Sonra yazılım: dokuz dilli bir platform, bir hasta uygulaması, satış görüşmelerini inceleyen bir yapay zekâ.",
+          text: "Bir diş kliniği şirketi için iki marka, logodan sosyal medyaya ve web'e, bir de onları yürüten ekip. Sonra ürünler: on dilli siteleri ve bir hasta uygulaması, bir de kendi klinik yazılımım Vuedent.",
         },
       ],
     },

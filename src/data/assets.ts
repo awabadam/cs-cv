@@ -1,7 +1,7 @@
 import type { ImageMetadata } from "astro";
 
 /* Every picture in src/assets, by the path the data uses for it ("/work/<key>.webp",
-   "/images/case-studies/vuedent.jpg"). Astro resizes them at build time; only the
+   "/images/case-studies/vuedent/hero.webp"). Astro resizes them at build time; only the
    sizes a page asks for are written out. */
 const files = import.meta.glob<{ default: ImageMetadata }>("../assets/**/*.{webp,jpg,png}", {
   eager: true,

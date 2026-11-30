@@ -165,33 +165,33 @@
    "id": "saphire-dent",
    "client": "Saphire Dent",
    "title": "Main Site",
-   "year": "2025",
+   "year": "2025–2026",
    "sector": "Istanbul · Clinic main site",
    "disciplines": [
-    "Figma → Next.js",
-    "9 languages"
+    "Landing-page system",
+    "10 languages"
    ],
    "kind": [
     "web"
    ],
    "palette": [
     {
-     "hex": "#998A63",
-     "name": "Muted gold",
-     "source": "sampled"
+     "hex": "#C8A55C",
+     "name": "Gold",
+     "source": "copy"
     },
     {
-     "hex": "#28232A",
-     "name": "Charcoal",
-     "source": "sampled"
+     "hex": "#1C1917",
+     "name": "Stone",
+     "source": "copy"
     },
     {
-     "hex": "#FDFEFE",
-     "name": "White",
-     "source": "sampled"
+     "hex": "#F5F5F7",
+     "name": "Light grey",
+     "source": "copy"
     }
    ],
-   "summary": "The clinic's main site, designed in Figma and carried through build and deployment in nine languages, RTL Arabic included.",
+   "summary": "The clinic's main site and its landing-page system, designed and built in ten languages, RTL Arabic and Persian included, with the lead pipeline behind them.",
    "copy": [
     {
      "lead": "The brief.",
@@ -199,7 +199,7 @@
     },
     {
      "lead": "What I did.",
-     "text": "Designed the site in Figma and carried it through build and deployment. A dark-editorial system with a gold accent, content-driven across nine languages, with right-to-left Arabic treated as a first-class layout rather than a mirror."
+     "text": "Designed and built the site in ten languages, Arabic and Persian right-to-left: white and stone sections with a gold accent, a custom CMS, and a lead pipeline into the clinic's CRM. Then the landing pages, rebuilt in October 2026 as one system of eight sections agreed with the owner, with the first form field on the first phone screen."
     },
     {
      "lead": "Where it sits.",
@@ -208,12 +208,12 @@
    ],
    "facts": [
     {
-     "k": "Scope",
-     "v": "Design · Build · Deployment"
+     "k": "Contribution",
+     "v": "Product design · Build · Deployment"
     },
     {
      "k": "Stack",
-     "v": "Figma → Next.js · 8 locales"
+     "v": "Next.js · PostgreSQL · 10 locales"
     }
    ],
    "link": {
@@ -222,37 +222,21 @@
    },
    "cover": {
     "img": "site-saphiredent",
-    "cap": "<a href=\"https://saphiredent.com\">saphiredent.com</a> — the clinic's main site, live and content-driven in nine languages."
+    "cap": "<a href=\"https://saphiredent.com\">saphiredent.com</a> — the clinic's main site, live in ten languages."
    },
    "sections": [
     {
-     "title": "Implant Landing Page, Section by Section",
-     "note": "A dental-implant discount landing page, designed as a 15-section conversion path: hero promise, credibility, treatment detail, social proof, then a single low-friction form. Built for the campaign system in <a href=\"#campaign-system\">chapter 06</a>, so the page picks up exactly where the ad leaves off.",
+     "title": "Landing Pages, One System",
+     "note": "Every campaign lands on its own page, built from the same eight sections in the same order: the offer and the form, credentials, proof, options and prices, how it works, the team, questions, a last call. The first field sits on the first phone screen. Built for the campaign system in <a href=\"#campaign-system\">chapter 06</a>, so the page picks up where the ad leaves off. Patient photos are blurred here.",
      "rows": [
       [
        {
-        "img": "lp-implant-01",
-        "cap": "Hero + offer"
+        "img": "site-saphiredent-lp-mob",
+        "cap": "The All-on-4 page on a phone: the offer, the price and the form on the first screen"
        },
        {
-        "img": "lp-implant-12",
-        "cap": "Conversion — form & handoff"
-       }
-      ]
-     ]
-    },
-    {
-     "title": "Mobile First, In Hand",
-     "note": "The landing page was designed at phone width first and only then opened out, because that is where the traffic arrives: paid social, one thumb, a few seconds of patience. Every section resolves to a single decision and a single button.",
-     "rows": [
-      [
-       {
-        "img": "lp-mobile1",
-        "cap": "Hero, trust row and the first call to action"
-       },
-       {
-        "img": "lp-mobile3",
-        "cap": "Offer block and the booking form at the end of the scroll"
+        "img": "site-saphiredent-lp-steps",
+        "cap": "How it works, in four steps, from a photo sent from home to the final fitting"
        }
       ]
      ]
@@ -1252,8 +1236,9 @@
    "year": "2025–2026",
    "sector": "Istanbul · Hair, dental & aesthetics",
    "disciplines": [
-    "Premium brand-led site",
-    "EN / AR / FR"
+    "Brand-led site",
+    "Ad landing page",
+    "FR / EN / AR"
    ],
    "kind": [
     "web"
@@ -1270,29 +1255,29 @@
      "source": "sampled"
     }
    ],
-   "summary": "A brand-led, mobile-first site in three languages for a premium aesthetic clinic, with GSAP and Lenis motion.",
+   "summary": "A brand-led site in three languages for a premium aesthetic clinic in Istanbul, and the page its ads land on: two questions, then WhatsApp.",
    "copy": [
     {
      "lead": "The brief.",
-     "text": "A premium aesthetic clinic that needed to look chosen rather than shopped for. The design had to carry a price point without ever saying it."
+     "text": "A premium aesthetic clinic that needed to look chosen rather than shopped for, by patients deciding from another country. The design had to carry a price point without ever saying it."
     },
     {
      "lead": "What I did.",
-     "text": "A brand-led, mobile-first site in three languages, with motion treated as part of the design rather than decoration: GSAP for the sequencing, Lenis for the scroll."
+     "text": "A brand-led, mobile-first site in three languages, with motion treated as part of the design: GSAP for the sequencing, Lenis for the scroll. Then the page the clinic’s ads land on, where the link already names the treatment and the form asks only for a name and a WhatsApp number."
     },
     {
      "lead": "The run.",
-     "text": "The longest single-site engagement in this portfolio — March 2025 to May 2026, design through deployment and then through every round of content the clinic sent."
+     "text": "March 2025 to October 2026, in four rounds: the build, a redesign a year later, a motion pass, and the ad page."
     }
    ],
    "facts": [
     {
-     "k": "Scope",
-     "v": "Brand-led design · Build · Motion"
+     "k": "Contribution",
+     "v": "Design · Build · Motion · Lead capture"
     },
     {
      "k": "Stack",
-     "v": "Figma · Next.js · GSAP + Lenis"
+     "v": "Next.js · GSAP + Lenis"
     },
     {
      "k": "Typefaces",
@@ -1305,18 +1290,62 @@
    },
    "cover": {
     "img": "site-jouvence",
-    "cap": "<a href=\"https://www.jouvencetr.com/en\">jouvencetr.com</a> — premium, brand-led, EN / AR / FR."
+    "cap": "<a href=\"https://www.jouvencetr.com/en\">jouvencetr.com</a> — black, gold and one call to action, in French, English and Arabic."
    },
-   "sections": []
+   "sections": [
+    {
+     "title": "The Site",
+     "note": "Black and white with gold, light weights, and a serif italic for one word in each heading. The dark sections carry the brand; the light ones carry the detail.",
+     "rows": [
+      [
+       {
+        "img": "site-jouvence-services",
+        "cap": "Three specialities: dental, hair and the VIP experience"
+       },
+       {
+        "img": "site-jouvence-dental",
+        "cap": "Dental services, in one of the light sections"
+       }
+      ],
+      [
+       {
+        "img": "site-jouvence-mob-hero",
+        "cap": "The hero on a phone, with one call to action"
+       },
+       {
+        "img": "site-jouvence-ar-hero",
+        "cap": "The home page in Arabic, mirrored"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "The Ad Page",
+     "note": "One page for the clinic’s Meta ads, in three languages. The ad link names the treatment, so the headline, the offer and the form follow it, and every enquiry ends in WhatsApp. The page is kept out of search.",
+     "rows": [
+      [
+       {
+        "img": "site-jouvence-lp-mob",
+        "cap": "The implants page on a phone: the form starts on the first screen"
+       },
+       {
+        "img": "site-jouvence-lp-fr",
+        "cap": "In French, with no treatment in the link: three questions, the picker first"
+       }
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "esteexpert",
    "client": "EsteExpert",
    "title": "Clinic Site",
-   "year": "2025",
+   "year": "2026",
    "sector": "Istanbul · Multi-specialty medical clinic",
    "disciplines": [
     "Lead generation",
+    "Graft calculator",
     "EN / AR / TR / FR"
    ],
    "kind": [
@@ -1339,7 +1368,7 @@
      "source": "sampled"
     }
    ],
-   "summary": "Booking-focused clinic site in four locales, with doctor profiles and an interactive graft calculator for hair restoration.",
+   "summary": "A clinic site in four languages that sorts thirty services behind six cards, sends every enquiry through one form, and adds a hair-graft calculator.",
    "copy": [
     {
      "lead": "The brief.",
@@ -1347,25 +1376,25 @@
     },
     {
      "lead": "What I did.",
-     "text": "Booking-focused UX across every treatment line: doctor profiles carrying the credibility, and an interactive graft calculator on the hair-restoration path that turns an anxious question into a number the patient can act on. Four locales, Arabic included."
+     "text": "Thirty services sorted behind six cards, with duplicate pages merged and redirected; one inquiry form where the service list follows the category; and a graft calculator for the hair-restoration path that turns an anxious question into a range. Four languages, Arabic included."
     },
     {
-     "lead": "The result.",
-     "text": "The page does the qualifying, so the enquiry that arrives is already specific."
+     "lead": "The aim.",
+     "text": "The page does the qualifying, so the enquiry that arrives already names a treatment."
     }
    ],
    "facts": [
     {
-     "k": "Scope",
+     "k": "Contribution",
      "v": "UX · Design · Build"
     },
     {
      "k": "Built",
-     "v": "Graft calculator · doctor trust profiles"
+     "v": "Category navigation · inquiry form · graft calculator"
     },
     {
      "k": "Typefaces",
-     "v": "Fraunces · Geist"
+     "v": "Fraunces · Geist · Tajawal"
     }
    ],
    "link": {
@@ -1374,9 +1403,38 @@
    },
    "cover": {
     "img": "site-esteexpert",
-    "cap": "<a href=\"https://esteexpert.clinic\">esteexpert.clinic</a> — lead generation across the clinic's treatment lines, four locales."
+    "cap": "<a href=\"https://esteexpert.clinic\">esteexpert.clinic</a> — treatments, cosmetic care and check-ups, in four languages."
    },
-   "sections": []
+   "sections": [
+    {
+     "title": "The Calculator",
+     "note": "Built in all four languages and not yet linked from the site. The pattern and the hair type give a range of grafts; above 4,500 it says two sessions are likely.",
+     "rows": [
+      [
+       {
+        "img": "site-esteexpert-calc-ar",
+        "cap": "In Arabic, mirrored: the stages run right to left"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "On a Phone",
+     "note": null,
+     "rows": [
+      [
+       {
+        "img": "site-esteexpert-mob-hero",
+        "cap": "The hero: what the clinic offers, and two ways forward"
+       },
+       {
+        "img": "site-esteexpert-mob-inquiry",
+        "cap": "The inquiry form: category, then the service"
+       }
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "omar-marketing",
@@ -1428,7 +1486,7 @@
    ],
    "facts": [
     {
-     "k": "Scope",
+     "k": "Contribution",
      "v": "Identity · Web design · Build"
     },
     {
@@ -1491,22 +1549,22 @@
    ],
    "palette": [
     {
-     "hex": "#1D2538",
-     "name": "Navy",
-     "source": "sampled"
+     "hex": "#F7F7F7",
+     "name": "Paper",
+     "source": "copy"
     },
     {
-     "hex": "#3B4A6A",
-     "name": "Slate",
-     "source": "sampled"
+     "hex": "#000000",
+     "name": "Black",
+     "source": "copy"
     },
     {
-     "hex": "#FDFFFF",
-     "name": "White",
-     "source": "sampled"
+     "hex": "#0099FF",
+     "name": "Link blue",
+     "source": "copy"
     }
    ],
-   "summary": "Own four-locale studio site for clinics, with RTL Arabic, light and dark themes and a free website check; built and run solo.",
+   "summary": "My own four-locale studio site for clinics, with a free website check that scores a clinic’s site and names the three fixes that matter most; built and run solo.",
    "copy": [
     {
      "lead": "The brief.",
@@ -1514,7 +1572,7 @@
     },
     {
      "lead": "What I did.",
-     "text": "A four-locale site with first-class RTL Arabic and light and dark themes, with fixed-price packages, a clinic branding service and the case studies behind them. The way in is a free website check: a quick scan plus ten questions, a score out of 100 and the three fixes that matter most, in order, with a 30-day playbook by email. Designed, built and run solo."
+     "text": "A four-locale site with RTL Arabic and light and dark themes, prices published in one list, and a clinic branding service. The way in is a free website check: a scan suggests seven of ten answers, the visitor confirms them, and gets a score out of 100 with the three fixes that matter most, in order, then a 30-day playbook. A chat assistant asks one question at a time. Designed, built and run solo."
     },
     {
      "lead": "Still running.",
@@ -1523,12 +1581,16 @@
    ],
    "facts": [
     {
-     "k": "Scope",
+     "k": "Contribution",
      "v": "Design · Build · Operate"
     },
     {
      "k": "Built",
-     "v": "Website check · 30-day playbook · admin panel"
+     "v": "Website check · 30-day playbook · chat assistant"
+    },
+    {
+     "k": "Typeface",
+     "v": "Thmanyah, for Latin and Arabic"
     }
    ],
    "link": {
@@ -1536,30 +1598,22 @@
     "label": "awab.design"
    },
    "cover": {
-    "img": "site-awab-home26",
+    "img": "site-awab-home",
     "cap": "<a href=\"https://awab.design\">awab.design</a> — the English homepage, written for clinics that treat international patients."
    },
    "sections": [
     {
      "title": "Inside the Platform",
-     "note": "The check is the part I care about most: a clinic owner gets something useful in two minutes, and I learn what the clinic needs before the first call. The report shown is filled with demo answers. Live at <a href=\"https://awab.design\">awab.design</a>",
+     "note": "The check is the part I care about most: a clinic owner gets something useful in two minutes, and I learn what the clinic needs before the first call. Live at <a href=\"https://awab.design\">awab.design</a>",
      "rows": [
       [
        {
-        "img": "site-awab-check",
-        "cap": "The website check — a sample report: the score, the gap, and three fixes in order"
+        "img": "site-awab-ar",
+        "cap": "The Arabic homepage, mirrored, in one typeface for both scripts"
        },
        {
-        "stack": [
-         {
-          "img": "site-awab-ar26",
-          "cap": "Arabic build — navigation, type and buttons all mirrored"
-         },
-         {
-          "img": "site-awab-brand",
-          "cap": "The clinic branding service, with Bespoke Clinics and Yasmina Beauty as recent work"
-         }
-        ]
+        "img": "site-awab-brand",
+        "cap": "The clinic branding service, with two earlier brand studies"
        }
       ]
      ]
@@ -1578,6 +1632,7 @@
     "Multi-vendor"
    ],
    "kind": [
+    "product",
     "web"
    ],
    "palette": [
@@ -1604,12 +1659,12 @@
     },
     {
      "lead": "Where it stands.",
-     "text": "277 commits before I paused it in June 2026. The front end is mine; it runs against a Java EE backend and ships an Expo mobile client from the same monorepo. The catalogue shown here is seeded demo data."
+     "text": "239 commits of mine, from February to July 2026, before I paused it. The web front end and the Expo mobile app are mine; both run against a Java EE backend in the same monorepo. The catalogue shown here is seeded demo data, and the site is offline while the project is paused."
     }
    ],
    "facts": [
     {
-     "k": "Scope",
+     "k": "Contribution",
      "v": "Product design · Front-end build"
     },
     {
@@ -1617,18 +1672,15 @@
      "v": "Next.js · Radix UI · EN/AR RTL"
     }
    ],
-   "link": {
-    "href": "https://bazaardent.com",
-    "label": "bazaardent.com"
-   },
+   "link": null,
    "cover": {
     "img": "site-bazaar",
-    "cap": "<a href=\"https://bazaardent.com\">bazaardent.com</a> — a trade marketplace for dental supply: prices open once you are signed in."
+    "cap": "DentBazaar, a trade marketplace for dental supply: prices open once you are signed in."
    },
    "sections": [
     {
      "title": "Inside the Catalogue",
-     "note": "Trade buyers do not browse. They arrive knowing the part, and they want the price, the stock and the terms on one screen. That is why pricing sits behind sign-in, why the brand list carries its own search box, and why the whole catalogue was measured against McMaster-Carr rather than a consumer store. Live at <a href=\"https://bazaardent.com\">bazaardent.com</a>",
+     "note": "Trade buyers do not browse. They arrive knowing the part, and they want the price, the stock and the terms on one screen. That is why pricing sits behind sign-in, why the brand list carries its own search box, and why the whole catalogue was measured against McMaster-Carr rather than a consumer store.",
      "rows": [
       [
        {
@@ -3729,22 +3781,6 @@
    "w": 2000,
    "h": 1332
   },
-  "lp-implant-01": {
-   "w": 680,
-   "h": 1472
-  },
-  "lp-implant-12": {
-   "w": 680,
-   "h": 1472
-  },
-  "lp-mobile1": {
-   "w": 910,
-   "h": 682
-  },
-  "lp-mobile3": {
-   "w": 910,
-   "h": 682
-  },
   "mob-omega-contact": {
    "w": 382,
    "h": 826
@@ -4022,9 +4058,9 @@
    "h": 720,
    "video": true
   },
-  "site-awab-ar26": {
+  "site-awab-ar": {
    "w": 2000,
-   "h": 1335
+   "h": 1250
   },
   "site-awab-brand": {
    "w": 2000,
@@ -4034,9 +4070,17 @@
    "w": 2000,
    "h": 1316
   },
-  "site-awab-home26": {
+  "site-awab-home": {
    "w": 2000,
-   "h": 1335
+   "h": 1250
+  },
+  "site-awab-playbook": {
+   "w": 2000,
+   "h": 958
+  },
+  "site-awab-pricing": {
+   "w": 2000,
+   "h": 1389
   },
   "site-bazaar": {
    "w": 1440,
@@ -4055,12 +4099,72 @@
    "h": 664
   },
   "site-esteexpert": {
-   "w": 1440,
-   "h": 960
+   "w": 2000,
+   "h": 1333
+  },
+  "site-esteexpert-calc": {
+   "w": 1600,
+   "h": 1433
+  },
+  "site-esteexpert-calc-ar": {
+   "w": 1600,
+   "h": 1433
+  },
+  "site-esteexpert-inquiry": {
+   "w": 2000,
+   "h": 1389
+  },
+  "site-esteexpert-mob-hero": {
+   "w": 780,
+   "h": 1688
+  },
+  "site-esteexpert-mob-inquiry": {
+   "w": 780,
+   "h": 1688
+  },
+  "site-esteexpert-treat": {
+   "w": 2000,
+   "h": 1333
   },
   "site-jouvence": {
-   "w": 1440,
-   "h": 960
+   "w": 2000,
+   "h": 1250
+  },
+  "site-jouvence-ar-hero": {
+   "w": 2000,
+   "h": 1250
+  },
+  "site-jouvence-dental": {
+   "w": 2000,
+   "h": 1333
+  },
+  "site-jouvence-lp": {
+   "w": 2000,
+   "h": 1215
+  },
+  "site-jouvence-lp-ar": {
+   "w": 2000,
+   "h": 1194
+  },
+  "site-jouvence-lp-fr": {
+   "w": 2000,
+   "h": 1215
+  },
+  "site-jouvence-lp-mob": {
+   "w": 780,
+   "h": 1688
+  },
+  "site-jouvence-mob-hero": {
+   "w": 780,
+   "h": 1688
+  },
+  "site-jouvence-services": {
+   "w": 2000,
+   "h": 1333
+  },
+  "site-jouvence-vip": {
+   "w": 2000,
+   "h": 1333
   },
   "site-omar": {
    "w": 1440,
@@ -4079,8 +4183,20 @@
    "h": 718
   },
   "site-saphiredent": {
-   "w": 1440,
-   "h": 660
+   "w": 2000,
+   "h": 1042
+  },
+  "site-saphiredent-ar": {
+   "w": 2000,
+   "h": 1042
+  },
+  "site-saphiredent-lp-mob": {
+   "w": 1080,
+   "h": 2220
+  },
+  "site-saphiredent-lp-steps": {
+   "w": 2000,
+   "h": 1111
   },
   "taku-app1": {
    "w": 912,
