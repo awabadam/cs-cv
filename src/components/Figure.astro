@@ -5,7 +5,8 @@ import { images, plain, type Img } from "@/data/work";
 import { localeOf, ui } from "@/i18n/ui";
 
 /* One image (or clip) in a project gallery, as a button that opens the viewer. Every one but the
-   cover (priority, already in view) opens up as it scrolls in (global.css). */
+   cover (priority, already in view) opens up as it scrolls in (global.css). A cover with a phone
+   picture that shows less carries a caption for each; the viewer copies both and the width picks. */
 interface Props {
   item: Img;
   sizes: string;
@@ -29,9 +30,19 @@ const tx = ui[localeOf(Astro.url)];
       m.video ? (
         <Clip src={m.video} poster={m.src} w={m.w} h={m.h} />
       ) : (
-        <Pic src={m.src} alt="" sizes={sizes} priority={priority} />
+        <Pic src={m.src} alt="" sizes={sizes} priority={priority} narrow={item.narrow && images[item.narrow].src} />
       )
     }
   </button>
-  {item.cap && <figcaption class="cap" set:html={item.cap} />}
+  {
+    item.cap &&
+      (item.capNarrow ? (
+        <figcaption class="cap">
+          <span class="max-sm:hidden" set:html={item.cap} />
+          <span class="sm:hidden" set:html={item.capNarrow} />
+        </figcaption>
+      ) : (
+        <figcaption class="cap" set:html={item.cap} />
+      ))
+  }
 </figure>

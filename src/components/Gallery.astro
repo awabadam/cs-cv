@@ -4,9 +4,9 @@ import { images, type Cell, type Img, type Section } from "@/data/work";
 import { isRtl, localeOf, ui } from "@/i18n/ui";
 
 /**
- * The cover, across the window, then the slot (the project text) and every section's image
- * rows in the page column. Any image opens a full-screen view that steps through the whole project; motion pieces
- * loop silently in place and play with controls in the viewer.
+ * The cover, across the window, then every section's image rows in the page column. Any image opens a
+ * full-screen view that steps through the whole project; motion pieces loop silently in place and play with
+ * controls in the viewer.
  */
 interface Props {
   cover: Img | null;
@@ -31,15 +31,16 @@ const count = sections
 
 {
   cover && (
-    <div class="bleed cover" style={`--ar: ${ratio(cover)}`}>
+    <div
+      class:list={["bleed cover", { whole: cover.narrow }]}
+      style={`--ar: ${ratio(cover)}${cover.narrow ? `; --ar-narrow: ${ratio({ img: cover.narrow, cap: "" })}` : ""}`}
+    >
       <Figure item={cover} sizes="100vw" priority />
     </div>
   )
 }
 
 <div class="wrap">
-  <slot />
-
   {
     sections.map((s) => (
       <section class="mt-20 sm:mt-28">
@@ -110,12 +111,14 @@ const count = sections
       /* In a right-to-left page the next image sits to the left, for keys and swipes alike. */
       const ahead = document.documentElement.dir === "rtl" ? -1 : 1;
 
-      /* The viewer reuses the page image's srcset at near full width; a clip gets controls. */
+      /* The viewer reuses the page image's srcset at near full width, or the one a phone is shown
+         instead when the page has picked it; a clip gets controls. */
       const media = (z: HTMLButtonElement) => {
         const clip = z.querySelector("video");
         const pic = z.querySelector("img");
+        const source = [...z.querySelectorAll<HTMLSourceElement>("picture > source")].find((s) => matchMedia(s.media).matches);
         const el = clip ? document.createElement("video") : document.createElement("img");
-        const from = (clip ?? pic)!;
+        const from = (clip ?? source ?? pic)!;
         el.setAttribute("width", from.getAttribute("width") ?? "");
         el.setAttribute("height", from.getAttribute("height") ?? "");
         if (el instanceof HTMLVideoElement) {
@@ -126,7 +129,7 @@ const count = sections
         } else {
           el.alt = z.dataset.alt ?? "";
           el.sizes = "94vw";
-          el.srcset = pic!.srcset;
+          el.srcset = source?.srcset ?? pic!.srcset;
           el.src = pic!.src;
         }
         /* It grows in once there is something to show: a clip has its poster, a picture waits. */

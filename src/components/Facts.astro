@@ -1,0 +1,27 @@
+---
+/* Label and value pairs beside a project's text: a row each in a narrow column, label over value in two columns once the column is wide. */
+interface Props {
+  items: { label: string; value: string; href?: string; strong?: boolean }[];
+}
+
+const { items } = Astro.props;
+---
+
+<dl class="grid gap-y-2 xl:grid-cols-2 xl:gap-x-10 xl:gap-y-5">
+  {
+    items.map((f) => (
+      <div class="grid grid-cols-[112px_minmax(0,1fr)] gap-x-4 xl:block">
+        <dt class="text-muted xl:mb-0.5">{f.label}</dt>
+        <dd class:list={[f.strong && "font-medium"]}>
+          {f.href ? (
+            <a href={f.href} target="_blank" rel="noopener noreferrer" class="underline underline-offset-3">
+              {f.value} ↗
+            </a>
+          ) : (
+            f.value
+          )}
+        </dd>
+      </div>
+    ))
+  }
+</dl>

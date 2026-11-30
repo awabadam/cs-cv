@@ -1,10 +1,16 @@
 ---
 import CaseStudyDiagram from "@/components/CaseStudyDiagrams";
+import Facts from "@/components/Facts.astro";
 import Pic from "@/components/Pic.astro";
 import type { Study } from "@/data/studies";
 import { localeOf, ui } from "@/i18n/ui";
 
-/* The long-form write-up, for projects that have one. */
+/**
+ * The long-form write-up, for projects that have one. On a wide screen the pictures and diagrams take the column
+ * beside the text: the facts sit beside the opening and any sections before the first figure, then each section with
+ * figures starts a row that runs on through the sections after it that have none, and whichever side of a row is
+ * shorter stays in view while the other scrolls. Narrower, the figures follow the section they belong to.
+ */
 interface Props {
   slug: string;
   study: Study;
@@ -14,84 +20,96 @@ interface Props {
 const { slug, study: s, first } = Astro.props;
 const tx = ui[localeOf(Astro.url)];
 const host = (url: string) => url.replace(/^https?:\/\/(www\.)?/, "").replace(/\/$/, "");
+
+const diagramsAfter = (i: number) => s.diagrams?.filter((d) => d.after === i) ?? [];
+const starts = s.sections.map((_, i) => i).filter((i) => s.sections[i].plate || diagramsAfter(i).length);
+const opening = s.sections.slice(0, starts[0] ?? s.sections.length);
+const rows = starts.map((at, k) => ({ at, sections: s.sections.slice(at, starts[k + 1]) }));
+
+const facts = [
+  { label: tx.roleLabel, value: s.role, strong: true },
+  ...s.facts,
+  ...(s.url ? [{ label: tx.liveSite, value: host(s.url), href: s.url }] : []),
+];
+
+/* The facts move beside the text from lg, as before; the figures only from xl, where the diagrams draw large enough to read. */
+const grid = "flex flex-col gap-x-12 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,5fr)_minmax(0,7fr)]";
 ---
 
 <section class:list={["wrap", first ? "mt-4" : "section"]} aria-labelledby="writeup">
   <p class="head">{tx.caseStudy}</p>
-  <div class="grid gap-x-12 gap-y-8 lg:grid-cols-[minmax(0,1fr)_340px]">
-    <div class="max-w-[68ch]">
-      <h2 id="writeup" class="text-[clamp(1.75rem,3vw,2.625rem)] leading-[1.1] tracking-[-0.02em]">
-        {s.title}
-      </h2>
-      <p class="mt-5 text-[19px] leading-relaxed">{s.lede}</p>
+
+  <div class={grid}>
+    <div class="contents lg:block lg:max-w-[68ch]">
+      <div>
+        <h2 id="writeup" class="text-[clamp(1.75rem,3vw,2.625rem)] leading-[1.1] tracking-[-0.02em]">
+          {s.title}
+        </h2>
+        <p class="mt-5 text-[19px] leading-relaxed">{s.lede}</p>
+
+        {
+          s.stats && (
+            <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 border-y border-line py-5">
+              {s.stats.map((st) => (
+                <div>
+                  <p class="text-3xl tracking-[-0.02em]">{st.value}</p>
+                  <p class="mt-1 text-xs text-muted leading-snug">{st.label}</p>
+                </div>
+              ))}
+            </div>
+          )
+        }
+      </div>
 
       {
-        s.stats && (
-          <div class="mt-8 grid grid-cols-2 sm:grid-cols-4 gap-4 border-y border-line py-5">
-            {s.stats.map((st) => (
-              <div>
-                <p class="text-3xl tracking-[-0.02em]">{st.value}</p>
-                <p class="mt-1 text-xs text-muted leading-snug">{st.label}</p>
-              </div>
-            ))}
-          </div>
-        )
-      }
-
-      {
-        s.sections.map((sec, i) => (
-          <div class="mt-10">
+        opening.map((sec) => (
+          <div class="order-2 mt-10">
             <h3 class="text-lg font-medium">{sec.heading}</h3>
             <p class="mt-2 text-[17px] leading-relaxed">{sec.body}</p>
-            {sec.plate && (
-              <figure class="mt-6">
-                <Pic
-                  src={sec.plate.src}
-                  alt={sec.plate.alt}
-                  sizes="(max-width: 768px) 100vw, 760px"
-                  class="w-full h-auto bg-panel rounded-img"
-                />
-                <figcaption class="cap">{sec.plate.caption}</figcaption>
-              </figure>
-            )}
-            {s.diagram?.after === i && (
-              <figure class="mt-6">
-                <div class="diagram rounded-img border border-line p-4 sm:p-6">
-                  <CaseStudyDiagram slug={slug} />
-                </div>
-                <figcaption class="cap">{s.diagram.caption}</figcaption>
-              </figure>
-            )}
           </div>
         ))
       }
     </div>
 
-    <aside class="text-sm lg:sticky lg:top-6 lg:self-start">
-      <dl class="grid grid-cols-[112px_minmax(0,1fr)] gap-x-4 gap-y-2">
-        <dt class="text-muted">{tx.roleLabel}</dt>
-        <dd class="font-medium">{s.role}</dd>
-        {
-          s.facts.map((f) => (
-            <div class="contents">
-              <dt class="text-muted">{f.label}</dt>
-              <dd>{f.value}</dd>
-            </div>
-          ))
-        }
-        {
-          s.url && (
-            <>
-              <dt class="text-muted">{tx.liveSite}</dt>
-              <dd>
-                <a href={s.url} target="_blank" rel="noopener noreferrer" class="underline underline-offset-3">
-                  {host(s.url)} ↗
-                </a>
-              </dd>
-            </>
-          )
-        }
-      </dl>
+    <aside class="order-1 mt-8 text-sm lg:mt-0 lg:sticky lg:top-20 lg:self-start">
+      <Facts items={facts} />
     </aside>
   </div>
+
+  {
+    rows.map((r) => (
+      <div class={grid}>
+        <div class="contents xl:block xl:sticky xl:top-20 xl:self-start">
+          {r.sections.map((sec, n) => (
+            <div class:list={["mt-10 max-w-[68ch] lg:col-start-1", n > 0 && "order-2"]}>
+              <h3 class="text-lg font-medium">{sec.heading}</h3>
+              <p class="mt-2 text-[17px] leading-relaxed">{sec.body}</p>
+            </div>
+          ))}
+        </div>
+
+        <div class="order-1 max-w-[68ch] lg:col-start-1 xl:col-start-2 xl:max-w-none xl:mt-10 xl:sticky xl:top-20 xl:self-start">
+          {r.sections[0].plate && (
+            <figure class="mt-6 xl:first:mt-0">
+              <Pic
+                src={r.sections[0].plate.src}
+                alt={r.sections[0].plate.alt}
+                sizes="(max-width: 768px) 100vw, (max-width: 1279px) 760px, 56vw"
+                class="w-full h-auto bg-panel rounded-img"
+              />
+              <figcaption class="cap">{r.sections[0].plate.caption}</figcaption>
+            </figure>
+          )}
+          {diagramsAfter(r.at).map((d) => (
+            <figure class="mt-6 xl:mt-10 xl:first:mt-0">
+              <div class="diagram rounded-img border border-line p-4 sm:p-6" dir="ltr">
+                <CaseStudyDiagram slug={slug} id={d.id} />
+              </div>
+              <figcaption class="cap">{d.caption}</figcaption>
+            </figure>
+          ))}
+        </div>
+      </div>
+    ))
+  }
 </section>

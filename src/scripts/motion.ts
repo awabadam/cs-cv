@@ -52,16 +52,25 @@ const reveal = (signal: AbortSignal) => {
 };
 
 /* The opening picture (the home hero, a project's cover) draws in as the page scrolls past it:
-   --pull runs from 0 at the top to 1 once the picture has gone by. The caption under it moves in
+   --pull runs from 0 as its top comes up under the header to 1 once the picture has gone by, so a
+   cover below the project's introduction waits until it is reached. The caption under it moves in
    with it, so the value goes on the frame around both. */
 const pull = (signal: AbortSignal) => {
   const el = document.querySelector<HTMLElement>(".hero-img, .cover .zoom");
   if (!el) return;
   const host = el.closest<HTMLElement>(".hero, .cover") ?? el;
+  /* Measured through offsetTop, which the picture's own scale leaves alone. */
+  const start = () => {
+    let y = 0;
+    for (let n: HTMLElement | null = el; n; n = n.offsetParent as HTMLElement | null) y += n.offsetTop;
+    const header = document.querySelector<HTMLElement>("[data-site-header]")?.offsetHeight ?? 0;
+    return Math.max(0, y - header);
+  };
+  let begin = start();
   let queued = false;
   const update = () => {
     queued = false;
-    const p = Math.min(Math.max(scrollY / el.offsetHeight, 0), 1);
+    const p = Math.min(Math.max((scrollY - begin) / el.offsetHeight, 0), 1);
     host.style.setProperty("--pull", p.toFixed(4));
   };
   addEventListener(
@@ -70,6 +79,14 @@ const pull = (signal: AbortSignal) => {
       if (queued) return;
       queued = true;
       requestAnimationFrame(update);
+    },
+    { passive: true, signal }
+  );
+  addEventListener(
+    "resize",
+    () => {
+      begin = start();
+      update();
     },
     { passive: true, signal }
   );

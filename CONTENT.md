@@ -1,12 +1,12 @@
 # Content Documentation — Awab Elkhalil CV/Portfolio
 
-> Last synced: 2026-10-28. Sources: CV Knowledge Base (`Nextcloud/Main vault/1 Projects/CV Knowledge Base`),
+> Last synced: 2026-11-29. Sources: CV Knowledge Base (`Nextcloud/Main vault/1 Projects/CV Knowledge Base`),
 > GitHub `awabadam` + `AwabElAdam`, and local repo commit history.
 
 ## Identity
 - **Full name:** Awab Elsheilkh Adam Elkhalil
-- **Title on site:** Digital Artisan
-- **Current positioning:** Designer & developer — end-to-end multilingual, Arabic-first web products
+- **Title on site:** Designer & Developer
+- **Current positioning:** Designer and developer: a decade of graphic design (identity, campaigns, print, motion, 3D, photography) and now websites and products, designed and built end to end. The site shows the whole range side by side rather than leading with any one discipline. Multilingual, mostly with Arabic. The job titles in the experience stay the real ones.
 - **Location:** Istanbul, Türkiye — open to relocation and remote
 - **Languages:** Arabic (Native), English (Full Professional), Turkish (Working)
 - **Education:** B.A. Graphic Design — The Future University, Khartoum, 2014–2018
@@ -28,9 +28,9 @@
 ### Web Developer & Lead Designer — Saphire Dent & Estetik World
 **2025 – Present | Istanbul, Türkiye**
 - Sole builder of the clinic's digital ecosystem — five production systems
-- saphiredent.com: Next.js + PostgreSQL, 8 languages incl. RTL, custom CMS with 5-role RBAC,
+- saphiredent.com: Next.js + PostgreSQL, 10 languages incl. RTL Arabic and Persian, custom CMS with 5-role RBAC,
   AI chatbot with sales analytics, AI-assisted lead management, Odoo CRM integration
-- 714 commits over 16 months (verified 2026-09-23)
+- 926 commits over 18 months (verified 2026-11-29)
 - Self-hosted: Docker Compose on VPS, blue-green deploys, Nginx
 - GTM / GA4 / Google Ads conversion tracking
 
@@ -77,7 +77,7 @@ GA4, Tag Manager & Google Ads · Adobe Suite, Figma & Blender
 **Method:** spec-first delivery with AI coding agents — writes the spec, directs and reviews the
 implementation, tests and deploys. Framing rule from the KB: *method, not skills deficit.*
 
-## Work (22 projects)
+## Work (26 projects)
 
 The project index, captions and images come from the portfolio knowledge base
 (`CV Knowledge Base/web-portfolio`, see its `SCHEMA.md`). `src/data/work.json` and `src/assets/work/*.webp`
@@ -87,37 +87,74 @@ clip at `public/work/<key>.mp4` (720 px short side), with the webp as its poster
 site, as in the print portfolio: `lp-implant-03`, `lp-implant-07`, `lp-mobile2`, `ads-smile-more` (patient
 imagery). Sarı Dental is left off the site at the owner's request; it stays in the knowledge base.
 
-Order: 01 Saphire Dent Brand Identity · 02 Saphire Dent Main Site · 03 Yasmina Beauty ·
-04 Bespoke Clinics · 05 Motion · 06 Omega Implants · 07 Campaign System · 08 Jouvence ·
-09 EsteExpert · 10 Omar Marketing · 11 awab.design · 12 Vuedent · 13 Saphire Intelligence ·
-14 DentBazaar · 15 WATERBOY · 16 TAKU · 17 Chef's Burger & Crepe · 18 Blue Mesh · 19 Italy Pizza ·
-20 Branded Equipment · 21 Key Visuals · 22 Photography. A motion cover loops on its index card too.
+Order: a mix up front, each row of three a brand, a campaign, picture or loop, and a site or product, then
+everything else in the order of `work.json` (`LEAD` in `src/data/work.ts`; the "Project NN" numbers, the "Next"
+links on each project page and the cross-links follow it).
+01 Saphire Dent Brand Identity · 02 Campaign System · 03 Saphire Dent Main Site · 04 Yasmina Beauty · 05 Motion ·
+06 Vuedent · 07 Bespoke Clinics · 08 Photography · 09 Jouvence · 10 Saphire Dent Patient App · 11 Omega Implants ·
+12 Key Visuals · 13 EsteExpert · 14 Call Coaching Platform · 15 Omar Marketing · 16 awab.design · 17 DentBazaar ·
+18 WATERBOY · 19 TAKU · 20 Ubuntu Taxi · 21 Chef's Burger & Crepe · 22 Blue Mesh · 23 Nenzo · 24 Early Logos ·
+25 Italy Pizza · 26 Branded Equipment. The grid opens on All; the filter chips run brand, web, product, campaign,
+3D, motion, print, photo. A motion cover loops on its index card too.
 
-Vuedent and Saphire Intelligence have no board set; they are built from their case studies in
-`src/data/work.ts`.
+Vuedent, the call-coaching platform and the patient app have no board set; they are built from their case studies in
+`src/data/work.ts`. Their screens are HTML rebuilds with invented data (from the claude.ai artifacts), never
+captures of the live systems.
+
+Index cards listed in `COVERED` (`src/data/work.ts`) show a composed cover in place of the project's own cover
+(`src/assets/work/cover-<id>.webp`, 1616×1212). Most are the Behance covers cut to 4:3. The products and sites in
+`src/data/covers.ts` (the call-coaching platform, Vuedent, the patient app, Saphire Dent Main Site, awab.design,
+DentBazaar, Jouvence and EsteExpert) get a system cover instead: a headline that says what the thing is, then its
+parts as a chain of its own screens joined by curves, in the order someone meets them. The card takes a 4:3 cut with
+three steps; the project page opens on a wide cut with up to four (`pagecover-<id>.webp`, 3168×1440), and a phone
+gets the 4:3 cut there too, since the wide one would shrink its text away (`narrow` on the cover, `Pic.astro`);
+where that cut keeps a step fewer, a shorter caption leaves the step out too (`narrowCovers` in `covers.ts`). Where a window is too short
+for the wide cut, it narrows to fit rather than cropping its words. Like
+the diagrams, the covers are English in every language; their captions, in `covers.ts`, are translated. The cover a
+project had before now opens its gallery. The call-coaching cover uses only its anonymised screens.
+The system covers and the patient-app hero tile are drawn by `scripts/covers/` (`system.cjs` with `specs.cjs`, and
+`hero.cjs`, which keeps the gold version as `gold`); headless Firefox renders them, and each script says how at its head.
+The screens of Jouvence, EsteExpert, awab.design, Vuedent and Saphire Dent Main Site were captured afresh in November
+2026 from the live public pages (desktop and phone; no admin, tenant, demo or lead screens), and they replace the
+older ones on the covers and the project pages. Omar Marketing keeps its Behance cover. Patient photos on the Saphire
+Dent landing pages are blurred, the partner-hospital photo is painted out of EsteExpert, and the Jouvence VIP archive
+is not shown.
+
+DentBazaar is offline while the project is paused, so its page carries no link; its screens are of seeded demo data.
+
+The call-coaching platform is anonymous at the owner's request: no client, product name or URL anywhere on the
+site or in this repo (it is public), and the brand marks are painted out of its screens. No other study, no
+experience entry and not the About story mentions it.
 
 ### Case studies (long-form, `src/data/studies.ts`)
 
-| Slug | Subject | Category | Year |
-|---|---|---|---|
-| `saphire-dent` | Saphire Dent & Estetik World | Brand, Web & Product | 2020 – Present |
-| `saphire-intelligence` | Saphire Intelligence | AI Product Engineering | 2026 |
-| `vuedent` | Vuedent | Product & SaaS | 2025 – 2026 |
-| `jouvence` | Jouvence Medical Aesthetic | Web Design & Development | 2025 – 2026 |
-| `esteexpert` | EsteExpert Clinic | Web Design & Development | 2026 |
-| `omar-marketing` | Omar Marketing | Web & Motion | 2026 |
-| `awab-design` | awab.design | Portfolio & Platform | 2024 – Present |
+Numbered in the order the grid shows them (the numerals are data only, not rendered).
+
+| # | Slug | Subject | Category | Year |
+|---|---|---|---|---|
+| I | `call-coaching` | Call Coaching Platform (anonymous) | Product Design · AI | 2026 |
+| II | `vuedent` | Vuedent | Product Design · SaaS | 2025 – 2026 |
+| III | `saphire-app` | Saphire Dent Patient App | Mobile Product Design | 2026 |
+| IV | `saphire-dent` | Saphire Dent & Estetik World | Web Product & Brand | 2020 – Present |
+| V | `awab-design` | awab.design | Web Product Design | 2024 – Present |
+| VI | `jouvence` | Jouvence Medical Aesthetic | Web Design & Development | 2025 – 2026 |
+| VII | `esteexpert` | EsteExpert Clinic | Web Design & Development | 2026 |
+| VIII | `omar-marketing` | Omar Marketing | Web & Motion | 2026 |
 
 Each renders under the work on `/work/<slug>`. `/case-studies/<slug>` redirects there (308).
 
-**Verified commit counts (2026-09-23):** Saphiredent 714 · saphire-intelligence 224 · vuedent 295 ·
-portfolio 197 · Saphire-app 104 · patient-portal 136.
+**Verified commit counts (2026-11-29):** Saphiredent 926 · call-coaching platform 367 · vuedent 310 ·
+portfolio (awab.design) 236 · JOUVENCE 37 · Estexpert 31 · dentbazaar 239 of 285 (the rest are another
+developer's; mine run February to July 2026) · Saphire-app 104 and patient-portal 136 (2026-09-23). saphiredent.com serves ten
+languages (ar, de, en, es, fa, fr, it, pl, ru, tr) as of 2026-11-29.
 
 ## Claims to handle carefully
 From the KB case-study draft — do not harden these without verification:
 - ~30% inquiry increase is marketing-attributed, not solely causal
 - 200+ case studies/month and 3–5× photo speedup are self-reported
-- Patient portal is paused pre-launch; mobile app is internal distribution
+- Patient portal is paused pre-launch. The mobile app was internal distribution (KB); its launch page (Oct 2026)
+  offers an Android download and the case study says it ships to Android first — confirm it is public before
+  calling it launched
 - Client naming and any admin/dashboard screenshots need written client permission
 
 ## Story Arc
@@ -137,10 +174,11 @@ From the KB case-study draft — do not harden these without verification:
 - Spacing: a 20px page edge (12px on a phone), section labels above a hairline with 60px below, and about 160px between sections.
 
 ## Design Direction
-- Work first: the home page opens on three Blender loops from the Motion project side by side (two on a phone), leading to that project; `HERO` and `LOOPS` in `src/pages/[...lang]/index.astro` pick them. Then the project grid; project pages open on their cover. Both run the full width of the window, short of the 20px page edge; the hero is a screen high less the same gap above and below (4:5 on a phone).
+- Work first: the home page opens on three upright pictures side by side (two on a phone), one of each kind of work: the Yasmina Beauty mark on roses (a phone shows the rose panel from the colour sheet instead, `hero-yasmina-beauty.webp`, where the wordmark fits the thinner tile), the patient app (`src/assets/work/hero-saphire-app.webp`, 1260×2240: its welcome and estimate screens and the journey card lifted off the home screen, in front of a gold sun on dark brown) and the helix loop from the Motion project, each over its caption and linking to its project. `MIX` in `src/pages/[...lang]/index.astro` picks them; `HERO = "motion"` there brings back three Blender loops from the Motion project instead, picked by `LOOPS`. Then the project grid; a project page opens on its title and text, then its cover. Both run the full width of the window, short of the 20px page edge; the hero is a screen high less the same gap above and below (4:5 on a phone).
 - Motion: one curve almost everywhere, an exponential ease-out (`--ease` in `global.css`) that starts fast and settles slowly. It covers link and button colours, the card hover zoom, pictures fading in as they load, cards rising back in when the grid is filtered, the image viewer, page-to-page fades and Lenis scrolling. On top of that: a project card (or the hero) grows into the cover of the page it opens and shrinks back on the way back, on a slower curve that eases in as well as out so the eye can follow it (every browser with view transitions, Firefox included, since pages change in place through Astro's router); headlines rise a line at a time out of a mask; pictures open out of a tighter crop as they scroll in, a beat apart; and the opening picture draws in and rounds off as the page scrolls past it. Reduced-motion settings turn it all off.
-- No decoration competing with the images: neutral greys, one typeface, thin rules.
+- No decoration competing with the images: neutral greys, one typeface, thin rules. The case-study diagrams are drawn the same way: rounded boxes on thin rules, connectors that always curve, and ink kept for the words. They alone add colour, a few soft hues washed into the boxes (lighter in the dark), each with one job in a figure. In the flow figures (call coaching, Vuedent): sources blue, the plumbing violet, decisions and the model's stages amber, what reaches a person green, what is refused or wrong rose, and a connector takes the colour of where it leaves. In the two maps (Saphire Dent, awab.design) the hues only tell the products apart.
 - Images keep their own aspect ratios in justified rows; any image opens a full-screen viewer.
+- On a wide screen (xl) a project's text takes the narrower column and its facts spread over two columns in the wider one beside it. A case study's screens and diagrams sit in that wider column beside the section they belong to, and whichever side is shorter stays in view while the other scrolls; narrower, they follow their section.
 - Light and dark mode follow the system setting by default; the sun/moon button in the header flips to the other one, remembered per browser, and flipping back to the system's choice returns to following it.
 - The header lies flat across the top of the page; once the page scrolls it draws in to a floating frosted pill, clear of the top and sides. On a phone the section links fold away behind a Menu button, and the pill opens out into a card with them in large type. Language is a small menu (EN ▾) beside the theme button.
 - Below the work, the CV follows the same language as the top of the page: an uppercase two-tone statement opens About and Contact, the portrait sits beside the statement and the story told one city at a time, experience is numbered rows, skills are set large and run on, every other way to reach me (phone, WhatsApp, city, profiles) sits under the email in one even grid of hairline cells, and blocks of text float up as they scroll in.

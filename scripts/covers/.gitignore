@@ -1,0 +1,5 @@
+# Rebuilt on every run: the fetched fonts, the pages and their screenshots.
+.fonts/
+out/
+# Specs that stay on this machine; system.cjs merges them in when present.
+specs.local.cjs

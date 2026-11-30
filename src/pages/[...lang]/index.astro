@@ -40,11 +40,24 @@ const reach: [string, string, string?][] = [
   ...socialLinks.map((s): [string, string, string] => [s.label, s.display, s.url]),
 ];
 
-/* The page opens on three Blender loops from one project, side by side (two on a phone), and
-   leads to that project. Any motion pieces in that project's gallery will do. */
-const HERO = "motion";
+/* The page opens on three pictures side by side (two on a phone). HERO picks which: "mix" is one
+   of each kind of work, each leading to its own project: a brand, a product (a composed screen,
+   src/assets/work/hero-<id>.webp; call-coaching and vuedent have one too) and a 3D loop;
+   "motion" is three Blender loops from the motion project, leading to it. narrow is the picture a
+   phone shows instead, where the tile is too thin for the brand's wordmark. */
+const HERO: "mix" | "motion" = "mix";
+const MIX = [
+  { id: "yasmina-beauty", img: "yas-mark-roses", narrow: "/work/hero-yasmina-beauty.webp" },
+  { id: "saphire-app", img: "/work/hero-saphire-app.webp" },
+  { id: "motion", img: "bl-helix" },
+];
+const tiles = MIX.map((t) => ({
+  p: projectsFor(l).find((p) => p.id === t.id)!,
+  m: images[t.img] ?? { src: t.img },
+  narrow: t.narrow,
+}));
 const LOOPS = ["bl-helix", "bl-implants", "bl-saphire-case"];
-const hero = projectsFor(l).find((p) => p.id === HERO)!;
+const hero = projectsFor(l).find((p) => p.id === "motion")!;
 const caps = new Map(
   [hero.cover, ...hero.sections.flatMap((s) => s.rows.flat().flatMap((c) => ("stack" in c ? c.stack : [c])))]
     .filter((i) => !!i)
@@ -58,21 +71,51 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
 
   <main>
     <div class="bleed">
-      <a href={localized(`/work/${hero.id}`, l)} class="hero card block">
-        <div class="hero-img loops">
-          {
-            loops.map((m) => (
-              <div class="card-img">
-                <Clip src={m.video!} poster={m.src} w={m.w} h={m.h} label={m.label} />
-              </div>
-            ))
-          }
-        </div>
-        <p class="label mt-3 flex justify-between gap-4">
-          <span>{hero.client} <span class="text-muted">{hero.title}</span></span>
-          <span class="text-muted">{hero.year}</span>
-        </p>
-      </a>
+      {
+        HERO === "mix" ? (
+          <div class="hero">
+            <div class="hero-img loops">
+              {tiles.map(({ p, m, narrow }, i) => (
+                <a href={localized(`/work/${p.id}`, l)} class="card">
+                  <div class="card-img">
+                    {"video" in m && m.video ? (
+                      <Clip src={m.video} poster={m.src} w={m.w} h={m.h} label={`${p.client}, ${p.title}`} />
+                    ) : (
+                      <Pic
+                        src={m.src}
+                        alt={`${p.client}, ${p.title}`}
+                        narrow={narrow}
+                        sizes="(max-width: 639px) 50vw, 33vw"
+                        priority={i === 0}
+                        eager
+                      />
+                    )}
+                  </div>
+                  <p class="label">
+                    {p.client} <span class="text-muted">{p.title}</span>
+                  </p>
+                </a>
+              ))}
+            </div>
+          </div>
+        ) : (
+          <a href={localized(`/work/${hero.id}`, l)} class="hero card block">
+            <div class="hero-img loops">
+              {
+                loops.map((m) => (
+                  <div class="card-img">
+                    <Clip src={m.video!} poster={m.src} w={m.w} h={m.h} label={m.label} />
+                  </div>
+                ))
+              }
+            </div>
+            <p class="label mt-3 flex justify-between gap-4">
+              <span>{hero.client} <span class="text-muted">{hero.title}</span></span>
+              <span class="text-muted">{hero.year}</span>
+            </p>
+          </a>
+        )
+      }
     </div>
 
     <section

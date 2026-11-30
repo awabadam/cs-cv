@@ -14,12 +14,40 @@
 import fs from "node:fs";
 import { experience, expertise, caseStudies } from "../src/data/content.ts";
 import { studies } from "../src/data/studies.ts";
+import { narrowCovers, systemCovers } from "../src/data/covers.ts";
 import { SKIP_KEYS, translatable } from "../src/i18n/keys.ts";
 
 const work = JSON.parse(fs.readFileSync("src/data/work.json", "utf8"));
 
 /* Text written in src/data/work.ts itself rather than in the data. */
-const EXTRA = ['<a href="https://vuedent.com">vuedent.com</a> — the product homepage'];
+const EXTRA = [
+  '<a href="https://vuedent.com">vuedent.com</a> after the redesign: light, rounded, clinical blue',
+  "The marketing site, redesigned",
+  "The public marketing page only; the app behind the login holds patient records and stays private.",
+  "What a solo dentist juggles, gathered in one place",
+  "The dashboard on the homepage: the day’s schedule at a glance",
+  "Built for the practice, starting with the solo dentist",
+  "Two plans and a custom one, priced in the open",
+  "One patient's file, built from every call and message",
+  "The screens",
+  "Rebuilt in HTML with invented patients and staff; the clinic's real calls stay private.",
+  "The CEO's Home: the week against the last, and an Ask bar",
+  "A coordinator's coaching: what to work on, better phrasing, what they do well",
+  "The leaderboard holds back anyone with too few calls to rank",
+  "What patients ask for, and what holds them back",
+  "A coordinator's Home: who to call back, and one line to try on the next call",
+  "A manager's Home: one work list, each patient once, every reason as a tag",
+  "Patients: one row per person rather than per call",
+  "The team: calls, handling score and high-risk conversations for each coordinator",
+  "The launch page the app is downloaded from",
+  "Rebuilt in HTML from the app's design with an invented patient, not captured from a phone.",
+  "Welcome",
+  "The journey, a quarter done",
+  "The estimate against the cost at home",
+  "The trip, with hotel and transfer",
+  "The assistant, its replies ending in next steps",
+  "Visits and calls",
+];
 
 const found = new Set<string>();
 const walk = (v: unknown, key = ""): void => {
@@ -30,6 +58,8 @@ const walk = (v: unknown, key = ""): void => {
 };
 
 walk(work.projects);
+walk(Object.values(systemCovers));
+walk(Object.values(narrowCovers));
 walk(Object.values(studies));
 walk(experience);
 walk(expertise);
