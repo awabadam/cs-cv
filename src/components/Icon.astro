@@ -1,0 +1,36 @@
+---
+import { icons, outlines } from "@/data/icons";
+
+/* A brand mark from src/data/icons.ts, in the text colour, so it follows the theme. */
+interface Props {
+  name: string;
+  class?: string;
+}
+const { name, class: className } = Astro.props;
+const d = icons[name];
+const line = outlines[name];
+---
+
+{
+  line && (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.8"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      aria-hidden="true"
+      class={className}
+    >
+      <path d={line} />
+    </svg>
+  )
+}
+{
+  d && (
+    <svg viewBox="0 0 24 24" fill="currentColor" fill-rule="evenodd" aria-hidden="true" class={className}>
+      <path d={d} />
+    </svg>
+  )
+}

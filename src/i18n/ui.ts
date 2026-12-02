@@ -46,6 +46,9 @@ type Strings = {
   about: { title: string; muted: string; story: { place: string; years: string; text: string }[] };
   design: string;
   technical: string;
+  /* The tools row in Skills, and the logo wall: its heading and its two groups. */
+  tools: string;
+  clients: { title: string; workedAt: string; workedFor: string };
   phone: string;
   basedIn: string;
   city: string;
@@ -119,6 +122,8 @@ export const ui: Record<Locale, Strings> = {
     },
     design: "Design",
     technical: "Technical",
+    tools: "Tools",
+    clients: { title: "Clients & companies", workedAt: "Worked at", workedFor: "Clients" },
     phone: "Phone",
     basedIn: "Based in",
     city: "Istanbul",
@@ -219,6 +224,8 @@ export const ui: Record<Locale, Strings> = {
     },
     design: "التصميم",
     technical: "التقنية",
+    tools: "الأدوات",
+    clients: { title: "العملاء والشركات", workedAt: "عملت في", workedFor: "العملاء" },
     phone: "الهاتف",
     basedIn: "المقر",
     city: "إسطنبول",
@@ -319,6 +326,8 @@ export const ui: Record<Locale, Strings> = {
     },
     design: "Tasarım",
     technical: "Teknik",
+    tools: "Araçlar",
+    clients: { title: "Müşteriler ve şirketler", workedAt: "Çalıştığım yerler", workedFor: "Müşteriler" },
     phone: "Telefon",
     basedIn: "Konum",
     city: "İstanbul",

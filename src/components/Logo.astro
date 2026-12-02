@@ -1,0 +1,34 @@
+---
+import { getImage } from "astro:assets";
+
+/* A client's logo, kept as an alpha mask (src/assets/logos/<file>.png) and filled with the text
+   colour, so every logo reads as one ink in both themes. A name without a file is set as a
+   wordmark instead. */
+interface Props {
+  name: string;
+  file?: string;
+  class?: string;
+}
+const { name, file, class: className } = Astro.props;
+const files = import.meta.glob<{ default: ImageMetadata }>("/src/assets/logos/*.png", { eager: true });
+const meta = file ? files[`/src/assets/logos/${file}.png`]?.default : undefined;
+const img = meta && (await getImage({ src: meta, height: 160, format: "png" }));
+/* Wide marks are set lower and tall ones higher, so each covers about the same area. */
+const ratio = meta ? meta.width / meta.height : 1;
+const height = Math.round(Math.min(68, 52 / Math.sqrt(ratio / 2)));
+---
+
+{
+  img ? (
+    <span
+      role="img"
+      aria-label={name}
+      class:list={["block max-w-full bg-current", className]}
+      style={`height:${height}px;aspect-ratio:${meta!.width}/${meta!.height};mask:url(${img.src}) center/contain no-repeat;-webkit-mask:url(${img.src}) center/contain no-repeat`}
+    />
+  ) : (
+    <span class:list={["block text-center text-[15px] font-medium uppercase tracking-[0.06em]", className]} dir="ltr" lang="en">
+      {name}
+    </span>
+  )
+}

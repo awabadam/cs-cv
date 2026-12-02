@@ -163,7 +163,79 @@ export const socialLinks = [
   { label: "Instagram", url: "https://instagram.com/awabeladam", display: "@awabeladam" },
   { label: "GitHub", url: "https://github.com/awabadam", display: "awabadam" },
   { label: "Behance", url: "https://www.behance.net/awab-elkhalil", display: "awab-elkhalil" },
+  { label: "Dribbble", url: "https://dribbble.com/awabadam", display: "awabadam" },
   { label: "500px", url: "https://500px.com/p/AwabAdam", display: "AwabAdam" },
   { label: "Facebook", url: "https://facebook.com/awabeladam", display: "awabeladam" },
 ];
 
+
+/* The tools I work in, each with its brand mark (src/data/icons.ts); one without a mark is set
+   as text. Names stay in English in every language. */
+export const tools: { name: string; icon?: string }[] = [
+  { name: "Claude Code", icon: "claude" },
+  { name: "Figma", icon: "figma" },
+  { name: "Adobe Suite" },
+  { name: "Blender", icon: "blender" },
+  { name: "Next.js", icon: "nextdotjs" },
+  { name: "React", icon: "react" },
+  { name: "TypeScript", icon: "typescript" },
+  { name: "Tailwind CSS", icon: "tailwindcss" },
+  { name: "Three.js", icon: "threedotjs" },
+  { name: "Astro", icon: "astro" },
+  { name: "Expo", icon: "expo" },
+  { name: "PostgreSQL", icon: "postgresql" },
+  { name: "Prisma", icon: "prisma" },
+  { name: "Drizzle", icon: "drizzle" },
+  { name: "Docker", icon: "docker" },
+  { name: "Nginx", icon: "nginx" },
+  { name: "Dokploy" },
+  { name: "Cloudflare", icon: "cloudflare" },
+  { name: "Tailscale", icon: "tailscale" },
+  { name: "GitHub", icon: "github" },
+  { name: "Nextcloud", icon: "nextcloud" },
+  { name: "Obsidian", icon: "obsidian" },
+  { name: "Google Analytics", icon: "googleanalytics" },
+  { name: "Tag Manager", icon: "googletagmanager" },
+  { name: "Google Ads", icon: "googleads" },
+];
+
+/* Where I have worked and who I have worked for, by logo (src/assets/logos/<logo>.png). One
+   without a logo file is set as a wordmark. */
+export const companies: { name: string; logo?: string }[] = [
+  { name: "Saphire Dent", logo: "saphire-dent" },
+  { name: "Estetik World" },
+  { name: "Sequence Productions", logo: "sequence" },
+  { name: "Tenchologya" },
+  { name: "Boost Sudan", logo: "boost" },
+  { name: "icare-net" },
+];
+
+export const clients: { name: string; logo?: string }[] = [
+  { name: "Jouvence", logo: "jouvence" },
+  { name: "EsteExpert", logo: "esteexpert" },
+  { name: "Yasmina Beauty", logo: "yasmina-beauty" },
+  { name: "Bespoke Clinics", logo: "bespoke-clinics" },
+  { name: "Omar Marketing", logo: "omar-marketing" },
+  { name: "Blue Mesh", logo: "blue-mesh" },
+  { name: "Omega Implants" },
+  { name: "Prestij Emlak" },
+  { name: "TAKU", logo: "taku" },
+  { name: "Ubuntu Taxi", logo: "ubuntu-taxi" },
+  { name: "Chef's", logo: "chefs-burger" },
+  { name: "Italy Pizza", logo: "italy-pizza" },
+  { name: "WATERBOY", logo: "waterboy" },
+  { name: "Promex" },
+  { name: "Pasgianos" },
+];
+
+/* The mark for each way to reach me, by its label. */
+export const reachIcons: Record<string, string> = {
+  WhatsApp: "whatsapp",
+  LinkedIn: "linkedin",
+  Instagram: "instagram",
+  GitHub: "github",
+  Behance: "behance",
+  Dribbble: "dribbble",
+  "500px": "500px",
+  Facebook: "facebook",
+};

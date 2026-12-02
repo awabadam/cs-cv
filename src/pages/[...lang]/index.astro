@@ -1,12 +1,22 @@
 ---
 import type { GetStaticPaths } from "astro";
 import Clip from "@/components/Clip.astro";
+import Icon from "@/components/Icon.astro";
+import Logo from "@/components/Logo.astro";
 import Pic from "@/components/Pic.astro";
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import Words from "@/components/Words.astro";
 import WorkGrid from "@/components/WorkGrid.astro";
-import { experience as en, expertise as enSkills, socialLinks } from "@/data/content";
+import {
+  clients,
+  companies,
+  experience as en,
+  expertise as enSkills,
+  reachIcons,
+  socialLinks,
+  tools,
+} from "@/data/content";
 import { groupsFor, images, plain, projectsFor } from "@/data/work";
 import { localize } from "@/i18n/data";
 import { localized, locales, ui, type Locale } from "@/i18n/ui";
@@ -30,8 +40,14 @@ const skills = [
   [tx.technical, expertise.technical],
 ] as const;
 
+const wall = [
+  [tx.clients.workedAt, companies],
+  [tx.clients.workedFor, clients],
+] as const;
+
 /* Every other way to reach me, under the email: label, what is shown, the address (none for
-   the city). Ten of them, so they make even rows at every width. */
+   the city). Each has a mark: a brand's own, or an outline for the phone, city and site. */
+const marks: Record<string, string> = { ...reachIcons, [tx.phone]: "phone", [tx.basedIn]: "pin", [tx.studioSite]: "globe" };
 const reach: [string, string, string?][] = [
   [tx.phone, PHONE, `tel:${PHONE.replaceAll(" ", "")}`],
   ["WhatsApp", `wa.me/${PHONE.replace(/\D/g, "")}`, `https://wa.me/${PHONE.replace(/\D/g, "")}`],
@@ -223,6 +239,35 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
       </ol>
     </section>
 
+    {/* Clients & companies: a wall of logos in one ink, a hairline cell each, where I have worked
+        and then who I have worked for. */}
+    <section class="wrap section" aria-labelledby="clients">
+      <h2 id="clients" class="head">
+        {tx.clients.title} <span class="text-muted">{companies.length + clients.length}</span>
+      </h2>
+      <div class="grid gap-y-12">
+        {
+          wall.map(([label, list]) => (
+            <div class="lift grid gap-x-6 gap-y-4 md:grid-cols-12">
+              <p class="label md:col-span-3">
+                {label} <span class="text-muted">{list.length}</span>
+              </p>
+              <ul class="grid grid-cols-2 border-s border-t border-line sm:grid-cols-3 md:col-span-9 lg:grid-cols-5">
+                {list.map((c) => (
+                  <li
+                    class="flex h-28 items-center justify-center border-e border-b border-line px-5 sm:h-32"
+                    title={c.name}
+                  >
+                    <Logo name={c.name} file={c.logo} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))
+        }
+      </div>
+    </section>
+
     {/* Skills: each list set large and run on, a dot between and no item broken over a line.
         A phone has no room for that, so there it is one item a line. */}
     <section class="wrap section" aria-labelledby="skills">
@@ -249,6 +294,19 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
             </div>
           ))
         }
+        <div class="lift grid gap-x-6 gap-y-4 md:grid-cols-12">
+          <p class="label md:col-span-3 md:pt-[0.6em]">
+            {tx.tools} <span class="text-muted">{tools.length}</span>
+          </p>
+          <ul class="flex flex-wrap gap-2 md:col-span-9" dir="ltr">
+            {tools.map((t) => (
+              <li class="flex items-center gap-2.5 rounded-full border border-line py-2 ps-3 pe-4 text-[15px]">
+                {t.icon ? <Icon name={t.icon} class="size-[18px] shrink-0" /> : <span class="size-[18px] shrink-0 rounded-full border border-current opacity-50" aria-hidden="true" />}
+                {t.name}
+              </li>
+            ))}
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -266,9 +324,9 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
         {EMAIL}
       </a>
       {/* A hairline row each on a phone (label, then the value at the far end), two columns
-          of them from a tablet, and on a wide screen five cells a row with the label over the
+          of them from a tablet, and on a wide screen four cells a row with the label over the
           value and the arrow in the corner. */}
-      <ul class="lift mt-14 grid gap-x-6 border-t border-line sm:mt-20 sm:grid-cols-2 lg:grid-cols-5">
+      <ul class="lift mt-14 grid gap-x-6 border-t border-line sm:mt-20 sm:grid-cols-2 lg:grid-cols-4">
         {
           reach.map(([label, value, href]) => {
             const Tag = href ? "a" : "div";
@@ -280,19 +338,21 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
                   target={away ? "_blank" : undefined}
                   rel={away ? "noopener noreferrer" : undefined}
                   class:list={[
-                    "group grid grid-cols-[minmax(0,1fr)_auto_auto] items-baseline gap-x-4 border-b border-line py-3.5 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-y-4 lg:pb-6 lg:pt-4",
+                    "group grid grid-cols-[minmax(0,1fr)_auto_auto] items-center gap-x-4 border-b border-line py-3.5 lg:grid-cols-[minmax(0,1fr)_auto] lg:gap-y-4 lg:pb-6 lg:pt-4",
                     href && "hover:border-fg",
                   ]}
                 >
                   <span class="label text-muted group-hover:text-fg lg:col-start-1 lg:row-start-1">{label}</span>
-                  <span
-                    class="min-w-0 truncate text-[15px] lg:col-span-2 lg:row-start-2 xl:text-[17px]"
-                    dir={href ? "ltr" : undefined}
-                  >
-                    {value}
+                  <span class="flex min-w-0 items-center gap-2.5 lg:col-span-2 lg:row-start-2">
+                    {marks[label] && <Icon name={marks[label]} class="size-[18px] shrink-0" />}
+                    {/* A number or handle still reads left to right, but sits beside its mark at the
+                        start of the cell, in either language. */}
+                    <span class="min-w-0 truncate text-[15px] xl:text-[17px]">
+                      {href ? <bdi dir="ltr">{value}</bdi> : value}
+                    </span>
                   </span>
                   <span
-                    class:list={["text-muted group-hover:text-fg lg:col-start-2 lg:row-start-1", !href && "invisible"]}
+                    class:list={["text-muted group-hover:text-fg rtl:-scale-x-100 lg:col-start-2 lg:row-start-1", !href && "invisible"]}
                     aria-hidden="true"
                   >
                     ↗
