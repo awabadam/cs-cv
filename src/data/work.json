@@ -1918,7 +1918,7 @@
    "id": "ubuntu-taxi",
    "client": "Ubuntu Taxi",
    "title": "Brand & Launch",
-   "year": "2019",
+   "year": "2018–2019",
    "sector": "Ride-hailing app, Khartoum",
    "disciplines": [
     "Identity",
@@ -1963,7 +1963,7 @@
    "facts": [
     {
      "k": "Deliverables",
-     "v": "Logo · launch posts · six-post usage guide · photo edits"
+     "v": "Logo · event and launch posts · six-post usage guide · photo edits"
     },
     {
      "k": "Play Store",
@@ -2022,6 +2022,42 @@
        {
         "img": "ub-end",
         "cap": "End card: the reversed lockup on striped charcoal, with the store badge and handles"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Event Posts",
+     "note": "Two square posts from July 2018, made from one blurred car photo: a teaser, then a post for the day itself. The Arabic gives the venue: “صالة التنوير المعرفي شرق الساحه الخضراء” means the Tanweer Al-Maarifi hall, east of the Green Square.",
+     "rows": [
+      [
+       {
+        "img": "ubx-loading",
+        "cap": "Teaser: the lockup over a loading bar"
+       },
+       {
+        "img": "ubx-happening",
+        "cap": "On the day, with the venue in Arabic"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "More 2019 Posts",
+     "note": "“Guess who's back” announced the app on Google Play in July 2019. “We Go Where You Go” comes from the same month's Illustrator file; the map on the phone is the app's own screen, not my design. The last post, from the October launch set, puts the mark on a phone beside a car.",
+     "rows": [
+      [
+       {
+        "img": "ubx-guess",
+        "cap": "Guess who's back, over light trails on a night road"
+       },
+       {
+        "img": "ubx-wgwyg",
+        "cap": "We Go Where You Go, with both store badges"
+       },
+       {
+        "img": "ubx-brand",
+        "cap": "The mark on a phone beside a car"
        }
       ]
      ]
@@ -2811,8 +2847,8 @@
   {
    "id": "italy-pizza",
    "client": "Italy Pizza",
-   "title": "Menu System",
-   "year": "2020",
+   "title": "Rebrand & Menu System",
+   "year": "2017–2020",
    "sector": "Restaurant, Khartoum",
    "disciplines": [
     "Print menu",
@@ -2820,40 +2856,60 @@
     "Arabic / English"
    ],
    "kind": [
+    "brand",
     "print",
-    "campaign"
+    "campaign",
+    "motion"
    ],
    "palette": [
     {
-     "hex": "#F5EF1D",
+     "hex": "#FFF200",
      "name": "Yellow",
      "source": "sampled"
     },
     {
-     "hex": "#060505",
+     "hex": "#231F20",
      "name": "Black",
+     "source": "sampled"
+    },
+    {
+     "hex": "#EB3228",
+     "name": "Red",
+     "source": "sampled"
+    },
+    {
+     "hex": "#48A73F",
+     "name": "Green",
      "source": "sampled"
     }
    ],
-   "summary": "A bilingual printed trifold menu, rebuilt as twenty square social plates in Arabic and English, for a restaurant in Khartoum.",
+   "summary": "A new identity, delivery mark and packaging for a Khartoum pizza restaurant, carried into a bilingual trifold menu and social plates.",
    "copy": [
     {
      "lead": "The brief.",
-     "text": "One menu, two places it had to live: folded in a customer’s hands, and scrolling past them on a phone. The same prices, the same dishes, two completely different reading situations."
+     "text": "Italy Pizza & Broast is a pizza and broasted-chicken restaurant in Khartoum with its own delivery line, 2613. My first jobs for it used the earlier running-man logo: a short logo reveal in 2017 and a wide counter ad in 2018. Then came a new identity and packaging, and later a menu that had to live in two places: folded in a customer’s hands, and scrolling past them on a phone."
     },
     {
-     "lead": "What I did.",
-     "text": "Set the printed trifold first — full range, both languages on one sheet, priced. Then rebuilt it for social: twenty square plates, one per category, each produced twice — Arabic and English — so the feed could speak to either customer without a translated screenshot."
+     "lead": "The rebrand.",
+     "text": "I presented the new identity in October 2018: a hand-lettered ITALY PIZZA wordmark whose A is a pizza slice, a small Italian-flag mark, a palette of yellow, black, red and green, and a bilingual slogan. I gave the 2613 delivery line its own mark, then carried the system onto a range of takeaway boxes and a set of menu-board stickers."
+    },
+    {
+     "lead": "The menus.",
+     "text": "I designed six cover options, then set the printed trifold — full range, both languages on one sheet, priced. Then I rebuilt it for social: twenty square plates, one per category, each produced twice — Arabic and English — so the feed could speak to either customer without a translated screenshot."
     },
     {
      "lead": "The result.",
-     "text": "A menu that holds its prices and its appetite appeal at trifold scale and at thumbnail scale, in two languages."
+     "text": "The slice wordmark, the slogan and the 2613 mark run through the boxes, the printed menu and the 2020 social plates. The menu holds its prices and its appetite appeal at trifold scale and at thumbnail scale, in two languages."
     }
    ],
    "facts": [
     {
      "k": "Deliverables",
-     "v": "Printed trifold menu · 20 social plates · bilingual throughout"
+     "v": "Logo reveal · counter ad · identity and delivery mark · packaging range · menu-board stickers · menu covers · printed trifold menu · 20 social plates"
+    },
+    {
+     "k": "Languages",
+     "v": "Arabic and English throughout"
     },
     {
      "k": "Categories",
@@ -2861,7 +2917,7 @@
     },
     {
      "k": "Tools",
-     "v": "Illustrator · Photoshop · InDesign"
+     "v": "Illustrator · Photoshop · InDesign · After Effects"
     }
    ],
    "link": null,
@@ -2870,6 +2926,112 @@
     "cap": "The printed trifold"
    },
    "sections": [
+    {
+     "title": "Before the Rebrand",
+     "note": "Early work around the restaurant's earlier running-man ITALY logo: a short logo reveal in 2017, and two directions for a wide 8×4 counter ad in August 2018, both built around the 2613 delivery line. “ايطالي طعم ياخدك بعيداً” means Italy: a taste that takes you far; “إتصل الآن” means call now.",
+     "rows": [
+      [
+       {
+        "img": "pzx-reveal",
+        "cap": "Logo reveal for the earlier running-man logo, 2017"
+       }
+      ],
+      [
+       {
+        "img": "pzx-counter-1",
+        "cap": "Counter ad, option 1: the hotline over flying toppings"
+       },
+       {
+        "img": "pzx-counter-2",
+        "cap": "Counter ad, option 2: meal, hotline and social handles"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "A New Identity",
+     "note": "Presented in October 2018 as “Option 1”. The A in ITALY is a pizza slice, a small Italian-flag mark sits under the wordmark, and the palette is yellow, black, red and green. The slogan “طعم.. يأخذك بعيدا” (ta‘m.. ya’khudhak ba‘īdan) means a taste that takes you far, and the English version is A taste that takes you there. The 2613 delivery line got its own mark: a rider on a scooter.",
+     "rows": [
+      [
+       {
+        "img": "pzx-sign",
+        "cap": "Round shop sign, from the presentation"
+       },
+       {
+        "img": "pzx-logo-build",
+        "cap": "How the logo is built: the A as a pizza slice, the flag colours, the free space"
+       }
+      ],
+      [
+       {
+        "img": "pzx-palette",
+        "cap": "The logo on each brand colour, and the palette"
+       },
+       {
+        "img": "pzx-delivery",
+        "cap": "The 2613 delivery mark and its tags in three colours"
+       }
+      ],
+      [
+       {
+        "img": "pzx-aframe",
+        "cap": "A-frame board with the slogan in Arabic and English"
+       },
+       {
+        "img": "pzx-poster",
+        "cap": "Wall poster mock-up"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Packaging and Menu Board",
+     "note": "November 2018. Each box was drawn as a print-ready dieline, covered in a pattern of pizza slices, with the flag stripe over the lid and the 2613 mark on the side. Tall menu-board stickers followed the same month.",
+     "rows": [
+      [
+       {
+        "img": "pzx-boxes",
+        "cap": "The box range in six colourways"
+       },
+       {
+        "img": "pzx-boxes-meal",
+        "cap": "Larger boxes in the same colourways"
+       }
+      ],
+      [
+       {
+        "img": "pzx-pizza-box",
+        "cap": "Pizza box print layout"
+       },
+       {
+        "img": "pzx-family-box",
+        "cap": "Super family box dieline, red version"
+       }
+      ],
+      [
+       {
+        "img": "pzx-sticker-strips",
+        "cap": "Menu-board sticker; “وجبة إستربس” (wajbat istrips) means strips meal"
+       },
+       {
+        "img": "pzx-sticker-logo",
+        "cap": "Menu-board sticker with the new logo"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Menu Cover Options",
+     "note": "Six cover options for the 2019 menu redesign. Number 5, the plain white one, became the cover panel of the printed trifold below.",
+     "rows": [
+      [
+       {
+        "img": "pzx-covers",
+        "cap": "Six cover options, 2019"
+       }
+      ]
+     ]
+    },
     {
      "title": "The Printed Menu, Flat",
      "note": "Both sides of the trifold, flat. Arabic and English run in the same table rather than on facing panels, so the sheet stays one menu instead of becoming two — and a mixed table can order from a single page.",
@@ -3129,116 +3291,727 @@
    ]
   },
   {
-   "id": "photography",
-   "client": "Photography",
-   "title": "& Retouching",
-   "year": "Ongoing",
-   "sector": "Product & street",
+   "id": "boost",
+   "client": "Boost",
+   "title": "Company Profile & Social Posts",
+   "year": "2018–2019",
+   "sector": "Digital marketing agency, Khartoum",
    "disciplines": [
-    "Photography",
-    "Batch workflows"
+    "Company profile",
+    "Social posts",
+    "Video"
    ],
    "kind": [
-    "photo"
+    "print",
+    "campaign",
+    "motion"
    ],
    "palette": [
     {
-     "hex": "#131921",
-     "name": "Near-black",
+     "hex": "#13293D",
+     "name": "Navy",
      "source": "sampled"
     },
     {
-     "hex": "#F7AB3D",
-     "name": "Lamp amber",
+     "hex": "#69B0C1",
+     "name": "Light blue",
      "source": "sampled"
     },
     {
-     "hex": "#EEBE60",
-     "name": "Sunset gold",
+     "hex": "#448D98",
+     "name": "Teal",
      "source": "sampled"
     }
    ],
-   "summary": "Product and street photography across Egypt and Sudan on a Canon EOS 600D, plus daily Instagram retouching.",
+   "summary": "Company profile and social posts for Boost, the Khartoum marketing agency where I was the graphic designer, in its existing identity",
    "copy": [
     {
-     "lead": "The practice.",
-     "text": "The quiet half of the work: photography and retouching that the campaigns in this portfolio are built on."
+     "lead": "The brief.",
+     "text": "Boost was a digital marketing agency in Khartoum, and I was its graphic designer in 2018 and 2019. Next to the client work, the agency needed a company profile to send to clients and a steady feed for its own pages."
     },
     {
-     "lead": "Photography.",
-     "text": "Product and street work shot across Egypt and Sudan on a Canon EOS 600D; a daily Instagram retouching and photomanipulation discipline that keeps the eye sharp between briefs."
+     "lead": "What I did.",
+     "text": "The logo and its colours were already in place; I worked within them. A 22-page company profile, and posts for the agency’s pages from July 2018 to February 2019. I also cut a one-minute video on the daloka, the Sudanese drum, and set its Arabic titles."
     },
     {
-     "lead": "At scale.",
-     "text": "At Saphire Dent, the standardization of the clinical before/after capture workflow (consistent framing, lighting, and staging) cut revision rounds and multiplied batch-editing throughput via Photoshop Actions pipelines."
+     "lead": "The result.",
+     "text": "The same navy, light blue and pale circles run from the profile pages to the post footers and the video’s corner logo."
     }
    ],
    "facts": [
     {
-     "k": "Kit",
-     "v": "Canon EOS 600D · Lightroom · Photoshop"
+     "k": "Role",
+     "v": "In-house graphic designer"
     },
     {
-     "k": "Production",
-     "v": "Batch pipelines · studio workflow standardization"
+     "k": "Deliverables",
+     "v": "22-page company profile · social posts · one-minute video"
+    },
+    {
+     "k": "Tools",
+     "v": "Illustrator · InDesign · Premiere"
     }
    ],
    "link": null,
    "cover": {
-    "img": "photo-photography",
-    "cap": "Street & product photography — Egypt / Sudan"
+    "img": "bst-fb-cover",
+    "cap": "Facebook cover for Boost: “Time doesn’t wait. Why should you?” over a flip clock"
    },
    "sections": [
     {
-     "title": "Retouching",
-     "note": null,
+     "title": "Company Profile",
+     "note": "Twenty-two square pages, November 2018, after a July edition with the same layout: navy panels with curved edges and pale circles, and a numbered page for each service.",
      "rows": [
       [
        {
-        "img": "photo-daily-edits",
-        "cap": "Instagram Daily Edits — retouching & photomanipulation"
+        "img": "bst-profile-about",
+        "cap": "About Us, on a navy band with a curved edge"
+       },
+       {
+        "img": "bst-profile-philosophy",
+        "cap": "Philosophy, with the line “our success is measured by our client’s satisfaction”"
+       },
+       {
+        "img": "bst-profile-approach",
+        "cap": "The approach in four steps: listening, planning, engaging, delivering"
+       }
+      ],
+      [
+       {
+        "img": "bst-profile-services",
+        "cap": "Services: seven areas, each with a line icon"
+       },
+       {
+        "img": "bst-profile-branding",
+        "cap": "Service page 02, Online Branding"
+       },
+       {
+        "img": "bst-profile-why",
+        "cap": "Why work with us: four reasons, numbered like the services"
        }
       ]
      ]
     },
     {
-     "title": "Selected Frames",
-     "note": "Portrait frames — architecture, product and light, shot on a Canon EOS 600D and graded in Lightroom.<br>Landscape frames — product still life, and the city after dark.<br>Low light on purpose. Most of these are single-source: one lamp, one window, one skyline — which is the same discipline the clinical before / after workflow needed, only with the drama left in.",
+     "title": "Social Media",
+     "note": "Posts for Boost’s own pages, mostly in Arabic. Every post shares one footer: the logo on the left, the social icons and BoostSudan on the right. Titles sit in a rounded light-blue tag on white, or in large white type on navy. The daloka video runs a minute over archive photos, illustrations and performance footage. The footage and photos aren’t mine; the titles and the cut are, and the loop here is its opening titles.",
      "rows": [
       [
        {
-        "img": "photo-minaret",
-        "cap": null
+        "img": "bst-post-gourd",
+        "cap": "“إسمو شنو؟” (ismo shinu?), what’s it called? A series on everyday Sudanese objects"
        },
        {
-        "img": "photo-watch-p1",
-        "cap": null
+        "img": "bst-post-handbag",
+        "cap": "The same series on navy: “اسمها شنو؟” (isimha shinu?), what’s it called? over a leather handbag"
        },
        {
-        "img": "photo-watch-d",
-        "cap": null
-       },
-       {
-        "img": "photo-plant",
-        "cap": null
-       },
-       {
-        "img": "photo-sunset",
-        "cap": null
+        "img": "bst-post-markoub",
+        "cap": "“مركوبك ياتو مركوب؟” (markoubak yatu markoub?), which markoub is yours? The markoub is the Sudanese leather slipper"
        }
       ],
       [
        {
-        "img": "photo-lens",
-        "cap": null
+        "img": "bst-daloka",
+        "cap": "Opening of the daloka video: “صوت الدلوكة” (sawt al-daloka), the sound of the daloka, then “لكن شنو أصل الدلوكة؟” (lakin shinu asl al-daloka?), but where does the daloka come from?"
        },
        {
-        "img": "photo-lantern",
-        "cap": null
+        "img": "bst-post-vpn",
+        "cap": "Virtual Private Network: a shield in the brand blues"
        },
        {
-        "img": "photo-city",
-        "cap": null
+        "img": "bst-post-mental-health",
+        "cap": "World Mental Health Day (al-yawm al-alami lil-sihha al-nafsiya), 10 October"
+       }
+      ],
+      [
+       {
+        "img": "bst-post-hiring",
+        "cap": "Hiring ad: “we’re hiring”, with design-app initials (Ai, Ps, Pr, Ae, Id, 3D) around it and HR@boost.sd"
+       },
+       {
+        "img": "bst-post-services",
+        "cap": "The post that pointed to the site: “تعرف على خدماتنا من خلال الموقع” (ta’arraf ala khadamatna min khilal al-mawqi’), see our services on the website"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pasgianos",
+   "client": "Pasgianos",
+   "title": "3D Bottles & Campaigns",
+   "year": "2018",
+   "sector": "Soft drinks, Khartoum",
+   "disciplines": [
+    "3D product renders",
+    "Ad visual",
+    "Social media",
+    "Product photography"
+   ],
+   "kind": [
+    "3d",
+    "campaign",
+    "photo"
+   ],
+   "palette": [
+    {
+     "hex": "#139A4E",
+     "name": "Pasgianos green",
+     "source": "sampled"
+    },
+    {
+     "hex": "#FF2C41",
+     "name": "Shield red",
+     "source": "sampled"
+    },
+    {
+     "hex": "#650E28",
+     "name": "Maroon",
+     "source": "sampled"
+    },
+    {
+     "hex": "#61DA23",
+     "name": "Lime",
+     "source": "sampled"
+    }
+   ],
+   "summary": "Blender bottle renders and an ad visual, Ramadan and Then vs Now posts, and a product shoot for a Sudanese soft-drink maker.",
+   "copy": [
+    {
+     "lead": "The brief.",
+     "text": "Pasgianos is a Sudanese soft-drink company that also makes Forat and Aseel drinks. It was a client of Boost, the digital marketing agency in Khartoum where I worked, and this is the work I did for it in 2018: 3D product images, social posts and a product shoot."
+    },
+    {
+     "lead": "What I did.",
+     "text": "I modelled the bottles in Blender, wrapped them in the client’s label artwork and lit them for studio shots and close-ups. For an ad visual, the cap pops off in a red splash and the label peels away into particles. Over Ramadan I designed a competition post, the #THEN_VS_NOW series and daily tips for the brand’s accounts. In November I photographed the Forat and Aseel bottles in the studio."
+    },
+    {
+     "lead": "The result.",
+     "text": "The renders run from February to November 2018, from the first 330 ml bottle to Forat and Aseel. The posts share one hashtag, #نكهة_تتحدى_الزمن, “a flavour that defies time”: the competition looks for old bottles, and Then vs Now sets the old label beside the new one."
+    }
+   ],
+   "facts": [
+    {
+     "k": "Agency",
+     "v": "Boost, Khartoum"
+    },
+    {
+     "k": "Deliverables",
+     "v": "Bottle renders · ad visual · competition, Then vs Now and daily posts · product photos"
+    },
+    {
+     "k": "Tools",
+     "v": "Blender · Photoshop · Illustrator · Canon EOS 600D and Lightroom"
+    }
+   ],
+   "link": null,
+   "cover": {
+    "img": "pas-cover",
+    "cap": "The ad visual: the cap flies off in a red splash and the label peels away into particles"
+   },
+   "sections": [
+    {
+     "title": "3D Bottles",
+     "note": "The 330 ml bottle, modelled and lit in Blender and wrapped in the client’s label artwork. The red splash is a fluid simulation. February to July 2018.",
+     "rows": [
+      [
+       {
+        "img": "pas-ad-unwrap",
+        "cap": "Early render for the ad: the label unwinding from the bottle"
+       },
+       {
+        "img": "pas-ad-breakup",
+        "cap": "The label breaking up behind the splash"
+       }
+      ],
+      [
+       {
+        "img": "pas-red-glow",
+        "cap": "The 330 ml bottle against a red glow, February 2018"
+       },
+       {
+        "img": "pas-two-sizes",
+        "cap": "Small and large bottles on blue-grey, May 2018"
+       }
+      ],
+      [
+       {
+        "img": "pas-three-sizes",
+        "cap": "Three bottle sizes"
+       },
+       {
+        "img": "pas-condensation",
+        "cap": "Close-up with condensation"
+       },
+       {
+        "img": "pas-glass",
+        "cap": "A glass etched with the shield and the Arabic name, بزيانوس"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Forat and Aseel",
+     "note": "Two more drinks from the same company, rendered in September and November 2018 with their own labels (client artwork). فرات, Forat, means sweet fresh water; أصيل, Aseel, means authentic.",
+     "rows": [
+      [
+       {
+        "img": "pas-forat-orange",
+        "cap": "Forat orange, November 2018"
+       },
+       {
+        "img": "pas-aseel",
+        "cap": "Aseel pear (“كمثرى” means pear), tilted"
+       },
+       {
+        "stack": [
+         {
+          "img": "pas-forat-splash",
+          "cap": "Forat water with a splash and the cap flying off, September 2018"
+         },
+         {
+          "img": "pas-forat-lemon",
+          "cap": "The same pose in green, for lemon"
+         }
+        ]
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Then vs Now",
+     "note": "#THEN_VS_NOW set the bottle beside Khartoum landmarks, old and new, with a short caption in English: the old maroon label for then, the current green one for now. May 2018.",
+     "rows": [
+      [
+       {
+        "stack": [
+         {
+          "img": "pas-tvn-now",
+          "cap": "Now: the Corinthia Hotel, Khartoum"
+         },
+         {
+          "img": "pas-tvn-then",
+          "cap": "Then: the Khalifa House Museum, Omdurman"
+         }
+        ]
+       },
+       {
+        "img": "pas-tvn-old",
+        "cap": "Flat bottle with the old label"
+       },
+       {
+        "img": "pas-tvn-new",
+        "cap": "And with the current label"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Social & Ramadan",
+     "note": "Posts for the brand’s social accounts through Ramadan and Eid 2018, each with the hashtag #نكهة_تتحدى_الزمن, “a flavour that defies time”.",
+     "rows": [
+      [
+       {
+        "img": "pas-competition",
+        "cap": "Competition: “عاوز تكسب 5,000 جنيه” asks who wants to win 5,000 pounds by finding and photographing an old bottle"
+       },
+       {
+        "img": "pas-ramadan",
+        "cap": "Ramadan Mubarak over a skyline of Khartoum landmarks"
+       },
+       {
+        "img": "pas-water",
+        "cap": "Water tip with a Forat bottle: drink at least eight glasses a day"
+       },
+       {
+        "img": "pas-coffee",
+        "cap": "Coffee tip, a green stroke drawn around the glass"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Product Photography",
+     "note": "A studio shoot of Forat and Aseel bottles in November 2018, backlit or rim-lit on a reflective black surface. Six frames were retouched; three of them are here, with one unretouched frame.",
+     "rows": [
+      [
+       {
+        "img": "pas-photo-orange",
+        "cap": "Forat orange on a blue gradient, retouched"
+       },
+       {
+        "img": "pas-photo-lemon",
+        "cap": "Forat lemon on green, retouched"
+       },
+       {
+        "img": "pas-photo-aseel",
+        "cap": "Aseel malt drink on a warm backdrop, retouched"
+       },
+       {
+        "img": "pas-photo-dark",
+        "cap": "Forat orange rim-lit on black, unretouched"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "promex",
+   "client": "Promex",
+   "title": "Product Photos & Social Posts",
+   "year": "2018",
+   "sector": "Full-cream milk powder",
+   "disciplines": [
+    "Product photography",
+    "Lifestyle photography",
+    "Social media posts"
+   ],
+   "kind": [
+    "photo",
+    "campaign"
+   ],
+   "palette": [
+    {
+     "hex": "#06683A",
+     "name": "Promex green",
+     "source": "sampled"
+    },
+    {
+     "hex": "#E5DE09",
+     "name": "Pack yellow",
+     "source": "sampled"
+    },
+    {
+     "hex": "#B90F45",
+     "name": "Pack red",
+     "source": "sampled"
+    },
+    {
+     "hex": "#C69C00",
+     "name": "Amber backdrop",
+     "source": "sampled"
+    }
+   ],
+   "summary": "A tea-table shoot, studio packshots and social posts for a milk powder brand, made as client work at Boost in Khartoum.",
+   "copy": [
+    {
+     "lead": "The brief.",
+     "text": "This was client work at Boost, the agency in Khartoum where I worked in 2018. Promex is a full-cream milk powder sold in a yellow, green and red pack, in 500g and 2.5kg sizes. The brand needed product images for its social media pages."
+    },
+    {
+     "lead": "What I did.",
+     "text": "I shot two sets on a Canon EOS 600D and edited them in Lightroom. The first is a tea table: a white tea set, cups of milky tea, biscuits and the packs, shot indoors on a checked cloth and then outside in daylight. The second is a studio session of both pack sizes from the front, back, side and at an angle. In Photoshop I set the packs on a yellow gradient, with the weight in large type and the name in English and Arabic. I also made square posts and a cover banner for the brand’s pages."
+    },
+    {
+     "lead": "The result.",
+     "text": "53 edited lifestyle frames, 42 packshots of which nine are finished images on yellow, and a set of posts that all carry the green wordmark and the line “جودة تستحق الثقة”, quality that deserves trust."
+    }
+   ],
+   "facts": [
+    {
+     "k": "Deliverables",
+     "v": "Lifestyle shoot · studio packshots · social posts · cover banner"
+    },
+    {
+     "k": "Made at",
+     "v": "Boost, Khartoum (client work)"
+    },
+    {
+     "k": "Tools",
+     "v": "Canon EOS 600D · Lightroom Classic · Photoshop"
+    }
+   ],
+   "link": null,
+   "cover": {
+    "img": "pmx-cover",
+    "cap": "Tea table with both pack sizes, a teapot, milky tea and biscuits"
+   },
+   "sections": [
+    {
+     "title": "Tea table",
+     "note": "Two set-ups shot on the same day: indoors on a checked tablecloth, then outside with a red-leaved plant out of focus behind the table. The full edited set is 53 frames.",
+     "rows": [
+      [
+       {
+        "img": "pmx-tea-wide",
+        "cap": "Both pack sizes behind the tea set"
+       },
+       {
+        "img": "pmx-tea-close",
+        "cap": "Lower and closer, the front cup in focus"
+       },
+       {
+        "img": "pmx-garden-tall",
+        "cap": "Outside: the pack and a cup in daylight"
+       }
+      ],
+      [
+       {
+        "img": "pmx-garden",
+        "cap": "The outdoor set-up, wide"
+       },
+       {
+        "img": "pmx-cup-pack",
+        "cap": "Milky tea, the pack soft behind it"
+       }
+      ],
+      [
+       {
+        "img": "pmx-teapot-frame",
+        "cap": "The pack framed by the teapot handle"
+       },
+       {
+        "img": "pmx-cup-above",
+        "cap": "Tea and biscuits from above"
+       },
+       {
+        "img": "pmx-cup-yellow",
+        "cap": "Close-up past a blur of yellow pack"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Packshots",
+     "note": "A studio session of both sizes on a pale paper backdrop. Nine frames became finished images on a yellow gradient, the weight set large behind the pack and “حليب مجفف كامل الدسم”, full-cream milk powder, under the name.",
+     "rows": [
+      [
+       {
+        "img": "pmx-both-yellow",
+        "cap": "Both sizes on yellow, 500g and 2.5KG"
+       }
+      ],
+      [
+       {
+        "img": "pmx-500-front",
+        "cap": "500g, front"
+       },
+       {
+        "img": "pmx-500-back",
+        "cap": "500g, back"
+       },
+       {
+        "img": "pmx-2kg-angled",
+        "cap": "2.5kg, at an angle"
+       }
+      ],
+      [
+       {
+        "img": "pmx-set-both",
+        "cap": "The studio set, black flags at the edges"
+       },
+       {
+        "img": "pmx-set-500",
+        "cap": "500g at an angle on the paper backdrop"
+       },
+       {
+        "img": "pmx-set-2kg",
+        "cap": "2.5kg from the front"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Social posts",
+     "note": "Square posts and a page cover for @promexsd. Each sets the pack in a styled scene under the green wordmark.",
+     "rows": [
+      [
+       {
+        "img": "pmx-banner",
+        "cap": "Cover banner: the pack and a glass of milk on a table, cows behind"
+       }
+      ],
+      [
+       {
+        "img": "pmx-post-quality",
+        "cap": "“الجودة بروميكس”, quality is Promex"
+       },
+       {
+        "img": "pmx-post-soup",
+        "cap": "Recipe: “شوربة الشوفان بالحليب”, oat soup with milk"
+       },
+       {
+        "img": "pmx-post-parfait",
+        "cap": "The pack with a granola parfait"
+       },
+       {
+        "img": "pmx-post-pills",
+        "cap": "“المضادات الحيوية ممكن تعمل شنو!!”, what can antibiotics do!!"
+       }
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sequence",
+   "client": "Sequence Media Productions",
+   "title": "Studio Identity and Company Profile",
+   "year": null,
+   "sector": "Media production studio, Khartoum",
+   "disciplines": [
+    "Logo",
+    "Business cards",
+    "Company profile",
+    "Print"
+   ],
+   "kind": [
+    "brand",
+    "print"
+   ],
+   "palette": [
+    {
+     "hex": "#011F4B",
+     "name": "Deep navy",
+     "source": "copy"
+    },
+    {
+     "hex": "#03396C",
+     "name": "Navy",
+     "source": "copy"
+    },
+    {
+     "hex": "#005B96",
+     "name": "Blue",
+     "source": "copy"
+    },
+    {
+     "hex": "#6497B1",
+     "name": "Steel blue",
+     "source": "copy"
+    },
+    {
+     "hex": "#B3CDE0",
+     "name": "Pale blue",
+     "source": "copy"
+    }
+   ],
+   "summary": "Logo, business cards and company profiles for Sequence, the Khartoum production studio I co-founded and led creatively.",
+   "copy": [
+    {
+     "lead": "The brief.",
+     "text": "I co-founded Sequence, a media production studio in Khartoum, and led its creative work. The studio offered photography, video, graphic design, motion graphics, infographics and 3D product visuals. It needed an identity, and a profile to show clients what it did."
+    },
+    {
+     "lead": "What I did.",
+     "text": "I designed the logo: five offset bars in shades of blue beside a spaced-out wordmark. I took it onto business cards and a landscape company profile, where the bars come back as tabs holding the studio's social links. Later I redrew the logo heavier and rebuilt the profile around the studio's projects, including branding and animation I had made for clients."
+    },
+    {
+     "lead": "The result.",
+     "text": "The studio used the identity on its cards, profiles and social pages, under the handle @SequenceSD. The profile went through several editions; the November 2018 one and the April 2019 update are shown here, with a graduation invitation made as a studio job."
+    }
+   ],
+   "facts": [
+    {
+     "k": "Role",
+     "v": "Co-founder and creative lead"
+    },
+    {
+     "k": "Deliverables",
+     "v": "Logo · business cards · company profiles · invitation"
+    },
+    {
+     "k": "Typefaces",
+     "v": "Dustismo · Bank Gothic"
+    },
+    {
+     "k": "Tools",
+     "v": "Illustrator · Photoshop"
+    }
+   ],
+   "link": null,
+   "cover": {
+    "img": "seq-2019-cover",
+    "cap": "Cover of the 2019 company profile"
+   },
+   "sections": [
+    {
+     "title": "Identity",
+     "note": "The first logo stacks five offset bars in the palette's blues beside a thin “Sequence Production” wordmark. The 2019 version is heavier and reads Sequence Productions.",
+     "rows": [
+      [
+       {
+        "img": "seq-logo",
+        "cap": "The 2019 logo"
+       },
+       {
+        "img": "seq-logo-sheet",
+        "cap": "The first logo with its palette and typeface"
+       }
+      ],
+      [
+       {
+        "img": "seq-card-front",
+        "cap": "Business card front, the bars run off the edge"
+       },
+       {
+        "img": "seq-card-back",
+        "cap": "Card back in navy"
+       },
+       {
+        "img": "seq-card-back-2",
+        "cap": "A second card back with the side-by-side lock-up"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Company profile, 2018",
+     "note": "Seventeen landscape pages: who the studio is, how it works and what it offers, with the bar tabs carrying the social links.",
+     "rows": [
+      [
+       {
+        "img": "seq-profile-cover",
+        "cap": "Profile cover"
+       },
+       {
+        "img": "seq-process",
+        "cap": "Process, step one: “We start with, Why?”"
+       }
+      ],
+      [
+       {
+        "img": "seq-services",
+        "cap": "The six services, with the apps behind them"
+       },
+       {
+        "img": "seq-links",
+        "cap": "Closing page with the studio's social handle"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "The 2019 update",
+     "note": "The April 2019 edition sets white panels on navy and steel-blue curves and shows the studio's projects.",
+     "rows": [
+      [
+       {
+        "img": "seq-2019-services",
+        "cap": "Services page"
+       },
+       {
+        "img": "seq-2019-branding",
+        "cap": "Branding page: my identity for Future Directions, an agricultural company"
+       },
+       {
+        "img": "seq-2019-animation",
+        "cap": "Animation page: storyboard frames I drew for an Orange Corners explainer"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "A studio job",
+     "note": "An A4 invitation for Nile Valley School's class of 2019 graduation ceremony, on Saturday 13 April 2019.",
+     "rows": [
+      [
+       {
+        "img": "seq-nile-valley",
+        "cap": "Graduation invitation, gold frame over a yellow wash"
        }
       ]
      ]
@@ -3902,46 +4675,6 @@
    "w": 1107,
    "h": 450
   },
-  "photo-city": {
-   "w": 731,
-   "h": 488
-  },
-  "photo-daily-edits": {
-   "w": 803,
-   "h": 628
-  },
-  "photo-lantern": {
-   "w": 731,
-   "h": 488
-  },
-  "photo-lens": {
-   "w": 731,
-   "h": 488
-  },
-  "photo-minaret": {
-   "w": 388,
-   "h": 654
-  },
-  "photo-photography": {
-   "w": 803,
-   "h": 628
-  },
-  "photo-plant": {
-   "w": 436,
-   "h": 654
-  },
-  "photo-sunset": {
-   "w": 436,
-   "h": 654
-  },
-  "photo-watch-d": {
-   "w": 420,
-   "h": 654
-  },
-  "photo-watch-p1": {
-   "w": 436,
-   "h": 654
-  },
   "pizza-ar-calz": {
    "w": 680,
    "h": 680
@@ -4477,6 +5210,388 @@
   "zo-wordmarks": {
    "w": 2000,
    "h": 1250
+  },
+  "bst-fb-cover": {
+   "w": 1920,
+   "h": 747
+  },
+  "bst-profile-about": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-profile-philosophy": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-profile-approach": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-profile-services": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-profile-branding": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-profile-why": {
+   "w": 1601,
+   "h": 1600
+  },
+  "bst-post-gourd": {
+   "w": 1020,
+   "h": 1020
+  },
+  "bst-post-handbag": {
+   "w": 1020,
+   "h": 1020
+  },
+  "bst-post-markoub": {
+   "w": 1020,
+   "h": 1020
+  },
+  "bst-daloka": {
+   "w": 720,
+   "h": 720,
+   "video": true
+  },
+  "bst-post-vpn": {
+   "w": 1020,
+   "h": 1020
+  },
+  "bst-post-mental-health": {
+   "w": 1020,
+   "h": 1020
+  },
+  "bst-post-hiring": {
+   "w": 1000,
+   "h": 1000
+  },
+  "bst-post-services": {
+   "w": 1020,
+   "h": 1020
+  },
+  "pas-cover": {
+   "w": 2000,
+   "h": 720
+  },
+  "pas-ad-unwrap": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-ad-breakup": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-red-glow": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-two-sizes": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-three-sizes": {
+   "w": 1080,
+   "h": 1920
+  },
+  "pas-condensation": {
+   "w": 1080,
+   "h": 1920
+  },
+  "pas-glass": {
+   "w": 1080,
+   "h": 1920
+  },
+  "pas-forat-orange": {
+   "w": 1125,
+   "h": 2000
+  },
+  "pas-aseel": {
+   "w": 1125,
+   "h": 2000
+  },
+  "pas-forat-splash": {
+   "w": 1986,
+   "h": 1430
+  },
+  "pas-forat-lemon": {
+   "w": 1500,
+   "h": 1080
+  },
+  "pas-tvn-now": {
+   "w": 1000,
+   "h": 476
+  },
+  "pas-tvn-then": {
+   "w": 1000,
+   "h": 476
+  },
+  "pas-tvn-old": {
+   "w": 1445,
+   "h": 1327
+  },
+  "pas-tvn-new": {
+   "w": 1445,
+   "h": 1327
+  },
+  "pas-competition": {
+   "w": 1001,
+   "h": 1000
+  },
+  "pas-ramadan": {
+   "w": 2000,
+   "h": 2000
+  },
+  "pas-water": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pas-coffee": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pas-photo-orange": {
+   "w": 1199,
+   "h": 2000
+  },
+  "pas-photo-lemon": {
+   "w": 1206,
+   "h": 2000
+  },
+  "pas-photo-aseel": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pas-photo-dark": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pmx-cover": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-tea-wide": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pmx-tea-close": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pmx-garden-tall": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pmx-garden": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-cup-pack": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-teapot-frame": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-cup-above": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-cup-yellow": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-both-yellow": {
+   "w": 2000,
+   "h": 1360
+  },
+  "pmx-500-front": {
+   "w": 2000,
+   "h": 1360
+  },
+  "pmx-500-back": {
+   "w": 2000,
+   "h": 1360
+  },
+  "pmx-2kg-angled": {
+   "w": 2000,
+   "h": 1360
+  },
+  "pmx-set-both": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-set-500": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-set-2kg": {
+   "w": 2000,
+   "h": 1333
+  },
+  "pmx-banner": {
+   "w": 2000,
+   "h": 778
+  },
+  "pmx-post-quality": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pmx-post-soup": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pmx-post-parfait": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pmx-post-pills": {
+   "w": 1000,
+   "h": 1000
+  },
+  "seq-2019-cover": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-logo": {
+   "w": 1920,
+   "h": 1080
+  },
+  "seq-logo-sheet": {
+   "w": 1600,
+   "h": 900
+  },
+  "seq-card-front": {
+   "w": 1600,
+   "h": 915
+  },
+  "seq-card-back": {
+   "w": 1600,
+   "h": 915
+  },
+  "seq-card-back-2": {
+   "w": 1600,
+   "h": 915
+  },
+  "seq-profile-cover": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-process": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-services": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-links": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-2019-services": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-2019-branding": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-2019-animation": {
+   "w": 1754,
+   "h": 1241
+  },
+  "seq-nile-valley": {
+   "w": 1240,
+   "h": 1754
+  },
+  "pzx-reveal": {
+   "w": 900,
+   "h": 450,
+   "video": true
+  },
+  "pzx-counter-1": {
+   "w": 2000,
+   "h": 1000
+  },
+  "pzx-counter-2": {
+   "w": 2000,
+   "h": 1000
+  },
+  "pzx-sign": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-logo-build": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-palette": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-delivery": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-aframe": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-poster": {
+   "w": 1988,
+   "h": 1406
+  },
+  "pzx-boxes": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pzx-boxes-meal": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pzx-pizza-box": {
+   "w": 2000,
+   "h": 1872
+  },
+  "pzx-family-box": {
+   "w": 1995,
+   "h": 1500
+  },
+  "pzx-sticker-strips": {
+   "w": 1004,
+   "h": 1989
+  },
+  "pzx-sticker-logo": {
+   "w": 729,
+   "h": 1920
+  },
+  "pzx-covers": {
+   "w": 1060,
+   "h": 1080
+  },
+  "ubx-loading": {
+   "w": 2000,
+   "h": 2000
+  },
+  "ubx-happening": {
+   "w": 2000,
+   "h": 2000
+  },
+  "ubx-guess": {
+   "w": 2000,
+   "h": 2000
+  },
+  "ubx-wgwyg": {
+   "w": 2000,
+   "h": 2000
+  },
+  "ubx-brand": {
+   "w": 1000,
+   "h": 1000
   }
  }
 }

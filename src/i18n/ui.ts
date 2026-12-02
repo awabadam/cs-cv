@@ -23,9 +23,10 @@ export const localeOf = (url: URL): Locale => {
   return first === "ar" || first === "tr" ? first : "en";
 };
 
-/* A page's path with the locale taken off: "/ar/work/x" → "/work/x", "/tr" → "/". */
+/* A page's path with the locale taken off: "/ar/work/x" → "/work/x", "/tr" → "/". The build names
+   the home page index.html, which is no path of its own. */
 export const unlocalized = (url: URL) =>
-  url.pathname.replace(/\.html$/, "").replace(/^\/(ar|tr)(?=\/|$)/, "") || "/";
+  url.pathname.replace(/(\/index)?\.html$/, "").replace(/^\/(ar|tr)(?=\/|$)/, "") || "/";
 
 /* A site path in a locale: ("/work/x", "ar") → "/ar/work/x", ("/#work", "tr") → "/tr#work". */
 export const localized = (path: string, l: Locale) =>
@@ -36,7 +37,7 @@ type Strings = {
   role: string;
   description: string;
   share: string;
-  nav: { work: string; about: string; experience: string; skills: string; contact: string };
+  nav: { work: string; archive: string; about: string; experience: string; skills: string; contact: string };
   sections: string;
   language: string;
   hero: { title: string; muted: string; intro: string };
@@ -61,7 +62,6 @@ type Strings = {
   listSep: string;
   allWork: string;
   next: string;
-  allProjects: (n: number) => string;
   moreWork: string;
   project: string;
   scope: string;
@@ -80,6 +80,9 @@ type Strings = {
   theme: string;
   themes: { auto: string; light: string; dark: string };
   notFound: { title: string; heading: string; body: string; back: string };
+  /* The archive of earlier work (/archive), and the link to it under the work index. */
+  archive: { link: string; back: string; title: string; muted: string; intro: string; description: string };
+  more: { link: (n: number) => string; title: string; muted: string; intro: string; description: string };
 };
 
 export const ui: Record<Locale, Strings> = {
@@ -89,7 +92,7 @@ export const ui: Record<Locale, Strings> = {
     description:
       "Work and CV of Awab Elkhalil — brand identity, campaigns, websites and products, designed and built end to end. Based in Istanbul.",
     share: "Brand identity, campaigns, websites and products — designed and built end to end.",
-    nav: { work: "Work", about: "About", experience: "Experience", skills: "Skills", contact: "Contact" },
+    nav: { work: "Work", archive: "Archive", about: "About", experience: "Experience", skills: "Skills", contact: "Contact" },
     sections: "Sections",
     language: "Language",
     hero: {
@@ -141,7 +144,6 @@ export const ui: Record<Locale, Strings> = {
     listSep: ", ",
     allWork: "← All work",
     next: "Next",
-    allProjects: (n) => `All ${n} projects →`,
     moreWork: "More work",
     project: "project",
     scope: "Scope",
@@ -159,6 +161,23 @@ export const ui: Record<Locale, Strings> = {
     nextImage: "Next image",
     theme: "Colour theme",
     themes: { auto: "Auto", light: "Light", dark: "Dark" },
+    archive: {
+      link: "Earlier work, 2014–2020 →",
+      back: "← Archive",
+      title: "Earlier work,",
+      muted: "2014–2020.",
+      intro:
+        "Six years in Khartoum, from university to the studio I co-founded: client work, agency work at Boost and work of my own. These are the smaller projects, a few pictures each; the bigger ones are under More projects.",
+      description: "Earlier work by Awab Elkhalil from Khartoum, 2014–2020: logos, print, campaigns, 3D, motion and photography.",
+    },
+    more: {
+      link: (n) => `More projects (${n}) →`,
+      title: "More projects,",
+      muted: "2017–2026.",
+      intro:
+        "The other projects with a page of their own, from Khartoum and Istanbul. The smaller projects of 2014–2020 are in the archive, a few pictures each.",
+      description: "More projects by Awab Elkhalil, 2017–2026: brands, sites, campaigns, print and 3D for clients in Khartoum and Istanbul.",
+    },
     notFound: {
       title: "Nothing here",
       heading: "Nothing here.",
@@ -173,7 +192,7 @@ export const ui: Record<Locale, Strings> = {
     description:
       "أعمال أواب الخليل وسيرته الذاتية — هويات بصرية وحملات ومواقع ومنتجات، صممها وبناها من البداية إلى النهاية. مقيم في إسطنبول.",
     share: "هويات بصرية وحملات ومواقع ومنتجات — صممها وبناها من البداية إلى النهاية.",
-    nav: { work: "الأعمال", about: "نبذة", experience: "الخبرات", skills: "المهارات", contact: "تواصل" },
+    nav: { work: "الأعمال", archive: "الأرشيف", about: "نبذة", experience: "الخبرات", skills: "المهارات", contact: "تواصل" },
     sections: "الأقسام",
     language: "اللغة",
     hero: {
@@ -225,7 +244,6 @@ export const ui: Record<Locale, Strings> = {
     listSep: "، ",
     allWork: "→ كل الأعمال",
     next: "التالي",
-    allProjects: (n) => `كل المشاريع (${n}) ←`,
     moreWork: "أعمال أخرى",
     project: "المشروع",
     scope: "النطاق",
@@ -243,6 +261,23 @@ export const ui: Record<Locale, Strings> = {
     nextImage: "الصورة التالية",
     theme: "سمة الألوان",
     themes: { auto: "تلقائي", light: "فاتح", dark: "داكن" },
+    archive: {
+      link: "أعمال سابقة، 2014–2020 ←",
+      back: "→ الأرشيف",
+      title: "أعمال سابقة،",
+      muted: "2014–2020.",
+      intro:
+        "ست سنوات في الخرطوم، من الجامعة إلى الاستوديو الذي شاركت في تأسيسه: أعمال للعملاء، وأعمال في وكالة Boost، وأعمال خاصة بي. هنا المشاريع الأصغر ببضع صور لكل منها؛ أما الأكبر ففي «مشاريع أخرى».",
+      description: "أعمال سابقة لأواب الخليل من الخرطوم، 2014–2020: شعارات ومطبوعات وحملات وتصميم ثلاثي الأبعاد وموشن وتصوير.",
+    },
+    more: {
+      link: (n) => `مشاريع أخرى (${n}) ←`,
+      title: "مشاريع أخرى،",
+      muted: "2017–2026.",
+      intro:
+        "بقية المشاريع التي لها صفحاتها الخاصة، من الخرطوم وإسطنبول. المشاريع الأصغر من 2014–2020 في الأرشيف، ببضع صور لكل منها.",
+      description: "مشاريع أخرى لأواب الخليل، 2017–2026: هويات ومواقع وحملات ومطبوعات وتصميم ثلاثي الأبعاد لعملاء في الخرطوم وإسطنبول.",
+    },
     notFound: {
       title: "لا شيء هنا",
       heading: "لا شيء هنا.",
@@ -257,7 +292,7 @@ export const ui: Record<Locale, Strings> = {
     description:
       "Awab Elkhalil'in işleri ve özgeçmişi — marka kimliği, kampanyalar, web siteleri ve ürünler; uçtan uca tasarlandı ve geliştirildi. İstanbul'da.",
     share: "Marka kimliği, kampanyalar, web siteleri ve ürünler — uçtan uca tasarlandı ve geliştirildi.",
-    nav: { work: "İşler", about: "Hakkımda", experience: "Deneyim", skills: "Yetkinlikler", contact: "İletişim" },
+    nav: { work: "İşler", archive: "Arşiv", about: "Hakkımda", experience: "Deneyim", skills: "Yetkinlikler", contact: "İletişim" },
     sections: "Bölümler",
     language: "Dil",
     hero: {
@@ -309,7 +344,6 @@ export const ui: Record<Locale, Strings> = {
     listSep: ", ",
     allWork: "← Tüm işler",
     next: "Sıradaki",
-    allProjects: (n) => `Tüm projeler (${n}) →`,
     moreWork: "Diğer işler",
     project: "proje",
     scope: "Kapsam",
@@ -327,6 +361,23 @@ export const ui: Record<Locale, Strings> = {
     nextImage: "Sonraki görsel",
     theme: "Renk teması",
     themes: { auto: "Otomatik", light: "Açık", dark: "Koyu" },
+    archive: {
+      link: "Önceki işler, 2014–2020 →",
+      back: "← Arşiv",
+      title: "Önceki işler,",
+      muted: "2014–2020.",
+      intro:
+        "Hartum'da altı yıl, üniversiteden kurucu ortağı olduğum stüdyoya: müşteri işleri, Boost ajansındaki işler ve kendi çalışmalarım. Burada küçük projeler var, her biri birkaç görselle; büyükler Diğer projeler sayfasında.",
+      description: "Awab Elkhalil'in Hartum'daki önceki işleri, 2014–2020: logolar, basılı işler, kampanyalar, 3D, hareketli grafik ve fotoğraf.",
+    },
+    more: {
+      link: (n) => `Diğer projeler (${n}) →`,
+      title: "Diğer projeler,",
+      muted: "2017–2026.",
+      intro:
+        "Kendi sayfası olan diğer projeler, Hartum ve İstanbul'dan. 2014–2020 arasının küçük projeleri arşivde, her biri birkaç görselle.",
+      description: "Awab Elkhalil'in diğer projeleri, 2017–2026: Hartum ve İstanbul'daki müşteriler için marka, web sitesi, kampanya, basılı iş ve 3D.",
+    },
     notFound: {
       title: "Burada bir şey yok",
       heading: "Burada bir şey yok.",

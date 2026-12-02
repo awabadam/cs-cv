@@ -5,17 +5,18 @@ import { localeOf, localized, ui } from "@/i18n/ui";
 
 /* The bar on every page: the name, the links, then language and theme. It sticks to the top
    and draws in to a floating pill once the page scrolls (global.css). The links are the home
-   page's sections, or the page's own (the slot) where it has some. On a phone they fold away
-   behind a menu button and open out of the pill in large type. */
+   page's sections and the archive, or the page's own (the slot) where it has some. On a phone
+   they fold away behind a menu button and open out of the pill in large type. */
 const l = localeOf(Astro.url);
 const tx = ui[l];
 const own = Astro.slots.has("default");
 
 const sections = [
-  [tx.nav.work, "work"],
-  [tx.nav.about, "about"],
-  [tx.nav.experience, "experience"],
-  [tx.nav.contact, "contact"],
+  [tx.nav.work, "/#work"],
+  [tx.nav.archive, "/archive"],
+  [tx.nav.about, "/#about"],
+  [tx.nav.experience, "/#experience"],
+  [tx.nav.contact, "/#contact"],
 ] as const;
 ---
 
@@ -40,8 +41,8 @@ const sections = [
       <div class="links-in">
         <nav aria-label={tx.sections} class:list={["sections flex gap-5 text-muted", own && "sm:hidden"]}>
           {
-            sections.map(([label, id], i) => (
-              <a href={localized(`/#${id}`, l)} class="hover:text-fg" style={`--i: ${i}`}>
+            sections.map(([label, href], i) => (
+              <a href={localized(href, l)} class="hover:text-fg" style={`--i: ${i}`}>
                 {label}
               </a>
             ))

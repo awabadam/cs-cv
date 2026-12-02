@@ -18,6 +18,7 @@ import { narrowCovers, systemCovers } from "../src/data/covers.ts";
 import { SKIP_KEYS, translatable } from "../src/i18n/keys.ts";
 
 const work = JSON.parse(fs.readFileSync("src/data/work.json", "utf8"));
+const archive = JSON.parse(fs.readFileSync("src/data/archive.json", "utf8"));
 
 /* Text written in src/data/work.ts itself rather than in the data. */
 const EXTRA = [
@@ -58,6 +59,7 @@ const walk = (v: unknown, key = ""): void => {
 };
 
 walk(work.projects);
+walk(archive.eras);
 walk(Object.values(systemCovers));
 walk(Object.values(narrowCovers));
 walk(Object.values(studies));

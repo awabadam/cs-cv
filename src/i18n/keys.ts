@@ -2,7 +2,7 @@
 
 /* Fields that hold identifiers, links and codes, never prose. */
 export const SKIP_KEYS = new Set([
-  "id", "img", "kind", "hex", "source", "href", "slug", "url", "preview", "src", "number", "display",
+  "id", "img", "thumb", "kind", "hex", "source", "href", "slug", "url", "preview", "src", "number", "display",
 ]);
 
 /* Prose has a letter in it; a bare domain, path or handle ("saphiredent.com") does not count. */

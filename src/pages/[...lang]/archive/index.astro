@@ -1,0 +1,61 @@
+---
+import type { GetStaticPaths } from "astro";
+import ArchiveCard from "@/components/ArchiveCard.astro";
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import Words from "@/components/Words.astro";
+import { archiveFor } from "@/data/archive";
+import { localized, locales, ui, type Locale } from "@/i18n/ui";
+import Base from "@/layouts/Base.astro";
+
+/* Earlier work at /archive, /ar/archive and /tr/archive: the smaller projects of those years by era, a
+   card each, each card the way to its own page (archive/[slug].astro). */
+export const getStaticPaths = (() =>
+  locales.map((l) => ({ params: { lang: l === "en" ? undefined : l }, props: { l } }))) satisfies GetStaticPaths;
+
+const l: Locale = Astro.props.l;
+const tx = ui[l];
+const eras = archiveFor(l);
+/* Each era can be linked to by the first word of its English title: #university, #personal … */
+const anchors = archiveFor("en").map((e) => e.title.split(" ")[0].toLowerCase());
+const title = tx.archive.link.replace(/\s*[←→]$/, "");
+const cardSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw";
+---
+
+<Base title={title} description={tx.archive.description} share={{ title, description: tx.archive.description }}>
+  <SiteHeader>
+    <a href={localized("/#work", l)} class="text-muted hover:text-fg">{tx.allWork}</a>
+  </SiteHeader>
+
+  <main>
+    <div class="wrap pt-14 pb-10 sm:pt-24 sm:pb-14">
+      <h1 class="display rise">
+        <Words text={tx.archive.title} />{" "}
+        <span class="text-muted"><Words text={tx.archive.muted} /></span>
+      </h1>
+      <p class="mt-6 max-w-[62ch] text-muted">{tx.archive.intro}</p>
+    </div>
+
+    {
+      eras.map((e, i) => (
+        <section id={anchors[i]} class="wrap section scroll-mt-6" aria-labelledby={`era-${i}`}>
+          <div class="head flex flex-wrap items-baseline gap-x-6 gap-y-2">
+            <h2 id={`era-${i}`}>
+              {e.title} <span class="text-muted">{e.years}</span>
+            </h2>
+            {e.note && <p class="text-sm normal-case tracking-normal text-muted max-w-[80ch]">{e.note}</p>}
+          </div>
+          <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+            {e.projects.map((p) => (
+              <li>
+                <ArchiveCard project={p} sizes={cardSizes} />
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))
+    }
+  </main>
+
+  <SiteFooter />
+</Base>

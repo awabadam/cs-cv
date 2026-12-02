@@ -1,0 +1,3317 @@
+{
+ "eras": [
+  {
+   "title": "Personal work",
+   "years": "2014–2019",
+   "note": "Photography, 3D, illustration and motion of my own.",
+   "projects": [
+    {
+     "id": "M-07",
+     "slug": "3d-objects",
+     "client": "",
+     "title": "3D objects",
+     "year": "2014–2018",
+     "kind": [
+      "3d",
+      "product"
+     ],
+     "cap": "Everyday objects and product ideas modelled and rendered in Blender: bottles, a backpack, a car and a phone",
+     "imgs": [
+      {
+       "img": "ar-p02-1",
+       "cap": "Water bottle lit by a blue glow"
+      },
+      {
+       "img": "ar-p05-1",
+       "cap": "Mini Cooper at sunset; only a small copy survives"
+      },
+      {
+       "img": "ar-p25-4",
+       "cap": "NeoKlein, a sports water bottle, tilted in a dark studio"
+      },
+      {
+       "img": "ar-p09-1",
+       "cap": "iPhone X, three-quarter view"
+      },
+      {
+       "img": "ar-p04-1",
+       "cap": "Backpack, modelled from pencil sketches"
+      },
+      {
+       "img": "ar-p18-1",
+       "cap": "Concept sketch of a jug with an hourglass body and an open handle"
+      },
+      {
+       "img": "ar-p02-5",
+       "cap": "Computer mouse on an orange backdrop"
+      },
+      {
+       "img": "ar-p02-6",
+       "cap": "Incidence perfume bottle with gold liquid, on white"
+      },
+      {
+       "img": "ar-p02-7",
+       "cap": "Samsung Galaxy Grand Prime in black, front and back"
+      },
+      {
+       "img": "ar-p02-8",
+       "cap": "White vases on a tiled floor"
+      },
+      {
+       "img": "ar-p02-9",
+       "cap": "White vases on a tiled floor from a low angle, in portrait"
+      },
+      {
+       "img": "ar-p02-10",
+       "cap": "Labelled orange drink bottle against a glowing orange backdrop"
+      },
+      {
+       "img": "ar-p02-11",
+       "cap": "Coffee cup beside a coffee pack labelled “البن” (al-bunn), which means coffee"
+      },
+      {
+       "img": "ar-p02-12",
+       "cap": "Wooden ladder-back chair on white"
+      },
+      {
+       "img": "ar-p02-13",
+       "cap": "Square coffee mug on a wooden floor"
+      },
+      {
+       "img": "ar-p02-14",
+       "cap": "Steel travel mug on a dark tabletop"
+      },
+      {
+       "img": "ar-p02-15",
+       "cap": "Black spray bottle with blue rings, rim-lit on black"
+      },
+      {
+       "img": "ar-p02-16",
+       "cap": "White spray bottle on grey"
+      },
+      {
+       "img": "ar-p02-17",
+       "cap": "Glasses beside Awab's name in 3D letters, a wide banner"
+      },
+      {
+       "img": "ar-p05-3",
+       "cap": "Red convertible on a teal backdrop; only a small copy survives"
+      },
+      {
+       "img": "ar-p09-3",
+       "cap": "Turntable from the front round to the back with the camera bump"
+      },
+      {
+       "img": "ar-p25-5",
+       "cap": "Eid greeting post: “كل سنة و إنتو طيبين” (kull sana w intu tayyibin) means happy holidays"
+      },
+      {
+       "img": "ar-p25-6",
+       "cap": "Eid greeting as a wide Twitter cover, with the bottle tilted"
+      },
+      {
+       "img": "ar-p25-7",
+       "cap": "Green bottle with a blue flip cap on light grey"
+      },
+      {
+       "img": "ar-p25-8",
+       "cap": "Orange clay render, an early form study"
+      },
+      {
+       "img": "ar-p25-9",
+       "cap": "Clay render of the bottle tilted on orange"
+      }
+     ],
+     "thumb": "ar-m07-0"
+    },
+    {
+     "id": "P-01",
+     "slug": "3d-interior-renders",
+     "client": "",
+     "title": "3D interior renders",
+     "year": "2014–2018",
+     "kind": [
+      "3d"
+     ],
+     "cap": "Interior and scene renders made in Blender, from a concrete corridor to an isometric bedroom",
+     "imgs": [
+      {
+       "img": "ar-p01-1",
+       "cap": "Ribbed concrete corridor with light through the arches, signed"
+      },
+      {
+       "img": "ar-p01-2",
+       "cap": "Living room on a terrace at sunset"
+      },
+      {
+       "img": "ar-p01-3",
+       "cap": "Bright living room with concrete walls"
+      },
+      {
+       "img": "ar-p01-4",
+       "cap": "Isometric bedroom, 2018"
+      },
+      {
+       "img": "ar-p01-5",
+       "cap": "Lantern on a windowsill at night, with a full moon outside"
+      },
+      {
+       "img": "ar-p01-6",
+       "cap": "Dark living room with wall shelves and a sectional sofa"
+      },
+      {
+       "img": "ar-p01-7",
+       "cap": "White sectional sofa on a dark backdrop"
+      },
+      {
+       "img": "ar-p01-8",
+       "cap": "Potted plant in an office by a window"
+      },
+      {
+       "img": "ar-p01-9",
+       "cap": "Cover banner of floating white spheres"
+      },
+      {
+       "img": "ar-p01-10",
+       "cap": "Lit display cabinet with pottery on its shelves"
+      },
+      {
+       "img": "ar-p01-11",
+       "cap": "Bed with a turquoise cover beside a small plant, 2015"
+      }
+     ],
+     "thumb": "ar-p01-0"
+    },
+    {
+     "id": "M-08",
+     "slug": "blender-experiments",
+     "client": "",
+     "title": "Blender experiments",
+     "year": "2015–2019",
+     "kind": [
+      "3d"
+     ],
+     "cap": "Single Blender renders, each testing a technique: lighting, glass, depth of field, light shafts and a moon",
+     "imgs": [
+      {
+       "img": "ar-p03-1",
+       "cap": "Field of seed-head flowers"
+      },
+      {
+       "img": "ar-p12-1",
+       "cap": "Translucent columns lit from above"
+      },
+      {
+       "img": "ar-p23-1",
+       "cap": "Moon in a starfield with a faint nebula"
+      },
+      {
+       "img": "ar-p03-2",
+       "cap": "Ice cube on stone"
+      },
+      {
+       "img": "ar-p03-3",
+       "cap": "Glass shading test on a decanter"
+      },
+      {
+       "img": "ar-p03-4",
+       "cap": "Cartoon boy with glasses, in colour and as a clay render"
+      },
+      {
+       "img": "ar-p03-5",
+       "cap": "Ramadan lantern glowing on a reflective floor"
+      },
+      {
+       "img": "ar-p03-6",
+       "cap": "Looking up from a dark cave to a bright opening, signed"
+      },
+      {
+       "img": "ar-p03-7",
+       "cap": "Fluid simulation of water pouring onto a tray"
+      },
+      {
+       "img": "ar-p03-8",
+       "cap": "Plain cosmetic tube on a table by a window with blinds"
+      },
+      {
+       "img": "ar-p03-9",
+       "cap": "Glossy red toy car with its headlights on"
+      },
+      {
+       "img": "ar-p03-10",
+       "cap": "Dark disc with a glowing green ring, on navy"
+      },
+      {
+       "img": "ar-p03-11",
+       "cap": "Orange bag floating above a glowing floor"
+      },
+      {
+       "img": "ar-p03-12",
+       "cap": "All-white living room with a sofa and side table"
+      },
+      {
+       "img": "ar-p03-13",
+       "cap": "Orange and blue cubes bursting out in spiral arms, a frame from an animation"
+      },
+      {
+       "img": "ar-p03-14",
+       "cap": "Depth-of-field test, a white cube against a blurred garden"
+      },
+      {
+       "img": "ar-p03-15",
+       "cap": "Soft red and yellow glowing shape"
+      },
+      {
+       "img": "ar-p03-16",
+       "cap": "Black cat-like creature with pointed ears, on white"
+      },
+      {
+       "img": "ar-p03-17",
+       "cap": "Green and black lattice sphere, cropped, on white"
+      },
+      {
+       "img": "ar-p12-3",
+       "cap": "First version of the light columns, in teal"
+      },
+      {
+       "img": "ar-p23-3",
+       "cap": "Earlier version with a rougher moon surface"
+      }
+     ],
+     "thumb": "ar-m08-0"
+    },
+    {
+     "id": "P-06",
+     "slug": "book-covers",
+     "client": "",
+     "title": "Book covers",
+     "year": "2016",
+     "kind": [
+      "print"
+     ],
+     "cap": "Three minimal book covers: two for T. S. Eliot poems and one titled The Nile's Alligator",
+     "imgs": [
+      {
+       "img": "ar-p06-1",
+       "cap": "The Hollow Men, a white half-mask on purple"
+      },
+      {
+       "img": "ar-p06-2",
+       "cap": "The Wasteland, a small flower on green"
+      },
+      {
+       "img": "ar-p06-3",
+       "cap": "The Nile's Alligator, an alligator silhouette in green water"
+      }
+     ],
+     "thumb": "ar-p06-0"
+    },
+    {
+     "id": "P-10",
+     "slug": "substance-designer-material-tests",
+     "client": "",
+     "title": "Substance Designer material tests",
+     "year": "2017",
+     "kind": [
+      "3d"
+     ],
+     "cap": "Procedural materials built in Substance Designer and tested in Blender: metal, brick, tile and stone",
+     "imgs": [
+      {
+       "img": "ar-p10-1",
+       "cap": "Rusty tread plate with a steel cube"
+      },
+      {
+       "img": "ar-p10-2",
+       "cap": "Brick paving, micro-displacement test"
+      },
+      {
+       "img": "ar-p10-3",
+       "cap": "Tile material on a sphere"
+      },
+      {
+       "img": "ar-p10-4",
+       "cap": "Stone paving on a sphere"
+      },
+      {
+       "img": "ar-p10-5",
+       "cap": "Concrete floor tiles with a white sphere"
+      },
+      {
+       "img": "ar-p10-6",
+       "cap": "Concrete tiles on a sphere"
+      },
+      {
+       "img": "ar-p10-7",
+       "cap": "Concrete brick on a sphere"
+      },
+      {
+       "img": "ar-p10-8",
+       "cap": "Brick paving across a floor, seen from a low angle"
+      },
+      {
+       "img": "ar-p10-9",
+       "cap": "Brick micro-displacement test on a sphere, close up"
+      },
+      {
+       "img": "ar-p10-10",
+       "cap": "Glossy black tile material, close up on a sphere"
+      },
+      {
+       "img": "ar-p10-11",
+       "cap": "Grey tile material with fine scratches, on a sphere"
+      },
+      {
+       "img": "ar-p10-12",
+       "cap": "Dark blue-black tile material on a sphere"
+      },
+      {
+       "img": "ar-p10-13",
+       "cap": "Pale blue tile material on a sphere, rendered at 4K"
+      }
+     ],
+     "thumb": "ar-p10-0"
+    },
+    {
+     "id": "M-12",
+     "slug": "night-and-street-photography",
+     "client": "",
+     "title": "Night and street photography",
+     "year": "2018",
+     "kind": [
+      "photo"
+     ],
+     "cap": "Long exposures and night walks: light trails, a mosque, the Nile from sunset to night and lit streets",
+     "imgs": [
+      {
+       "img": "ar-p22-2",
+       "cap": "Light trails sweeping through a roundabout"
+      },
+      {
+       "img": "ar-p24-1",
+       "cap": "A mosque with a white dome at night"
+      },
+      {
+       "img": "ar-p26-2",
+       "cap": "Houseboats on the Nile at sunset"
+      },
+      {
+       "img": "ar-p26-1",
+       "cap": "Hotel tower reflected in the river at night"
+      },
+      {
+       "img": "ar-p36-1",
+       "cap": "Busy street at night"
+      },
+      {
+       "img": "ar-p22-1",
+       "cap": "Light trails on a highway between concrete walls"
+      },
+      {
+       "img": "ar-p22-3",
+       "cap": "Panoramic crop of the roundabout light trails"
+      },
+      {
+       "img": "ar-p24-5",
+       "cap": "Minaret, tiled arch and stairs at night"
+      },
+      {
+       "img": "ar-p24-6",
+       "cap": "Dome and blue-tiled arch behind a palm"
+      },
+      {
+       "img": "ar-p24-7",
+       "cap": "The mosque under the moon, vertical"
+      },
+      {
+       "img": "ar-p24-8",
+       "cap": "Side of the mosque with its curved staircase"
+      },
+      {
+       "img": "ar-p24-9",
+       "cap": "Dome and minaret against the night sky"
+      },
+      {
+       "img": "ar-p24-10",
+       "cap": "Prayer hall under the tiered chandelier"
+      },
+      {
+       "img": "ar-p24-11",
+       "cap": "Chandelier ring from directly below"
+      },
+      {
+       "img": "ar-p24-12",
+       "cap": "Lantern detail on the chandelier"
+      },
+      {
+       "img": "ar-p24-13",
+       "cap": "Hanging lanterns, vertical"
+      },
+      {
+       "img": "ar-p26-5",
+       "cap": "Sunset over the Nile and the skyline"
+      },
+      {
+       "img": "ar-p26-6",
+       "cap": "Boats on the river in golden light"
+      },
+      {
+       "img": "ar-p26-7",
+       "cap": "Hotel tower through backlit trees"
+      },
+      {
+       "img": "ar-p26-8",
+       "cap": "Hotel tower by day under a blue sky"
+      },
+      {
+       "img": "ar-p26-9",
+       "cap": "Hotel tower at night under a purple sky"
+      },
+      {
+       "img": "ar-p26-10",
+       "cap": "Riverbank lights reflected at night"
+      },
+      {
+       "img": "ar-p26-11",
+       "cap": "Bridge and riverbank at night"
+      },
+      {
+       "img": "ar-p36-5",
+       "cap": "Hazy orange street at night, a walker from behind"
+      },
+      {
+       "img": "ar-p36-6",
+       "cap": "Night street in black and white"
+      },
+      {
+       "img": "ar-p36-7",
+       "cap": "Apartment block at night"
+      },
+      {
+       "img": "ar-p36-8",
+       "cap": "Headlights across a dark car park"
+      },
+      {
+       "img": "ar-p36-9",
+       "cap": "Lens cap held up against street-light bokeh"
+      },
+      {
+       "img": "ar-p36-10",
+       "cap": "Glass jug with a straw against bokeh"
+      },
+      {
+       "img": "ar-p36-11",
+       "cap": "Night street from above, traffic and street lights"
+      }
+     ],
+     "thumb": "ar-m12-0"
+    },
+    {
+     "id": "M-13",
+     "slug": "still-life-and-plants",
+     "client": "",
+     "title": "Still life and plants",
+     "year": "2018",
+     "kind": [
+      "photo"
+     ],
+     "cap": "Low-key still lifes, mostly on black, and plant close-ups in muted colour",
+     "imgs": [
+      {
+       "img": "ar-p31-2",
+       "cap": "Brass coffee pot on yellow"
+      },
+      {
+       "img": "ar-p19-3",
+       "cap": "White flower buds on dark leaves"
+      },
+      {
+       "img": "ar-p31-4",
+       "cap": "Gold-rimmed watch on black"
+      },
+      {
+       "img": "ar-p19-1",
+       "cap": "Leaves with pale spots"
+      },
+      {
+       "img": "ar-p31-3",
+       "cap": "Blue perfume bottle"
+      },
+      {
+       "img": "ar-p19-4",
+       "cap": "Plant growing out of a bottle"
+      },
+      {
+       "img": "ar-p19-5",
+       "cap": "Yellow leaf held between two fingers"
+      },
+      {
+       "img": "ar-p19-6",
+       "cap": "Bright green shoot against a warm blur"
+      },
+      {
+       "img": "ar-p19-7",
+       "cap": "Dense leaves in muted green"
+      },
+      {
+       "img": "ar-p19-8",
+       "cap": "Small pale flower behind a green blur"
+      },
+      {
+       "img": "ar-p19-9",
+       "cap": "Wall edge with a cobweb and soft blur"
+      },
+      {
+       "img": "ar-p19-10",
+       "cap": "Cloudy dusk sky"
+      },
+      {
+       "img": "ar-p31-5",
+       "cap": "Blue flashlight with its beam across dark fabric"
+      },
+      {
+       "img": "ar-p31-6",
+       "cap": "Canon zoom lens lit from above on black"
+      },
+      {
+       "img": "ar-p31-7",
+       "cap": "50 mm lens on black"
+      },
+      {
+       "img": "ar-p31-8",
+       "cap": "Orange on black"
+      },
+      {
+       "img": "ar-p31-9",
+       "cap": "Blue perfume bottle against a yellow backdrop"
+      },
+      {
+       "img": "ar-p31-10",
+       "cap": "Old keypad phone on scratched tiles, in black and white"
+      },
+      {
+       "img": "ar-p31-11",
+       "cap": "Phone in a hexagon-textured case on black"
+      },
+      {
+       "img": "ar-p31-12",
+       "cap": "Black watch close-up at an angle"
+      },
+      {
+       "img": "ar-p31-13",
+       "cap": "Black watch side-on, its strap fading into the dark"
+      },
+      {
+       "img": "ar-p31-14",
+       "cap": "Black watch from above, vertical frame"
+      },
+      {
+       "img": "ar-p31-15",
+       "cap": "Watch with light glinting across its dial"
+      },
+      {
+       "img": "ar-p31-16",
+       "cap": "Watch in low light, light catching the rim"
+      },
+      {
+       "img": "ar-p31-17",
+       "cap": "Watch resting on a notebook"
+      }
+     ],
+     "thumb": "ar-m13-0"
+    },
+    {
+     "id": "M-10",
+     "slug": "logo-and-type-studies",
+     "client": "",
+     "title": "Logo and type studies",
+     "year": "2018–2019",
+     "kind": [
+      "brand"
+     ],
+     "cap": "Self-initiated logos and a type study: the Sudanese Designers mark, badges, Startup Boost and Super Gamer",
+     "imgs": [
+      {
+       "img": "ar-p21-1",
+       "cap": "SD mark with the name Sudanese Designers"
+      },
+      {
+       "img": "ar-p48-1",
+       "cap": "Negative space type study: letters cut and turned so the gaps form other letters"
+      },
+      {
+       "img": "ar-p35-1",
+       "cap": "Startup Boost, a folded blue B beside a two-line wordmark"
+      },
+      {
+       "img": "ar-p50-1",
+       "cap": "Super Gamer, a triangle with a lightning S between SUPER and GAMER"
+      },
+      {
+       "img": "ar-p21-3",
+       "cap": "Three badges in teal, dark grey and orange"
+      },
+      {
+       "img": "ar-p21-4",
+       "cap": "Monogram of an overlapping W and A"
+      },
+      {
+       "img": "ar-p21-5",
+       "cap": "Bold METRO wordmark reversed out of red"
+      },
+      {
+       "img": "ar-p21-6",
+       "cap": "Objective, a red hexagon O beside a spaced wordmark"
+      },
+      {
+       "img": "ar-p21-7",
+       "cap": "Objective lockups: horizontal, stacked and all black"
+      },
+      {
+       "img": "ar-p21-8",
+       "cap": "upmedia, a red rounded square with an upward triangle beside a lowercase wordmark"
+      },
+      {
+       "img": "ar-p21-9",
+       "cap": "Rounded white letter mark with a long red-orange shadow on black"
+      },
+      {
+       "img": "ar-p21-10",
+       "cap": "Striped letter mark with a red K between black bars"
+      },
+      {
+       "img": "ar-p21-11",
+       "cap": "Lowercase ae ligature reversed out of a black rounded shape"
+      },
+      {
+       "img": "ar-p21-12",
+       "cap": "The W and A monogram on its construction grid"
+      },
+      {
+       "img": "ar-p21-13",
+       "cap": "Demograph, a blue D topped with a soft-serve swirl and a ribbon wordmark"
+      },
+      {
+       "img": "ar-p21-14",
+       "cap": "Demograph drafts, from plain D shapes to the swirl"
+      },
+      {
+       "img": "ar-p21-15",
+       "cap": "Free Loader, a swirl mark in four lockups"
+      },
+      {
+       "img": "ar-p21-16",
+       "cap": "Burger Chip, burger mark and wordmark options in brown and orange"
+      },
+      {
+       "img": "ar-p35-4",
+       "cap": "Startup Boost stacked, the mark above the name"
+      },
+      {
+       "img": "ar-p35-5",
+       "cap": "Two takes on the Startup Boost mark"
+      },
+      {
+       "img": "ar-p48-3",
+       "cap": "The same type study in dark and light grey on white"
+      },
+      {
+       "img": "ar-p50-5",
+       "cap": "Super Gamer in blue and silver"
+      },
+      {
+       "img": "ar-p50-6",
+       "cap": "Two black versions of Super Gamer"
+      },
+      {
+       "img": "ar-p50-7",
+       "cap": "Drafts of the triangle S mark"
+      }
+     ],
+     "thumb": "ar-m10-0"
+    },
+    {
+     "id": "M-11",
+     "slug": "posts-for-my-own-accounts",
+     "client": "",
+     "title": "Posts for my own accounts",
+     "year": "2018–2019",
+     "kind": [
+      "campaign",
+      "3d",
+      "photo"
+     ],
+     "cap": "Posts for my own social accounts: 3D renders and photos with short lines, and a Ramadan greeting",
+     "imgs": [
+      {
+       "img": "ar-p28-1",
+       "cap": "3D lettering post. “التصميم دائما فيهو جديد” (at-tasmeem da'iman fihu jadid) means design always has something new"
+      },
+      {
+       "img": "ar-p30-1",
+       "cap": "“BRIGHT” post, with the type running behind a street lantern"
+      },
+      {
+       "img": "ar-p28-2",
+       "cap": "Glass drop post. “الحل في شنو؟” (al-hal fi shnu?) means what's the solution?"
+      },
+      {
+       "img": "ar-p32-1",
+       "cap": "Ramadan greeting with a teal crescent"
+      },
+      {
+       "img": "ar-p30-2",
+       "cap": "“PAUSE” post on a wristwatch panorama"
+      },
+      {
+       "img": "ar-p32-4",
+       "cap": "Lettering drafts for “رمضان كريم” (Ramadan Kareem), a Ramadan greeting"
+      },
+      {
+       "img": "ar-p28-5",
+       "cap": "Abstract glow render post in red and yellow layers"
+      },
+      {
+       "img": "ar-p28-6",
+       "cap": "Yellow colourway of the 3D Design lettering post"
+      },
+      {
+       "img": "ar-p30-5",
+       "cap": "Street lantern with bokeh"
+      },
+      {
+       "img": "ar-p30-6",
+       "cap": "Qur'an cover in black and white"
+      },
+      {
+       "img": "ar-p32-5",
+       "cap": "Banner version on a starry pattern"
+      },
+      {
+       "img": "ar-p32-6",
+       "cap": "Teal square with a white crescent and two sparkles"
+      }
+     ],
+     "thumb": "ar-m11-0"
+    },
+    {
+     "id": "P-39",
+     "slug": "80s-intro",
+     "client": "",
+     "title": "80s intro",
+     "year": "2019",
+     "kind": [
+      "motion",
+      "3d"
+     ],
+     "cap": "A 7.5-second synthwave-style title intro with a Blender palm-tree scene and a VHS look",
+     "imgs": [
+      {
+       "img": "ar-p39-1",
+       "cap": "“PROCRASTINATE” title over the palm-tree scene"
+      },
+      {
+       "img": "ar-p39-2",
+       "cap": "The full intro"
+      },
+      {
+       "img": "ar-p39-3",
+       "cap": "The Blender palm-tree render before grading"
+      },
+      {
+       "img": "ar-p39-4",
+       "cap": "The orange sunset palette at the start of the intro"
+      },
+      {
+       "img": "ar-p39-5",
+       "cap": "The Blender palm-tree render in motion, before grading"
+      }
+     ],
+     "thumb": "ar-p39-0"
+    }
+   ]
+  },
+  {
+   "title": "Boost",
+   "years": "2018–2019",
+   "note": "Work for clients of Boost, the digital marketing agency in Khartoum where I was a graphic designer. The posts, covers and presentations are mine; the brands and logos they carry are the clients’ own.",
+   "projects": [
+    {
+     "id": "B-01",
+     "slug": "al-baraka-bank-social-media-posts",
+     "client": "Al Baraka Bank",
+     "title": "Social media posts",
+     "year": "2018",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Posts for Al Baraka Bank, two of them for its Ma’ak mobile banking services.",
+     "imgs": [
+      {
+       "img": "ar-b01-1",
+       "cap": "Ma’ak services around the app’s logo, drawn with the bank’s own Ma’ak characters"
+      },
+      {
+       "img": "ar-b01-2",
+       "cap": "A phone linked to the Sudani, Zain and MTN networks"
+      },
+      {
+       "img": "ar-b01-3",
+       "cap": "Page post: a flower ringed with drop shapes from the bank’s logo"
+      }
+     ],
+     "thumb": "ar-b01-0"
+    },
+    {
+     "id": "B-08",
+     "slug": "hala-96-fm-radio-station-posts",
+     "client": "Hala 96 FM",
+     "title": "Radio station posts",
+     "year": "2018",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Arabic posts for a radio station on its magenta: programme posts, questions for listeners and Friday greetings.",
+     "imgs": [
+      {
+       "img": "ar-b08-1",
+       "cap": "“96 الأولى”, 96 the first, over a vintage radio"
+      },
+      {
+       "img": "ar-b08-2",
+       "cap": "“بتسمعنا من وين؟”, where do you listen to us from?"
+      },
+      {
+       "img": "ar-b08-3",
+       "cap": "“ايه هو برنامجك المفضل”, what’s your favourite programme?"
+      },
+      {
+       "img": "ar-b08-4",
+       "cap": "Friday greeting, “جمعة مباركة”, blessed Friday"
+      },
+      {
+       "img": "ar-b08-5",
+       "cap": "Friday greeting “جمعة مباركة” (jumu'a mubaraka), blessed Friday, over a lit mosque at dusk"
+      },
+      {
+       "img": "ar-b08-6",
+       "cap": "A heart-shaped red tree with “11,500 مرة في اليوم” (11,500 marra fil-yom), 11,500 times a day, and “#كفارة_وسلامتك” (kaffara wa salamtak), a get-well wish"
+      },
+      {
+       "img": "ar-b08-7",
+       "cap": "Pink October Facebook cover: the 96 FM logo beside a pink ribbon and “اكتوبر الوردي” (October al-wardi), pink October"
+      }
+     ],
+     "thumb": "ar-b08-0"
+    },
+    {
+     "id": "B-09",
+     "slug": "morouj-product-posts-and-cover",
+     "client": "Morouj",
+     "title": "Product posts and cover",
+     "year": "2018",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Product posts and a Facebook cover for the food brand Morouj, built around the client’s packshots.",
+     "imgs": [
+      {
+       "img": "ar-b09-1",
+       "cap": "Al Farasha rice, with the tagline “مروج بتكفينا”, roughly Morouj is all we need"
+      },
+      {
+       "img": "ar-b09-2",
+       "cap": "Alwadi milk powder"
+      },
+      {
+       "img": "ar-b09-3",
+       "cap": "Facebook cover with the product range"
+      },
+      {
+       "img": "ar-b09-4",
+       "cap": "Earlier Facebook cover: the range on dark green under a yellow paint splash, with “#مروج_بتكفينا” (Morouj bitakfina), Morouj is all we need"
+      }
+     ],
+     "thumb": "ar-b09-0"
+    },
+    {
+     "id": "M-06",
+     "slug": "xpel-product-posts-and-pink-october-covers",
+     "client": "Xpel",
+     "title": "Product posts and Pink October covers",
+     "year": "2018",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Posts for Xpel’s hair and body care range and its launch, and Pink October breast cancer awareness covers",
+     "imgs": [
+      {
+       "img": "ar-b22-1",
+       "cap": "Coconut Water shampoo and conditioner among palm leaves"
+      },
+      {
+       "img": "ar-b20-1",
+       "cap": "Pink October cover: the Xpel range, a white ribbon and the lettering"
+      },
+      {
+       "img": "ar-b22-2",
+       "cap": "Argan oil vials, the model cut to a white silhouette inside a splash"
+      },
+      {
+       "img": "ar-b22-3",
+       "cap": "Launch teaser: lips showing through torn yellow paper"
+      },
+      {
+       "img": "ar-b22-4",
+       "cap": "“مجموعة الميكاديميا”, the macadamia collection"
+      },
+      {
+       "img": "ar-b20-3",
+       "cap": "Pink October cover in white, with “#إفحصي_وطمنينا”, get checked and reassure us"
+      },
+      {
+       "img": "ar-b20-4",
+       "cap": "Pink October cover on dark grey: the Xpel range, a white ribbon and the lettering"
+      },
+      {
+       "img": "ar-b20-5",
+       "cap": "White and pink cover: the Xpel logo and “#إفحصي_وطمنينا” (ifhasi wa tammineena), get checked and reassure us, beside a large ribbon"
+      },
+      {
+       "img": "ar-b22-5",
+       "cap": "Tea tree shampoo and conditioner beside a backlit profile on black, “شامبو وبلسم tea tree” (shampoo wa balsam tea tree)"
+      },
+      {
+       "img": "ar-b22-6",
+       "cap": "Argan oil with a jar, green powder and leaves on orange"
+      },
+      {
+       "img": "ar-b22-7",
+       "cap": "Second launch teaser: orange lips through torn yellow paper"
+      },
+      {
+       "img": "ar-b22-8",
+       "cap": "Lip Silk lip balms held below a model's lips, her eyes hidden under a pink cap"
+      },
+      {
+       "img": "ar-b22-9",
+       "cap": "QR code card on orange, “امسح هنا” (imsah hina), scan here"
+      },
+      {
+       "img": "ar-b22-10",
+       "cap": "Text post asking “شنو أكتر حاجة نفعت معاك؟” (shinu aktar haja nafa'at ma'ak?), what helped you the most?"
+      }
+     ],
+     "thumb": "ar-m06-0"
+    },
+    {
+     "id": "B-23",
+     "slug": "balance-general-trading-mutlu-battery-posts",
+     "client": "Balance General Trading",
+     "title": "MUTLU battery posts",
+     "year": "2019",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Two posts for MUTLU car batteries, sold by Balance General Trading, each with an 18-month guarantee badge.",
+     "imgs": [
+      {
+       "img": "ar-b23-1",
+       "cap": "“قوة خيالية”, fantastic power: the batteries beside a rearing horse"
+      },
+      {
+       "img": "ar-b23-2",
+       "cap": "A single battery with the 18-month guarantee badge"
+      }
+     ],
+     "thumb": "ar-b23-0"
+    }
+   ]
+  },
+  {
+   "title": "Client work in Khartoum",
+   "years": "2016–2020",
+   "note": "Logos, print, posts and motion for businesses in Khartoum.",
+   "projects": [
+    {
+     "id": "K-02",
+     "slug": "mining-engineering-department-omdurman-islamic",
+     "client": "Mining Engineering Department, Omdurman Islamic University",
+     "title": "Engineer's Week posters",
+     "year": "2016",
+     "kind": [
+      "print",
+      "3d"
+     ],
+     "cap": "Volunteer print work for the department's stand at the 6th Engineer's Week in Omdurman, March 2016",
+     "imgs": [
+      {
+       "img": "ar-k02-1",
+       "cap": "Main poster: 3D “mining” lettering in a desert, with the university and department names in Arabic"
+      },
+      {
+       "img": "ar-k02-2",
+       "cap": "Programme poster: the week's activities in circles around “تعدين” (ta'deen, mining)"
+      },
+      {
+       "img": "ar-k02-3",
+       "cap": "Welcome roll-up: Mining Engineering welcomes you to the 6th Engineer's Week"
+      },
+      {
+       "img": "ar-k02-4",
+       "cap": "Teaser poster: “آليات عملاقة لعمالقة الهندسة” means giant machines for engineering giants"
+      },
+      {
+       "img": "ar-k02-5",
+       "cap": "Second teaser in the giant machines series: an excavator's huge bucket"
+      },
+      {
+       "img": "ar-k02-6",
+       "cap": "A miner's silhouette in a glowing tunnel, “حفر شديد!!” (hafr shadeed), hard drilling!!, with “ترقبونا في الأسبوع” (tarraqabuna fil-usbu'), watch for us during the week"
+      },
+      {
+       "img": "ar-k02-7",
+       "cap": "An open-pit mine from above, “ناس تعدين .. حفارين لكن” (nas ta'deen .. haffareen lakin), mining folk, real diggers"
+      },
+      {
+       "img": "ar-k02-8",
+       "cap": "Poem poster: an acrostic whose first letters spell “مهندس تعدين” (muhandis ta'deen), mining engineer"
+      },
+      {
+       "img": "ar-k02-9",
+       "cap": "3D render of the stone “mining” lettering used on the main poster"
+      },
+      {
+       "img": "ar-k02-10",
+       "cap": "Member badge for “أسبوع المهندس السادس” (usbu' al-muhandis as-sadis), the 6th Engineer's Week, with blank name lines"
+      },
+      {
+       "img": "ar-k02-11",
+       "cap": "Committee badge: “بأسلوبك بأخلاقك أنت الأفضل” (bi-uslubak bi-akhlaqak inta al-afdal), with your style and your manners you're the best"
+      }
+     ],
+     "thumb": "ar-k02-0"
+    },
+    {
+     "id": "M-04",
+     "slug": "logos-2016",
+     "client": "",
+     "title": "Logos",
+     "year": "2016–2017",
+     "kind": [
+      "brand"
+     ],
+     "cap": "Logos for Noble Knights, Shokolat Photography, Wingy Design and GID Engineering Solutions",
+     "imgs": [
+      {
+       "img": "ar-k03-1",
+       "cap": "Noble Knights, an NK monogram in two blues inside a yellow shield"
+      },
+      {
+       "img": "ar-k04-1",
+       "cap": "Shokolat Photography, an aperture that drips like melted chocolate; “شوكولات” (shokolat) means chocolate"
+      },
+      {
+       "img": "ar-k05-1",
+       "cap": "Wingy Design, curtains and a vase in a round frame, with the name in Arabic"
+      },
+      {
+       "img": "ar-k10-1",
+       "cap": "GID Engineering Solutions, the letters in a rounded pill, mid-blue and navy"
+      },
+      {
+       "img": "ar-k10-2",
+       "cap": "GID, filled badge variants with the palette"
+      }
+     ],
+     "thumb": "ar-m04-0"
+    },
+    {
+     "id": "K-12",
+     "slug": "jazifa-logo-animation-and-posts",
+     "client": "Jazifa",
+     "title": "Logo, animation and posts",
+     "year": "2017",
+     "kind": [
+      "brand",
+      "motion"
+     ],
+     "cap": "Logo for Jazifa, a rounded lowercase j with its dot, plus a short logo animation and social posts",
+     "imgs": [
+      {
+       "img": "ar-k12-1",
+       "cap": "The j mark in white on dark green"
+      },
+      {
+       "img": "ar-k12-2",
+       "cap": "Lockup with the Arabic name; “جازفها” (jazifha) means take the risk"
+      },
+      {
+       "img": "ar-k12-3",
+       "cap": "Logo animation: a dot grows into the j and shrinks back, on black and on white"
+      },
+      {
+       "img": "ar-k12-5",
+       "cap": "The j mark in white on black"
+      },
+      {
+       "img": "ar-k12-6",
+       "cap": "“SOON” teaser: the j faint in a pink sunset sky over water"
+      }
+     ],
+     "thumb": "ar-k12-0"
+    },
+    {
+     "id": "K-17",
+     "slug": "xpo-issue-3-launch-posts",
+     "client": "XPO",
+     "title": "Issue 3 launch posts",
+     "year": "2017",
+     "kind": [
+      "3d",
+      "campaign"
+     ],
+     "cap": "3D launch posts for issue 3 of XPO, an experimental art magazine: a box bursts open in red paint",
+     "imgs": [
+      {
+       "img": "ar-k17-1",
+       "cap": "Launch post on red: “It is out!”"
+      },
+      {
+       "img": "ar-k17-2",
+       "cap": "Coming soon teaser on black"
+      },
+      {
+       "img": "ar-k17-3",
+       "cap": "Early render: the 3D logo dripping paint"
+      },
+      {
+       "img": "ar-k17-4",
+       "cap": "Early render of the box on a dark red floor"
+      },
+      {
+       "img": "ar-k17-5",
+       "cap": "Launch post on dark red: the logo bursting from the issue 3 box, with “checkout now!”"
+      }
+     ],
+     "thumb": "ar-k17-0"
+    },
+    {
+     "id": "K-13",
+     "slug": "melad-charity-organization-charity-logo",
+     "client": "Melad Charity Organization",
+     "title": "Charity logo",
+     "year": "2017–2018",
+     "kind": [
+      "brand"
+     ],
+     "cap": "Logo options for Melad Charity Organization (MCO); “ميلاد” (milad) means birth",
+     "imgs": [
+      {
+       "img": "ar-k13-1",
+       "cap": "Later direction: yellow and blue MCO badges, one with a mother and baby, one with a rising sun"
+      },
+      {
+       "img": "ar-k13-2",
+       "cap": "Early options from October 2017: a palm, and hands held around it"
+      },
+      {
+       "img": "ar-k13-3",
+       "cap": "Final lockups: the sun badge and the mother-and-baby badge, each beside the full English name"
+      },
+      {
+       "img": "ar-k13-4",
+       "cap": "Early options 3 and 4: a palm inside a blue pin shape and inside an open V, with “منظمة ميلاد الخيرية” (munazzamat milad al-khayriyya), Melad Charity Organization"
+      }
+     ],
+     "thumb": "ar-k13-0"
+    },
+    {
+     "id": "M-02",
+     "slug": "qore-crown-logo-and-apparel",
+     "client": "Qore",
+     "title": "Crown logo and apparel",
+     "year": "2017–2018",
+     "kind": [
+      "brand",
+      "product",
+      "print"
+     ],
+     "cap": "Logo for the clothing brand Qore, and its T-shirt and hoodie graphics: a gold Africa and a mask of two hands",
+     "imgs": [
+      {
+       "img": "ar-k14-1",
+       "cap": "Stacked crown logo in black and gold"
+      },
+      {
+       "img": "ar-k15-1",
+       "cap": "Africa design on a green zip hoodie"
+      },
+      {
+       "img": "ar-k15-2",
+       "cap": "Spirate design, orange print on a black zip hoodie"
+      },
+      {
+       "img": "ar-k14-2",
+       "cap": "Logo set on black and on white"
+      },
+      {
+       "img": "ar-k15-3",
+       "cap": "Africa T-shirt in teal, front and back"
+      },
+      {
+       "img": "ar-k14-4",
+       "cap": "Logo concept with the tagline “Royalty For The Regular”"
+      },
+      {
+       "img": "ar-k14-5",
+       "cap": "Three crown shapes for the stacked logo, on white and on black"
+      },
+      {
+       "img": "ar-k14-6",
+       "cap": "Early concepts: three crown wordmarks in gold on black, gold on white and grey"
+      },
+      {
+       "img": "ar-k15-5",
+       "cap": "Spirate design, white print on a black zip hoodie"
+      },
+      {
+       "img": "ar-k15-6",
+       "cap": "Spirate T-shirt in black, front and back"
+      },
+      {
+       "img": "ar-k15-7",
+       "cap": "Africa design on a maroon zip hoodie"
+      },
+      {
+       "img": "ar-k15-8",
+       "cap": "Africa T-shirt in maroon, front and back"
+      },
+      {
+       "img": "ar-k15-9",
+       "cap": "Africa T-shirt in royal blue, front and back"
+      }
+     ],
+     "thumb": "ar-m02-0"
+    },
+    {
+     "id": "K-28",
+     "slug": "halan-social-media-posts",
+     "client": "Halan",
+     "title": "Social media posts",
+     "year": "2018",
+     "kind": [
+      "campaign"
+     ],
+     "cap": "Social posts for Halan (حالا), a rakshaw ride-hailing app, in the brand's navy and teal",
+     "imgs": [
+      {
+       "img": "ar-k28-1",
+       "cap": "“مع حالا .. توصل حالا” (ma'a Halan, tosal halan) means with Halan you get there right away"
+      },
+      {
+       "img": "ar-k28-2",
+       "cap": "Pink rakshaw for breast cancer awareness month"
+      }
+     ],
+     "thumb": "ar-k28-0"
+    },
+    {
+     "id": "M-03",
+     "slug": "acommase-logo-animation-and-new-year-card",
+     "client": "Acommase",
+     "title": "Logo animation and New Year card",
+     "year": "2018",
+     "kind": [
+      "motion",
+      "print"
+     ],
+     "cap": "A short logo animation and a 2019 New Year card for Acommase, an electrical and mechanical services company",
+     "imgs": [
+      {
+       "img": "ar-k20-1",
+       "cap": "Logo animation: the full logo as it ends"
+      },
+      {
+       "img": "ar-k21-1",
+       "cap": "New Year card, front: “كل عام وأنتم بخير” (kul am wa antum bikhair) means may every year find you well"
+      },
+      {
+       "img": "ar-k20-2",
+       "cap": "Logo animation: a spinning gold shape turns and resolves into the logo"
+      },
+      {
+       "img": "ar-k21-2",
+       "cap": "New Year card, back: the 2019 mark, navy on navy"
+      }
+     ],
+     "thumb": "ar-m03-0"
+    },
+    {
+     "id": "M-14",
+     "slug": "logos-for-byoot-junior-photography-rony-cupcakes",
+     "client": "",
+     "title": "Logos for Byoot, Junior Photography, Rony Cupcakes and San",
+     "year": "2018",
+     "kind": [
+      "brand",
+      "motion"
+     ],
+     "cap": "Four small logo jobs from 2018: a real estate brand, a photographer, a cupcake seller and a chat app’s logo reveal",
+     "imgs": [
+      {
+       "img": "ar-k25-1",
+       "cap": "Byoot real estate: a B mark with the name, white on grey; “بيوت” (byoot) means homes"
+      },
+      {
+       "img": "ar-k25-2",
+       "cap": "Byoot, horizontal lockup"
+      },
+      {
+       "img": "ar-k25-3",
+       "cap": "Byoot, a monoline B option with Latin and Arabic wordmarks"
+      },
+      {
+       "img": "ar-k37-1",
+       "cap": "Rony Cupcakes: the cupcake drawn as a round badge"
+      },
+      {
+       "img": "ar-k37-2",
+       "cap": "Rony Cupcakes, wordmark with the cupcake beside it"
+      },
+      {
+       "img": "ar-k37-3",
+       "cap": "Rony Cupcakes, wordmark with the cupcake in the o"
+      },
+      {
+       "img": "ar-k38-1",
+       "cap": "San, a chat app: a speech bubble holding a dollar sign"
+      },
+      {
+       "img": "ar-k38-2",
+       "cap": "San logo reveal, ending on “كل سنة و انتو طيبين” (kul sana w intu tayyibin), an Eid greeting"
+      },
+      {
+       "img": "ar-k34-1",
+       "cap": "Junior Photography: a script J beside widely spaced lowercase letters"
+      },
+      {
+       "img": "ar-k34-4",
+       "cap": "The J drawn as a camera, with “Junior” in script over spaced “Photography”"
+      },
+      {
+       "img": "ar-k34-5",
+       "cap": "The same logo in white on black"
+      },
+      {
+       "img": "ar-k34-6",
+       "cap": "How the mark is built: J plus a camera"
+      },
+      {
+       "img": "ar-k34-7",
+       "cap": "An earlier round: an mj monogram with a colourful aperture dot, on white and on black"
+      },
+      {
+       "img": "ar-k34-8",
+       "cap": "How the mj monogram is built: m plus j plus an aperture"
+      }
+     ],
+     "thumb": "ar-m14-0"
+    },
+    {
+     "id": "P-34",
+     "slug": "smile-tech-watch-and-ring-product-shots",
+     "client": "Smile Tech",
+     "title": "Watch and ring product shots",
+     "year": "2018",
+     "kind": [
+      "photo"
+     ],
+     "cap": "Product photos of watches, cufflinks and rings on dark surfaces for Smile Tech, shot in October 2018",
+     "imgs": [
+      {
+       "img": "ar-p34-1",
+       "cap": "Watch and cufflinks in a box with a pen"
+      },
+      {
+       "img": "ar-p34-2",
+       "cap": "Black chronograph with bokeh"
+      },
+      {
+       "img": "ar-p34-3",
+       "cap": "Blue-dial watch with bokeh"
+      },
+      {
+       "img": "ar-p34-4",
+       "cap": "Rings in gift boxes"
+      },
+      {
+       "img": "ar-p34-5",
+       "cap": "Steel chronograph with a pair of cufflinks, close-up"
+      },
+      {
+       "img": "ar-p34-6",
+       "cap": "Steel chronograph, cufflinks and pen in a display box"
+      },
+      {
+       "img": "ar-p34-7",
+       "cap": "Blue-dial watch from a higher angle, with bokeh"
+      },
+      {
+       "img": "ar-p34-8",
+       "cap": "Black chronograph at an angle, a bright light behind"
+      },
+      {
+       "img": "ar-p34-9",
+       "cap": "Heart ring on dark wood"
+      },
+      {
+       "img": "ar-p34-10",
+       "cap": "Open heart ring on dark wood"
+      },
+      {
+       "img": "ar-p34-11",
+       "cap": "Rings in patterned and silver gift boxes, gold lid open"
+      }
+     ],
+     "thumb": "ar-p34-0"
+    },
+    {
+     "id": "M-05",
+     "slug": "logos-2018",
+     "client": "",
+     "title": "Logos",
+     "year": "2018–2019",
+     "kind": [
+      "brand"
+     ],
+     "cap": "Logos for Sharak, Accessories World, Golden Fingers, Global Peace and Development and a friendship association",
+     "imgs": [
+      {
+       "img": "ar-k39-1",
+       "cap": "Sharak, a gym: full logo, symbol and wordmark on black"
+      },
+      {
+       "img": "ar-k19-1",
+       "cap": "Accessories World, an arch and diamond above a flowing script, white on black"
+      },
+      {
+       "img": "ar-k53-1",
+       "cap": "Golden Fingers, a gold open hand above a badge wordmark"
+      },
+      {
+       "img": "ar-k52-1",
+       "cap": "Global Peace and Development, a globe centred on Africa held up by two arms"
+      },
+      {
+       "img": "ar-k41-1",
+       "cap": "Sudanese Cyprus Friendship Association, an emblem with the name in English and Arabic"
+      },
+      {
+       "img": "ar-k19-2",
+       "cap": "Accessories World, two layouts on white and on black"
+      },
+      {
+       "img": "ar-k39-2",
+       "cap": "Sharak, the same set on white"
+      },
+      {
+       "img": "ar-k52-2",
+       "cap": "Global Peace and Development, short version with GPD on a ribbon"
+      },
+      {
+       "img": "ar-k53-2",
+       "cap": "Golden Fingers, one-colour versions in black and on gold and brown"
+      },
+      {
+       "img": "ar-k19-3",
+       "cap": "Accessories World, the logo in black on white"
+      },
+      {
+       "img": "ar-k53-3",
+       "cap": "Golden Fingers, the mark at small sizes and in one colour"
+      }
+     ],
+     "thumb": "ar-m05-0"
+    },
+    {
+     "id": "K-45",
+     "slug": "ahmed-pharma-ramadan-flyer",
+     "client": "Ahmed Pharma",
+     "title": "Ramadan flyer",
+     "year": "2019",
+     "kind": [
+      "print"
+     ],
+     "cap": "Two-page Ramadan flyer for Probiotane, a probiotic product, with an Arabic leaflet on indigestion",
+     "imgs": [
+      {
+       "img": "ar-k45-1",
+       "cap": "Front with Ramadan calligraphy and the product box"
+      },
+      {
+       "img": "ar-k45-2",
+       "cap": "Leaflet “عسر الهضم في رمضان” (ʿusr al-hadm fi Ramadan), indigestion in Ramadan"
+      }
+     ],
+     "thumb": "ar-k45-0"
+    },
+    {
+     "id": "K-46",
+     "slug": "al-banash-general-trading-product-catalogue",
+     "client": "Al BANASH General Trading",
+     "title": "Product catalogue",
+     "year": "2019",
+     "kind": [
+      "print"
+     ],
+     "cap": "Bilingual product catalogue for Al BANASH, a trading company exporting gums, seeds and spices",
+     "imgs": [
+      {
+       "img": "ar-k46-1",
+       "cap": "Product spread, each item named in English and Arabic"
+      },
+      {
+       "img": "ar-k46-2",
+       "cap": "Cover with a map of Africa built from product photos"
+      },
+      {
+       "img": "ar-k46-3",
+       "cap": "Frankincense, from the product shoot for the catalogue"
+      },
+      {
+       "img": "ar-k46-4",
+       "cap": "Frankincense, close"
+      },
+      {
+       "img": "ar-k46-5",
+       "cap": "Dried hibiscus, from the product shoot for the catalogue"
+      },
+      {
+       "img": "ar-k46-6",
+       "cap": "Hibiscus, close"
+      },
+      {
+       "img": "ar-k46-7",
+       "cap": "Hibiscus, a loose heap"
+      },
+      {
+       "img": "ar-k46-8",
+       "cap": "Gum arabic, cut out for the catalogue"
+      },
+      {
+       "img": "ar-k46-9",
+       "cap": "Hibiscus, cut out for the catalogue"
+      }
+     ],
+     "thumb": "ar-k46-0"
+    },
+    {
+     "id": "K-47",
+     "slug": "angabo-orange-corners-explainer-storyboard",
+     "client": "Angabo",
+     "title": "Orange Corners explainer storyboard",
+     "year": "2019",
+     "kind": [
+      "motion"
+     ],
+     "cap": "Storyboard frames for an explainer video about Orange Corners, a programme for young entrepreneurs",
+     "imgs": [
+      {
+       "img": "ar-k47-1",
+       "cap": "Ideas linked across a globe centred on Africa"
+      },
+      {
+       "img": "ar-k47-2",
+       "cap": "The shared workspace: desks, internet and a meeting room"
+      },
+      {
+       "img": "ar-k47-3",
+       "cap": "Orange version, the programme explained: the map, the market place and the skills"
+      },
+      {
+       "img": "ar-k47-4",
+       "cap": "Purple version, the opening frames"
+      },
+      {
+       "img": "ar-k47-5",
+       "cap": "Purple version, the chat and the flag"
+      }
+     ],
+     "thumb": "ar-k47-0"
+    },
+    {
+     "id": "K-50",
+     "slug": "future-directions-agricultural-brand-identity",
+     "client": "Future Directions",
+     "title": "Agricultural brand identity",
+     "year": "2019",
+     "kind": [
+      "brand",
+      "print"
+     ],
+     "cap": "Identity for Future Directions, an agricultural company: logo, stationery and branded mock-ups",
+     "imgs": [
+      {
+       "img": "ar-k50-1",
+       "cap": "Logo with a green arrowhead swoosh"
+      },
+      {
+       "img": "ar-k50-2",
+       "cap": "Logo on a tractor, mock-up"
+      },
+      {
+       "img": "ar-k50-3",
+       "cap": "Letterhead with placeholder text"
+      },
+      {
+       "img": "ar-k50-4",
+       "cap": "T-shirt mock-up"
+      },
+      {
+       "img": "ar-k50-5",
+       "cap": "Style scape: colours, type and imagery for the brand"
+      },
+      {
+       "img": "ar-k50-6",
+       "cap": "Cap"
+      },
+      {
+       "img": "ar-k50-7",
+       "cap": "Envelope"
+      },
+      {
+       "img": "ar-k50-8",
+       "cap": "Business card, back"
+      },
+      {
+       "img": "ar-k50-9",
+       "cap": "Logo option: arrowhead swoosh"
+      },
+      {
+       "img": "ar-k50-10",
+       "cap": "Logo option: double chevron"
+      },
+      {
+       "img": "ar-k50-11",
+       "cap": "An earlier logo direction"
+      }
+     ],
+     "thumb": "ar-k50-0"
+    },
+    {
+     "id": "K-55",
+     "slug": "la-taste-logo-and-opening-soon-billboard",
+     "client": "La Taste",
+     "title": "Logo and opening soon billboard",
+     "year": "2019",
+     "kind": [
+      "print"
+     ],
+     "cap": "Logo and opening soon billboard designs for La Taste, a restaurant and cafe",
+     "imgs": [
+      {
+       "img": "ar-k55-4",
+       "cap": "The La Taste logo"
+      },
+      {
+       "img": "ar-k55-1",
+       "cap": "Billboard with the logo and social handles"
+      },
+      {
+       "img": "ar-k55-2",
+       "cap": "Concept with a brush-script “Soon...”"
+      },
+      {
+       "img": "ar-k55-3",
+       "cap": "Concept with a brush-script “Opening Soon...”"
+      },
+      {
+       "img": "ar-k55-5",
+       "cap": "Opening Soon concept on dark grey, the restaurant and café line under the logo"
+      }
+     ],
+     "thumb": "ar-k55-0"
+    }
+   ]
+  },
+  {
+   "title": "University",
+   "years": "2014–2018",
+   "note": "B.A. Graphic Design at The Future University in Khartoum: coursework, and jobs for clients and volunteer groups while I studied.",
+   "projects": [
+    {
+     "id": "U-02",
+     "slug": "fikra-logo-poster-and-t-shirts",
+     "client": "Fikra",
+     "title": "Logo, poster and T-shirts",
+     "year": "2014",
+     "kind": [
+      "brand",
+      "print"
+     ],
+     "cap": "Logo for Fikra (“idea”), a youth group, a poster for its book-swap site Kottab, and two T-shirt designs.",
+     "imgs": [
+      {
+       "img": "ar-u02-1",
+       "cap": "Poster for Kottab (كتّاب), a Sudanese site for swapping and borrowing books"
+      },
+      {
+       "img": "ar-u02-2",
+       "cap": "Logo: “فكرة” and “idea” under a lightbulb"
+      },
+      {
+       "img": "ar-u02-3",
+       "cap": "“كل نفس قادرة”, every soul is capable, in calligraphy on a white tee"
+      },
+      {
+       "img": "ar-u02-4",
+       "cap": "Black tee with a white splash, front and back"
+      }
+     ],
+     "thumb": "ar-u02-0"
+    },
+    {
+     "id": "M-01",
+     "slug": "student-posters-and-a-logo",
+     "client": "",
+     "title": "Student posters and a logo",
+     "year": "2014–2015",
+     "kind": [
+      "print",
+      "brand"
+     ],
+     "cap": "Posters for blood donation and Dinder National Park, and a logo for a co-working space",
+     "imgs": [
+      {
+       "img": "ar-u07-1",
+       "cap": "Blood donation poster, “Blood army”: rows of red drops, one marked AB+"
+      },
+      {
+       "img": "ar-u08-1",
+       "cap": "Dinder National Park poster: zebra, leopard, snake, elephant and feather textures"
+      },
+      {
+       "img": "ar-u01-1",
+       "cap": "Dewan Co-work, a linked-node mark beside the name"
+      },
+      {
+       "img": "ar-u07-2",
+       "cap": "Blood donation poster, “Your someone’s type”: a drop drawn as an hourglass"
+      },
+      {
+       "img": "ar-u07-3",
+       "cap": "The same poster in a second version, a heart in place of the drop"
+      },
+      {
+       "img": "ar-u07-4",
+       "cap": "Office characters: cartoon colleagues drawn for the campaign, each with a blood type"
+      }
+     ],
+     "thumb": "ar-m01-0"
+    },
+    {
+     "id": "U-09",
+     "slug": "green-khartoum-campaign-campaign-logo-and",
+     "client": "Green Khartoum Campaign",
+     "title": "Campaign logo and posters",
+     "year": "2015",
+     "kind": [
+      "campaign",
+      "brand",
+      "print",
+      "3d"
+     ],
+     "cap": "Badge logo and posters for “Let’s Go Green Khartoum”, a campaign to make the city green.",
+     "imgs": [
+      {
+       "img": "ar-u09-1",
+       "cap": "Poster: the campaign name in grass lettering over green terraced fields"
+      },
+      {
+       "img": "ar-u09-2",
+       "cap": "Badge logo in two versions, a seedling inside the campaign name"
+      },
+      {
+       "img": "ar-u09-3",
+       "cap": "Event poster: a tree of green circles, 15–20 January at Green Garden"
+      },
+      {
+       "img": "ar-u09-4",
+       "cap": "The grass lettering on its own, rendered in 3D"
+      }
+     ],
+     "thumb": "ar-u09-0"
+    }
+   ]
+  }
+ ],
+ "images": {
+  "ar-p01-1": {
+   "w": 720,
+   "h": 1080
+  },
+  "ar-p01-2": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p01-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p01-4": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p01-5": {
+   "w": 720,
+   "h": 1080
+  },
+  "ar-p01-6": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p01-7": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p01-8": {
+   "w": 600,
+   "h": 1063
+  },
+  "ar-p01-9": {
+   "w": 1600,
+   "h": 557
+  },
+  "ar-p01-10": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p01-11": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p01-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p06-1": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-p06-2": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-p06-3": {
+   "w": 1064,
+   "h": 1455
+  },
+  "ar-p06-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p10-1": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-2": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-5": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-6": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-7": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-8": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-9": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-10": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-11": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-12": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-13": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p10-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p39-1": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p39-2": {
+   "w": 1280,
+   "h": 720,
+   "video": true
+  },
+  "ar-p39-3": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p39-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p39-5": {
+   "w": 1280,
+   "h": 720,
+   "video": true
+  },
+  "ar-p39-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p02-1": {
+   "w": 1296,
+   "h": 993
+  },
+  "ar-p05-1": {
+   "w": 600,
+   "h": 338
+  },
+  "ar-p25-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p09-1": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p04-1": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p18-1": {
+   "w": 1000,
+   "h": 1100
+  },
+  "ar-p02-5": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p02-6": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p02-7": {
+   "w": 1186,
+   "h": 1600
+  },
+  "ar-p02-8": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p02-9": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p02-10": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p02-11": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p02-12": {
+   "w": 980,
+   "h": 1080
+  },
+  "ar-p02-13": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p02-14": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p02-15": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p02-16": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p02-17": {
+   "w": 1600,
+   "h": 534
+  },
+  "ar-p05-3": {
+   "w": 600,
+   "h": 338
+  },
+  "ar-p09-3": {
+   "w": 720,
+   "h": 1280,
+   "video": true
+  },
+  "ar-p25-5": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p25-6": {
+   "w": 1600,
+   "h": 531
+  },
+  "ar-p25-7": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p25-8": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p25-9": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-m07-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p03-1": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p12-1": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p23-1": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-p03-2": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-5": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p03-6": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-7": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-8": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-9": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p03-10": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-11": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-12": {
+   "w": 1060,
+   "h": 666
+  },
+  "ar-p03-13": {
+   "w": 1080,
+   "h": 1080
+  },
+  "ar-p03-14": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p03-15": {
+   "w": 1080,
+   "h": 1080
+  },
+  "ar-p03-16": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p03-17": {
+   "w": 960,
+   "h": 540
+  },
+  "ar-p12-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-p23-3": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-m08-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p21-1": {
+   "w": 1600,
+   "h": 1118
+  },
+  "ar-p48-1": {
+   "w": 1600,
+   "h": 932
+  },
+  "ar-p35-1": {
+   "w": 1600,
+   "h": 957
+  },
+  "ar-p50-1": {
+   "w": 1600,
+   "h": 678
+  },
+  "ar-p21-3": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p21-4": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-p21-5": {
+   "w": 1001,
+   "h": 1000
+  },
+  "ar-p21-6": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-p21-7": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p21-8": {
+   "w": 1001,
+   "h": 1000
+  },
+  "ar-p21-9": {
+   "w": 1001,
+   "h": 1000
+  },
+  "ar-p21-10": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-p21-11": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-p21-12": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-p21-13": {
+   "w": 1600,
+   "h": 1334
+  },
+  "ar-p21-14": {
+   "w": 1600,
+   "h": 1334
+  },
+  "ar-p21-15": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p21-16": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-p35-4": {
+   "w": 1401,
+   "h": 1530
+  },
+  "ar-p35-5": {
+   "w": 597,
+   "h": 1600
+  },
+  "ar-p48-3": {
+   "w": 1600,
+   "h": 1018
+  },
+  "ar-p50-5": {
+   "w": 1600,
+   "h": 678
+  },
+  "ar-p50-6": {
+   "w": 1600,
+   "h": 1051
+  },
+  "ar-p50-7": {
+   "w": 1600,
+   "h": 1514
+  },
+  "ar-m10-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p28-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-p30-1": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p28-2": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-p32-1": {
+   "w": 1001,
+   "h": 1000
+  },
+  "ar-p30-2": {
+   "w": 1600,
+   "h": 565
+  },
+  "ar-p32-4": {
+   "w": 1600,
+   "h": 535
+  },
+  "ar-p28-5": {
+   "w": 1080,
+   "h": 1080
+  },
+  "ar-p28-6": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-p30-5": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p30-6": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p32-5": {
+   "w": 1600,
+   "h": 717
+  },
+  "ar-p32-6": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-m11-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p22-2": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p24-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-2": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-1": {
+   "w": 1600,
+   "h": 960
+  },
+  "ar-p36-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p22-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p22-3": {
+   "w": 1600,
+   "h": 571
+  },
+  "ar-p24-5": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p24-6": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p24-7": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p24-8": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p24-9": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p24-10": {
+   "w": 1600,
+   "h": 1089
+  },
+  "ar-p24-11": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p24-12": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p24-13": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p26-5": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-6": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-7": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-8": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-9": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-10": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p26-11": {
+   "w": 1600,
+   "h": 1156
+  },
+  "ar-p36-5": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p36-6": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p36-7": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p36-8": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p36-9": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p36-10": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p36-11": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-m12-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p31-2": {
+   "w": 1259,
+   "h": 1600
+  },
+  "ar-p19-3": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-4": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p19-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-3": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p19-4": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p19-5": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p19-6": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p19-7": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p19-8": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p19-9": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p19-10": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-5": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-6": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-7": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-8": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p31-9": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p31-10": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-11": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-12": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-13": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-14": {
+   "w": 1067,
+   "h": 1600
+  },
+  "ar-p31-15": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-16": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p31-17": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-m13-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-b01-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b01-2": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b01-3": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b01-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-b08-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b08-2": {
+   "w": 1600,
+   "h": 1599
+  },
+  "ar-b08-3": {
+   "w": 1600,
+   "h": 1599
+  },
+  "ar-b08-4": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b08-5": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b08-6": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b08-7": {
+   "w": 851,
+   "h": 315
+  },
+  "ar-b08-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-b09-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b09-2": {
+   "w": 1001,
+   "h": 1000
+  },
+  "ar-b09-3": {
+   "w": 851,
+   "h": 315
+  },
+  "ar-b09-4": {
+   "w": 851,
+   "h": 315
+  },
+  "ar-b09-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-b23-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b23-2": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b23-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-b22-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b20-1": {
+   "w": 1600,
+   "h": 594
+  },
+  "ar-b22-2": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b22-3": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-b22-4": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b20-3": {
+   "w": 1000,
+   "h": 388
+  },
+  "ar-b20-4": {
+   "w": 1000,
+   "h": 372
+  },
+  "ar-b20-5": {
+   "w": 1000,
+   "h": 388
+  },
+  "ar-b22-5": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b22-6": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b22-7": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-b22-8": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-b22-9": {
+   "w": 884,
+   "h": 1245
+  },
+  "ar-b22-10": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-m06-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k02-1": {
+   "w": 1600,
+   "h": 1181
+  },
+  "ar-k02-2": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-k02-3": {
+   "w": 960,
+   "h": 1600
+  },
+  "ar-k02-4": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k02-5": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k02-6": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k02-7": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k02-8": {
+   "w": 1600,
+   "h": 1334
+  },
+  "ar-k02-9": {
+   "w": 1100,
+   "h": 450
+  },
+  "ar-k02-10": {
+   "w": 1181,
+   "h": 803
+  },
+  "ar-k02-11": {
+   "w": 874,
+   "h": 1240
+  },
+  "ar-k02-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k12-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k12-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k12-3": {
+   "w": 1280,
+   "h": 720,
+   "video": true
+  },
+  "ar-k12-5": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k12-6": {
+   "w": 1600,
+   "h": 631
+  },
+  "ar-k12-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k13-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k13-2": {
+   "w": 595,
+   "h": 842
+  },
+  "ar-k13-3": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k13-4": {
+   "w": 595,
+   "h": 842
+  },
+  "ar-k13-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k17-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k17-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k17-3": {
+   "w": 900,
+   "h": 1600
+  },
+  "ar-k17-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k17-5": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k17-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k28-1": {
+   "w": 1600,
+   "h": 1404
+  },
+  "ar-k28-2": {
+   "w": 1600,
+   "h": 1404
+  },
+  "ar-k28-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k45-1": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-k45-2": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-k45-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k46-1": {
+   "w": 1600,
+   "h": 1016
+  },
+  "ar-k46-2": {
+   "w": 1325,
+   "h": 1476
+  },
+  "ar-k46-3": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-k46-4": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-k46-5": {
+   "w": 1600,
+   "h": 1068
+  },
+  "ar-k46-6": {
+   "w": 1068,
+   "h": 1600
+  },
+  "ar-k46-7": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-k46-8": {
+   "w": 1600,
+   "h": 1068
+  },
+  "ar-k46-9": {
+   "w": 1600,
+   "h": 1068
+  },
+  "ar-k46-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k47-1": {
+   "w": 1600,
+   "h": 891
+  },
+  "ar-k47-2": {
+   "w": 1600,
+   "h": 891
+  },
+  "ar-k47-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k47-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k47-5": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k47-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k50-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-k50-2": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-k50-3": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-k50-4": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-k50-5": {
+   "w": 1600,
+   "h": 300
+  },
+  "ar-k50-6": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-k50-7": {
+   "w": 1600,
+   "h": 801
+  },
+  "ar-k50-8": {
+   "w": 1051,
+   "h": 601
+  },
+  "ar-k50-9": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k50-10": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k50-11": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k50-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k55-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k55-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-k55-2": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k55-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k55-5": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k55-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-p34-1": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-2": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-3": {
+   "w": 1600,
+   "h": 777
+  },
+  "ar-p34-4": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-5": {
+   "w": 1600,
+   "h": 724
+  },
+  "ar-p34-6": {
+   "w": 1600,
+   "h": 831
+  },
+  "ar-p34-7": {
+   "w": 1600,
+   "h": 964
+  },
+  "ar-p34-8": {
+   "w": 1600,
+   "h": 942
+  },
+  "ar-p34-9": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-10": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-11": {
+   "w": 1600,
+   "h": 1067
+  },
+  "ar-p34-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k25-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k25-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k25-3": {
+   "w": 1600,
+   "h": 1334
+  },
+  "ar-k37-1": {
+   "w": 1599,
+   "h": 1600
+  },
+  "ar-k37-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k37-3": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k38-1": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k38-2": {
+   "w": 1280,
+   "h": 720,
+   "video": true
+  },
+  "ar-k34-1": {
+   "w": 1001,
+   "h": 1001
+  },
+  "ar-k34-4": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k34-5": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k34-6": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k34-7": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k34-8": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-m14-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k14-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k15-1": {
+   "w": 1600,
+   "h": 1126
+  },
+  "ar-k15-2": {
+   "w": 1600,
+   "h": 1126
+  },
+  "ar-k14-2": {
+   "w": 1600,
+   "h": 800
+  },
+  "ar-k15-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k14-4": {
+   "w": 1600,
+   "h": 928
+  },
+  "ar-k14-5": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k14-6": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k15-5": {
+   "w": 1600,
+   "h": 1126
+  },
+  "ar-k15-6": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k15-7": {
+   "w": 1600,
+   "h": 1126
+  },
+  "ar-k15-8": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-k15-9": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-m02-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k20-1": {
+   "w": 1000,
+   "h": 1000
+  },
+  "ar-k21-1": {
+   "w": 1061,
+   "h": 1600
+  },
+  "ar-k20-2": {
+   "w": 720,
+   "h": 720,
+   "video": true
+  },
+  "ar-k21-2": {
+   "w": 1061,
+   "h": 1600
+  },
+  "ar-m03-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k03-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k04-1": {
+   "w": 1600,
+   "h": 1547
+  },
+  "ar-k05-1": {
+   "w": 1600,
+   "h": 662
+  },
+  "ar-k10-1": {
+   "w": 1600,
+   "h": 998
+  },
+  "ar-k10-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-m04-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k39-1": {
+   "w": 1600,
+   "h": 1236
+  },
+  "ar-k19-1": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k53-1": {
+   "w": 1600,
+   "h": 1599
+  },
+  "ar-k52-1": {
+   "w": 1463,
+   "h": 1457
+  },
+  "ar-k41-1": {
+   "w": 568,
+   "h": 568
+  },
+  "ar-k19-2": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k39-2": {
+   "w": 1600,
+   "h": 1236
+  },
+  "ar-k52-2": {
+   "w": 1253,
+   "h": 1242
+  },
+  "ar-k53-2": {
+   "w": 1600,
+   "h": 1599
+  },
+  "ar-k19-3": {
+   "w": 1600,
+   "h": 1600
+  },
+  "ar-k53-3": {
+   "w": 1600,
+   "h": 1599
+  },
+  "ar-m05-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-u02-1": {
+   "w": 1371,
+   "h": 1600
+  },
+  "ar-u02-2": {
+   "w": 900,
+   "h": 600
+  },
+  "ar-u02-3": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-u02-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-u02-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-u09-1": {
+   "w": 1120,
+   "h": 1600
+  },
+  "ar-u09-2": {
+   "w": 1600,
+   "h": 893
+  },
+  "ar-u09-3": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-u09-4": {
+   "w": 1600,
+   "h": 900
+  },
+  "ar-u09-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-u07-1": {
+   "w": 1111,
+   "h": 1600
+  },
+  "ar-u08-1": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-u01-1": {
+   "w": 842,
+   "h": 419
+  },
+  "ar-u07-2": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-u07-3": {
+   "w": 1131,
+   "h": 1600
+  },
+  "ar-u07-4": {
+   "w": 1600,
+   "h": 1121
+  },
+  "ar-m01-0": {
+   "w": 1600,
+   "h": 1200
+  }
+ }
+}

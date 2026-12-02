@@ -2,21 +2,23 @@
 import { getImage } from "astro:assets";
 import { asset } from "@/data/assets";
 
-/* A looping clip that plays only while on screen, and never on its own under reduced motion. */
+/* A looping clip that plays only while on screen, and never on its own under reduced motion. A `paused`
+   one (an archive thumbnail) shows its poster until the viewer plays it. */
 interface Props {
   src: string;
   poster: string;
   w: number;
   h: number;
   label?: string;
+  paused?: boolean;
 }
 
-const { src, poster, w, h, label } = Astro.props;
+const { src, poster, w, h, label, paused = false } = Astro.props;
 const still = await getImage({ src: asset(poster) });
 ---
 
 <video
-  data-clip
+  data-clip={!paused || undefined}
   src={src}
   poster={still.src}
   width={w}

@@ -1,0 +1,39 @@
+---
+import Clip from "@/components/Clip.astro";
+import Pic from "@/components/Pic.astro";
+import type { ArchiveProject } from "@/data/archive";
+import { images, plain } from "@/data/work";
+import { localeOf, localized } from "@/i18n/ui";
+
+/* One project in the archive: its cover (its own pieces on a ground of its colour, made by
+   scripts/covers/archive.cjs) or, without one, its first picture whole in a 4:3 frame; then name, year
+   and a line on it. */
+interface Props {
+  project: ArchiveProject;
+  sizes: string;
+}
+
+const { project: p, sizes } = Astro.props;
+const img = images[p.thumb ?? p.imgs[0].img];
+const alt = p.thumb ? "" : plain(p.imgs[0].cap);
+const href = localized(`/archive/${p.slug}`, localeOf(Astro.url));
+---
+
+<a href={href} class="card block">
+  <div class="card-img arc-img reveal">
+    {
+      img.video ? (
+        <Clip src={img.video} poster={img.src} w={img.w} h={img.h} label={alt} />
+      ) : (
+        <Pic src={img.src} alt={alt} sizes={sizes} />
+      )
+    }
+  </div>
+  <div class="mt-3 flex items-baseline gap-3 text-[15px] leading-snug">
+    <span class="flex-1 min-w-0">
+      {p.client && <span class="font-medium">{p.client}</span>} <span class="text-muted">{p.title}</span>
+    </span>
+    {p.year && <span class="text-sm text-muted whitespace-nowrap">{p.year}</span>}
+  </div>
+  <p class="mt-1 text-sm text-muted">{p.cap}</p>
+</a>

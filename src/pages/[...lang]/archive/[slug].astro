@@ -1,0 +1,125 @@
+---
+import type { GetStaticPaths } from "astro";
+import { getImage } from "astro:assets";
+import ArchiveCard from "@/components/ArchiveCard.astro";
+import Figure from "@/components/Figure.astro";
+import Lightbox from "@/components/Lightbox.astro";
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import Words from "@/components/Words.astro";
+import { archiveProjects } from "@/data/archive";
+import { asset } from "@/data/assets";
+import { images, plain, type Img } from "@/data/work";
+import { localized, locales, ui, type Locale } from "@/i18n/ui";
+import Base from "@/layouts/Base.astro";
+
+/* /archive/<slug> in English, /ar/archive/<slug> and /tr/archive/<slug> in the others: one project of
+   the archive, its line on it, then its pictures in rows. Any picture opens the viewer, which steps
+   through them all. */
+export const getStaticPaths = (() =>
+  locales.flatMap((l) =>
+    archiveProjects(l).map((p, at) => ({
+      params: { lang: l === "en" ? undefined : l, slug: p.slug },
+      props: { l, at },
+    }))
+  )) satisfies GetStaticPaths;
+
+const { at } = Astro.props;
+const l: Locale = Astro.props.l;
+const tx = ui[l];
+const projects = archiveProjects(l);
+const p = projects[at];
+const more = [1, 2, 3].map((n) => projects[(at + n) % projects.length]);
+/* A project of my own has no client and is named by its title alone. */
+const title = p.client ? `${p.client} ${p.title}` : p.title;
+const description = plain(p.cap);
+
+/* The pictures in rows of one height, a row a few pictures wide: of every way to break them into rows
+   of up to four, the one whose rows come closest to the target width in heights. Found a picture at a
+   time: the best way to lay out the first i is the best of the first i-n and a row of the next n. A row
+   with little width (one tall poster) is held to 75vh high. */
+const ratio = (i: Img) => images[i.img].w / images[i.img].h;
+const TARGET = 3;
+const rowCost = (r: Img[]) => Math.log(r.reduce((s, i) => s + ratio(i), 0) / TARGET) ** 2;
+const best: { cost: number; rows: Img[][] }[] = [{ cost: 0, rows: [] }];
+for (let i = 1; i <= p.imgs.length; i++) {
+  best[i] = [1, 2, 3, 4]
+    .filter((n) => n <= i)
+    .map((n) => ({ cost: best[i - n].cost + rowCost(p.imgs.slice(i - n, i)), rows: [...best[i - n].rows, p.imgs.slice(i - n, i)] }))
+    .reduce((a, b) => (b.cost < a.cost ? b : a));
+}
+const rows = best[p.imgs.length].rows;
+
+/* Link previews get the card's picture as a 1200px JPEG. */
+const card = images[p.thumb ?? p.imgs[0].img];
+const share = await getImage({ src: asset(card.src), width: Math.min(1200, card.w), format: "jpg" });
+---
+
+<Base title={title} description={description} share={{ title, description }} image={share.src} type="article">
+  <SiteHeader>
+    <a href={localized("/archive", l)} class="text-muted hover:text-fg">{tx.archive.back}</a>
+  </SiteHeader>
+
+  <main>
+    <div class="wrap pt-14 pb-10 sm:pt-24 sm:pb-14">
+      <p class="font-mono text-xs uppercase tracking-[0.08em] text-muted">
+        {[p.era, p.kind.map((k) => tx.kinds[k]).join(tx.listSep)].filter(Boolean).join(" · ")}
+      </p>
+      <h1 class="display rise mt-4">
+        {
+          p.client ? (
+            <>
+              <Words text={p.client} />{" "}
+              <span class="text-muted"><Words text={p.title} /></span>
+            </>
+          ) : (
+            <Words text={p.title} />
+          )
+        }
+      </h1>
+      {p.year && <p class="mt-5 text-muted">{p.year}</p>}
+    </div>
+
+    <div class="wrap pb-14 sm:pb-20">
+      <p class="max-w-[68ch] text-[19px] leading-relaxed">{p.cap}</p>
+    </div>
+
+    <div class="wrap">
+      <div class="rows">
+        {
+          rows.map((r) => {
+            const total = r.reduce((sum, i) => sum + ratio(i), 0);
+            return (
+              <div class="row" style={`max-width: calc(${total.toFixed(3)} * 75vh)`}>
+                {r.map((i) => (
+                  <div class="cell" style={`--ar: ${ratio(i)}`}>
+                    <Figure item={i} sizes={`(max-width: 640px) 100vw, ${Math.ceil((ratio(i) / total) * 100)}vw`} />
+                  </div>
+                ))}
+              </div>
+            );
+          })
+        }
+      </div>
+    </div>
+
+    <nav class="wrap section" aria-label={tx.moreWork}>
+      <div class="head flex items-baseline justify-between">
+        <h2>{tx.next}</h2>
+        <a href={localized("/archive", l)} class="text-muted hover:text-fg">{tx.archive.link}</a>
+      </div>
+      <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        {
+          more.map((m) => (
+            <li>
+              <ArchiveCard project={m} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+  </main>
+
+  <Lightbox />
+  <SiteFooter />
+</Base>

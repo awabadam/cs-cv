@@ -1,6 +1,7 @@
 // @ts-check
 import { defineConfig, fontProviders } from "astro/config";
 import react from "@astrojs/react";
+import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 /* Fully static: every page is prerendered and every image is resized at build time,
@@ -14,7 +15,7 @@ export default defineConfig({
     /* The stylesheet is small; inlining it saves a render-blocking request. */
     inlineStylesheets: "always",
   },
-  integrations: [react()],
+  integrations: [react(), sitemap()],
   /* The router (Base.astro) fetches a page as soon as its link is hovered, so the change is
      ready by the click. */
   prefetch: { prefetchAll: true, defaultStrategy: "hover" },

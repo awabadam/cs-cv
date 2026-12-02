@@ -9,6 +9,7 @@
  */
 
 import data from "./work.json";
+import archive from "./archive.json";
 import { caseStudies } from "./content";
 import { studies, type Study } from "./studies";
 import { narrowCovers as NARROW, systemCovers as SYSTEM } from "./covers";
@@ -80,11 +81,11 @@ const systemCover = (id: string, l: Locale): Img => ({
 
 /* A motion piece is its poster frame (the webp) plus a clip beside it in public/work. */
 export const images: Record<string, { w: number; h: number; src: string; video?: string }> = {
+  /* The projects, then the archive of earlier work (archive.ts), stored the same way. */
   ...Object.fromEntries(
-    Object.entries(data.images).map(([k, v]) => [
-      k,
-      { w: v.w, h: v.h, src: `/work/${k}.webp`, video: "video" in v ? `/work/${k}.mp4` : undefined },
-    ])
+    Object.entries({ ...data.images, ...archive.images } as Record<string, { w: number; h: number; video?: boolean }>).map(
+      ([k, v]) => [k, { w: v.w, h: v.h, src: `/work/${k}.webp`, video: v.video ? `/work/${k}.mp4` : undefined }]
+    )
   ),
   /* Vuedent: its public marketing page after the redesign; the study shows the one before. */
   ...Object.fromEntries(
@@ -159,24 +160,24 @@ function fromStudy(
 
 const THUMBS: Record<string, string> = Object.fromEntries(COVERED.map((id) => [id, `cover-${id}`]));
 
-/* The index opens on a mix of the work, each row a brand, a campaign, picture or loop, and a site or
-   product; everything else keeps the order of work.json. */
+/* The home page shows a selection, each row a brand, a campaign, picture or loop, and a site or
+   product, then my own work. Every other project is on the More projects page (/work), in the order
+   of work.json, and numbered after these. */
 const LEAD = [
   "saphire-dent-identity",
   "campaign-system",
   "saphire-dent",
   "yasmina-beauty",
   "motion",
-  "vuedent",
   "bespoke-clinics",
-  "photography",
   "jouvence",
   "saphire-app",
   "omega-implants",
   "key-visuals",
   "esteexpert",
   "call-coaching",
-  "omar-marketing",
+  /* my own */
+  "vuedent",
   "awab-design",
   "dentbazaar",
 ];
@@ -324,7 +325,14 @@ export function projectsFor(l: Locale): Project[] {
   return list;
 }
 
-export const kinds = KINDS.filter((k) => projectsFor("en").some((p) => p.kind.includes(k)));
+/* The disciplines a set of projects covers, in the order of the filter. */
+export const kindsOf = (list: Project[]) => KINDS.filter((k) => list.some((p) => p.kind.includes(k)));
+
+/* The home page's selection and the rest, each in index order. */
+export const groupsFor = (l: Locale) => {
+  const all = projectsFor(l);
+  return { lead: all.filter((p) => LEAD.includes(p.id)), more: all.filter((p) => !LEAD.includes(p.id)) };
+};
 
 /* Plain text of a caption, for alt text and aria labels. */
 export const plain = (html: string) =>

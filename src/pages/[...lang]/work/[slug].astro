@@ -9,7 +9,7 @@ import SiteHeader from "@/components/SiteHeader.astro";
 import Words from "@/components/Words.astro";
 import Writeup from "@/components/Writeup.astro";
 import { asset } from "@/data/assets";
-import { images, plain, projectsFor } from "@/data/work";
+import { groupsFor, images, plain, projectsFor } from "@/data/work";
 import { localized, locales, ui, type Locale } from "@/i18n/ui";
 import Base from "@/layouts/Base.astro";
 
@@ -94,7 +94,7 @@ const share = cover && (await getImage({ src: asset(cover.src), width: Math.min(
     <nav class="wrap section" aria-label={tx.moreWork}>
       <div class="head flex items-baseline justify-between">
         <h2>{tx.next}</h2>
-        <a href={workIndex} class="text-muted hover:text-fg">{tx.allProjects(projects.length)}</a>
+        <a href={localized("/work", l)} class="text-muted hover:text-fg">{tx.more.link(groupsFor(l).more.length)}</a>
       </div>
       <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {

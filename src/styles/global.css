@@ -725,6 +725,12 @@ img.arriving.arrived {
 picture {
   display: contents;
 }
+/* An archive card (ArchiveCard.astro) shows its picture whole in the 4:3 frame. */
+.arc-img img,
+.arc-img video {
+  height: 100%;
+  object-fit: contain;
+}
 /* The cover runs the width of the window at its own ratio; past 82vh it crops rather than
    letterboxing. The viewer still shows the whole image. */
 .cover .zoom {

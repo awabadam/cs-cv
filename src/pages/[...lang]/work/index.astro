@@ -1,0 +1,45 @@
+---
+import type { GetStaticPaths } from "astro";
+import SiteFooter from "@/components/SiteFooter.astro";
+import SiteHeader from "@/components/SiteHeader.astro";
+import Words from "@/components/Words.astro";
+import WorkGrid from "@/components/WorkGrid.astro";
+import { groupsFor } from "@/data/work";
+import { localized, locales, ui, type Locale } from "@/i18n/ui";
+import Base from "@/layouts/Base.astro";
+
+/* More projects at /work, /ar/work and /tr/work: the projects with a page of their own that the
+   home page leaves out, with chips to filter them, then the way on to the archive. */
+export const getStaticPaths = (() =>
+  locales.map((l) => ({ params: { lang: l === "en" ? undefined : l }, props: { l } }))) satisfies GetStaticPaths;
+
+const l: Locale = Astro.props.l;
+const tx = ui[l];
+const { more } = groupsFor(l);
+const title = tx.more.title.replace(/[,،]$/, "");
+---
+
+<Base title={title} description={tx.more.description} share={{ title, description: tx.more.description }}>
+  <SiteHeader>
+    <a href={localized("/#work", l)} class="text-muted hover:text-fg">{tx.allWork}</a>
+  </SiteHeader>
+
+  <main>
+    <div class="wrap pt-14 pb-10 sm:pt-24 sm:pb-14">
+      <h1 class="display rise">
+        <Words text={tx.more.title} />{" "}
+        <span class="text-muted"><Words text={tx.more.muted} /></span>
+      </h1>
+      <p class="mt-6 max-w-[62ch] text-muted">{tx.more.intro}</p>
+    </div>
+
+    <section class="wrap" aria-label={title}>
+      <WorkGrid projects={more} title={tx.nav.work} chips />
+      <p class="label mt-16 border-t border-line pt-3">
+        <a href={localized("/archive", l)} class="text-muted hover:text-fg">{tx.archive.link}</a>
+      </p>
+    </section>
+  </main>
+
+  <SiteFooter />
+</Base>

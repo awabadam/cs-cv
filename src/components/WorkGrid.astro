@@ -1,35 +1,47 @@
 ---
 import ProjectCard from "@/components/ProjectCard.astro";
-import { kinds, projectsFor } from "@/data/work";
+import { kindsOf, type Project } from "@/data/work";
 import { localeOf, ui } from "@/i18n/ui";
 
-/* Every project, with chips that filter by discipline. The filter only hides cards. */
+/* A set of projects under a heading with their count. With chips, they filter it by discipline,
+   only those the set covers; the filter only hides cards. */
+interface Props {
+  projects: Project[];
+  title: string;
+  id?: string;
+  chips?: boolean;
+}
+const { projects, title, id, chips = false } = Astro.props;
 const l = localeOf(Astro.url);
 const tx = ui[l];
-const projects = projectsFor(l);
+const kinds = chips ? kindsOf(projects) : [];
 const chipClass =
   "shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full border border-line transition-colors aria-pressed:bg-fg aria-pressed:text-bg aria-pressed:border-fg hover:border-fg";
 ---
 
 <div data-workgrid>
   <div class="head flex flex-wrap items-center justify-between gap-x-6 gap-y-3">
-    <h2>
-      {tx.nav.work} <span class="text-muted" data-count>{projects.length}</span>
+    <h2 id={id}>
+      {title} <span class="text-muted" data-count>{projects.length}</span>
     </h2>
-    <div
-      class="chips flex gap-2 overflow-x-auto w-[calc(100%+24px)] -mx-3 px-3 sm:w-auto sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible"
-      role="group"
-      aria-label={tx.filter}
-    >
-      <button type="button" data-kind="" aria-pressed="true" class={chipClass}>{tx.all}</button>
-      {
-        kinds.map((k) => (
-          <button type="button" data-kind={k} aria-pressed="false" class={chipClass}>
-            {tx.kinds[k]}
+    {
+      kinds.length > 1 && (
+        <div
+          class="chips flex gap-2 overflow-x-auto w-[calc(100%+24px)] -mx-3 px-3 sm:w-auto sm:mx-0 sm:px-0 sm:flex-wrap sm:overflow-visible"
+          role="group"
+          aria-label={tx.filter}
+        >
+          <button type="button" data-kind="" aria-pressed="true" class={chipClass}>
+            {tx.all}
           </button>
-        ))
-      }
-    </div>
+          {kinds.map((k) => (
+            <button type="button" data-kind={k} aria-pressed="false" class={chipClass}>
+              {tx.kinds[k]}
+            </button>
+          ))}
+        </div>
+      )
+    }
   </div>
 
   <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
@@ -47,8 +59,7 @@ const chipClass =
   import { eachPage } from "@/scripts/page";
 
   eachPage(() => {
-    const grid = document.querySelector<HTMLElement>("[data-workgrid]");
-    if (grid) {
+    document.querySelectorAll<HTMLElement>("[data-workgrid]").forEach((grid) => {
       const chips = grid.querySelectorAll<HTMLButtonElement>("[data-kind]");
       const cards = grid.querySelectorAll<HTMLElement>("[data-kinds]");
       const count = grid.querySelector("[data-count]")!;
@@ -72,6 +83,6 @@ const chipClass =
           count.textContent = String(shown);
         })
       );
-    }
+    });
   });
 </script>
