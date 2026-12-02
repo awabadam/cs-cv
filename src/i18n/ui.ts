@@ -96,7 +96,7 @@ export const ui: Record<Locale, Strings> = {
       title: "I design it, then I build it.",
       muted: "Brand, interface, code — end to end.",
       intro:
-        "Designer and developer in Istanbul. A decade of graphic design — identities, campaigns, print, motion, 3D and photography — five years building two brands from the ground up, and now websites and products too, which I design and build myself, down to the server they run on. Mostly multilingual, mostly with Arabic.",
+        "Designer and developer in Istanbul. Graphic design first — identities, campaigns, print, motion, 3D and photography — then five years building two brands from the ground up, and now websites and products too, which I design and build myself, down to the server they run on. Mostly multilingual, mostly with Arabic.",
     },
     about: {
       title: "I am a digital artisan.",
@@ -180,7 +180,7 @@ export const ui: Record<Locale, Strings> = {
       title: "أصممه، ثم أبنيه.",
       muted: "الهوية، والواجهة، والكود — من البداية إلى النهاية.",
       intro:
-        "مصمم ومطوّر في إسطنبول. عشر سنوات في التصميم الجرافيكي — هويات بصرية وحملات ومطبوعات وموشن وتصميم ثلاثي الأبعاد وتصوير فوتوغرافي — وخمس سنوات في بناء علامتين تجاريتين من الصفر، واليوم المواقع والمنتجات أيضًا، أصممها وأبنيها بنفسي حتى الخادم الذي تعمل عليه. أغلب أعمالي متعددة اللغات، وأغلبها بالعربية أيضًا.",
+        "مصمم ومطوّر في إسطنبول. بدأت بالتصميم الجرافيكي — هويات بصرية وحملات ومطبوعات وموشن وتصميم ثلاثي الأبعاد وتصوير فوتوغرافي — ثم خمس سنوات في بناء علامتين تجاريتين من الصفر، واليوم المواقع والمنتجات أيضًا، أصممها وأبنيها بنفسي حتى الخادم الذي تعمل عليه. أغلب أعمالي متعددة اللغات، وأغلبها بالعربية أيضًا.",
     },
     about: {
       title: "أنا حِرفي رقمي.",
@@ -264,7 +264,7 @@ export const ui: Record<Locale, Strings> = {
       title: "Önce tasarlarım, sonra geliştiririm.",
       muted: "Marka, arayüz, kod — uçtan uca.",
       intro:
-        "İstanbul'da tasarımcı ve geliştirici. On yıllık grafik tasarım — kimlikler, kampanyalar, basılı işler, hareketli grafik, 3D ve fotoğraf — iki markayı sıfırdan kurmaya geçen beş yıl ve artık web siteleri ve ürünler de; hepsini kendim tasarlayıp geliştiriyorum, çalıştıkları sunucuya kadar. İşlerimin çoğu çok dilli, çoğunda Arapça da var.",
+        "İstanbul'da tasarımcı ve geliştirici. Önce grafik tasarım — kimlikler, kampanyalar, basılı işler, hareketli grafik, 3D ve fotoğraf — sonra iki markayı sıfırdan kurmaya geçen beş yıl ve artık web siteleri ve ürünler de; hepsini kendim tasarlayıp geliştiriyorum, çalıştıkları sunucuya kadar. İşlerimin çoğu çok dilli, çoğunda Arapça da var.",
     },
     about: {
       title: "Dijital bir zanaatkârım.",
