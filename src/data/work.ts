@@ -72,9 +72,18 @@ const COVERED = [
   "call-coaching",
 ];
 
-/* The system covers of the products and most sites say too much for a small card, so the index shows a
+/* The system covers of the products and sites say too much for a small card, so the index shows a
    plainer one (scripts/covers/card.cjs); the system cover still opens the page. */
-const CARDS = ["vuedent", "saphire-app", "call-coaching", "dentbazaar", "saphire-dent", "jouvence", "awab-design"];
+const CARDS = [
+  "vuedent",
+  "saphire-app",
+  "call-coaching",
+  "dentbazaar",
+  "saphire-dent",
+  "jouvence",
+  "awab-design",
+  "esteexpert",
+];
 
 const systemCover = (id: string, l: Locale): Img => ({
   img: `pagecover-${id}`,

@@ -122,6 +122,14 @@ module.exports = ({ W, C }) => ({
   },
   esteexpert: {
     bg: "#0e7c7b", ink: "#f2fbfa", soft: "rgba(242,251,250,.68)", accent: "#ffc163", wash: "rgba(255,193,99,.10)", shadow: 0.45, glow: 0.14,
+    card: {
+      glow: 0.16, shadow: 0.55,
+      pieces: [
+        { img: W + "site-esteexpert-calc.webp", x: 250, y: 190, w: 700, rot: -7 },
+        { phone: true, img: W + "site-esteexpert-mob-hero.webp", x: 1380, y: 1000, w: 330, rot: -7 },
+        { img: W + "site-esteexpert.webp", ar: 1.72, x: 808, y: 606, w: 1080 },
+      ],
+    },
     kicker: "Clinic site · 4 languages",
     head: ["Thirty treatments,", "six ways in"],
     nodes: [
