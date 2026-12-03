@@ -72,6 +72,10 @@ const COVERED = [
   "call-coaching",
 ];
 
+/* The system covers of the products and most sites say too much for a small card, so the index shows a
+   plainer one (scripts/covers/card.cjs); the system cover still opens the page. */
+const CARDS = ["vuedent", "saphire-app", "call-coaching", "dentbazaar", "saphire-dent", "jouvence", "awab-design"];
+
 const systemCover = (id: string, l: Locale): Img => ({
   img: `pagecover-${id}`,
   narrow: `cover-${id}`,
@@ -116,11 +120,13 @@ export const images: Record<string, { w: number; h: number; src: string; video?:
     ])
   ),
   "cs-app-lp-hero": { w: 2400, h: 1500, src: "/images/case-studies/saphire-app/lp-hero.webp" },
-  /* Card covers at the card's 4:3: the Behance covers recut, and for the products and sites, the parts of
-     each set out in order. */
+  /* Card covers at the card's 4:3: the Behance covers recut, and for the sites and products, the parts of
+     each set out in order (the cover the phone opens the page with, where CARDS gives the index its own). */
   ...Object.fromEntries(
     COVERED.map((id) => [`cover-${id}`, { w: 1616, h: 1212, src: `/work/cover-${id}.webp` }])
   ),
+  /* Those index cards, set like the brand covers: the screens on the brand colour, no words. */
+  ...Object.fromEntries(CARDS.map((id) => [`card-${id}`, { w: 1616, h: 1212, src: `/work/card-${id}.webp` }])),
   /* The same story, wide, opening each of those project pages. */
   ...Object.fromEntries(
     Object.keys(SYSTEM).map((id) => [`pagecover-${id}`, { w: 3168, h: 1440, src: `/work/pagecover-${id}.webp` }])
@@ -158,7 +164,10 @@ function fromStudy(
   };
 }
 
-const THUMBS: Record<string, string> = Object.fromEntries(COVERED.map((id) => [id, `cover-${id}`]));
+const THUMBS: Record<string, string> = Object.fromEntries([
+  ...COVERED.map((id) => [id, `cover-${id}`]),
+  ...CARDS.map((id) => [id, `card-${id}`]),
+]);
 
 /* The home page shows a selection, each row a brand, a campaign, picture or loop, and a site or
    product, then my own work. Every other project is on the More projects page (/work), in the order
