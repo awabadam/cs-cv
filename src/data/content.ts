@@ -207,7 +207,6 @@ export const companies: { name: string; logo?: string }[] = [
   { name: "Sequence Productions", logo: "sequence" },
   { name: "Tenchologya" },
   { name: "Boost Sudan", logo: "boost" },
-  { name: "icare-net" },
 ];
 
 export const clients: { name: string; logo?: string }[] = [
@@ -217,15 +216,20 @@ export const clients: { name: string; logo?: string }[] = [
   { name: "Bespoke Clinics", logo: "bespoke-clinics" },
   { name: "Omar Marketing", logo: "omar-marketing" },
   { name: "Blue Mesh", logo: "blue-mesh" },
-  { name: "Omega Implants" },
-  { name: "Prestij Emlak" },
+  { name: "Omega Implants", logo: "omega-implants" },
   { name: "TAKU", logo: "taku" },
   { name: "Ubuntu Taxi", logo: "ubuntu-taxi" },
   { name: "Chef's", logo: "chefs-burger" },
   { name: "Italy Pizza", logo: "italy-pizza" },
-  { name: "WATERBOY", logo: "waterboy" },
-  { name: "Promex" },
-  { name: "Pasgianos" },
+  { name: "Promex", logo: "promex" },
+  { name: "Pasgianos", logo: "pasgianos" },
+  { name: "Xpel", logo: "xpel" },
+  { name: "Hala 96 FM", logo: "hala-96fm" },
+  { name: "Halan", logo: "halan" },
+  { name: "Melad Charity Organization", logo: "mco" },
+  { name: "Byoot", logo: "byoot" },
+  { name: "Junior Photography", logo: "junior-photography" },
+  { name: "DoHia International", logo: "dohia" },
 ];
 
 /* The mark for each way to reach me, by its label. */
