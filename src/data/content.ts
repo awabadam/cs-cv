@@ -164,6 +164,7 @@ export const socialLinks = [
   { label: "GitHub", url: "https://github.com/awabadam", display: "awabadam" },
   { label: "Behance", url: "https://www.behance.net/awab-elkhalil", display: "awab-elkhalil" },
   { label: "Dribbble", url: "https://dribbble.com/awabadam", display: "awabadam" },
+  { label: "Layers", url: "https://layers.to/awabelkhalil", display: "awabelkhalil" },
   { label: "500px", url: "https://500px.com/p/AwabAdam", display: "AwabAdam" },
   { label: "Facebook", url: "https://facebook.com/awabeladam", display: "awabeladam" },
 ];
@@ -240,6 +241,7 @@ export const reachIcons: Record<string, string> = {
   GitHub: "github",
   Behance: "behance",
   Dribbble: "dribbble",
+  Layers: "layers",
   "500px": "500px",
   Facebook: "facebook",
 };
