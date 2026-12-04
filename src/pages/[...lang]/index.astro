@@ -33,7 +33,6 @@ const experience = localize(en, l);
 const expertise = localize(enSkills, l);
 
 const EMAIL = "awabe.adam@gmail.com";
-const PHONE = "+90 590 123 4567";
 
 const skills = [
   [tx.design, expertise.design],
@@ -46,11 +45,10 @@ const wall = [
 ] as const;
 
 /* Every other way to reach me, under the email: label, what is shown, the address (none for
-   the city). Each has a mark: a brand's own, or an outline for the phone, city and site. */
-const marks: Record<string, string> = { ...reachIcons, [tx.phone]: "phone", [tx.basedIn]: "pin", [tx.studioSite]: "globe" };
+   the city). Each has a mark: a brand's own, or an outline for the city and site. No phone
+   number: it is not published anywhere. */
+const marks: Record<string, string> = { ...reachIcons, [tx.basedIn]: "pin", [tx.studioSite]: "globe" };
 const reach: [string, string, string?][] = [
-  [tx.phone, PHONE, `tel:${PHONE.replaceAll(" ", "")}`],
-  ["WhatsApp", `wa.me/${PHONE.replace(/\D/g, "")}`, `https://wa.me/${PHONE.replace(/\D/g, "")}`],
   [tx.basedIn, tx.cityCountry],
   ["LinkedIn", "in/awab-adam", "https://www.linkedin.com/in/awab-adam"],
   [tx.studioSite, "awab.design", "https://awab.design"],
@@ -324,9 +322,9 @@ const loops = LOOPS.map((k) => ({ ...images[k], label: caps.get(k) ?? "" }));
         {EMAIL}
       </a>
       {/* A hairline row each on a phone (label, then the value at the far end), two columns
-          of them from a tablet, and on a wide screen four cells a row with the label over the
-          value and the arrow in the corner. */}
-      <ul class="lift mt-14 grid gap-x-6 border-t border-line sm:mt-20 sm:grid-cols-2 lg:grid-cols-4">
+          of them from a tablet, and on a wide screen five cells a row with the label over the
+          value and the arrow in the corner: ten cells, two even rows. */}
+      <ul class="lift mt-14 grid gap-x-6 border-t border-line sm:mt-20 sm:grid-cols-2 lg:grid-cols-5">
         {
           reach.map(([label, value, href]) => {
             const Tag = href ? "a" : "div";

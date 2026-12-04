@@ -13,7 +13,6 @@
 
 ## Contact
 - **Email:** awabe.adam@gmail.com
-- **Phone / WhatsApp:** +90 590 123 4567
 - **LinkedIn:** linkedin.com/in/awab-adam
 - **Portfolio:** awab.design
 - **Instagram:** @awabeladam
@@ -181,7 +180,7 @@ From the KB case-study draft — do not harden these without verification:
 - On a wide screen (xl) a project's text takes the narrower column and its facts spread over two columns in the wider one beside it. A case study's screens and diagrams sit in that wider column beside the section they belong to, and whichever side is shorter stays in view while the other scrolls; narrower, they follow their section.
 - Light and dark mode follow the system setting by default; the sun/moon button in the header flips to the other one, remembered per browser, and flipping back to the system's choice returns to following it.
 - The header lies flat across the top of the page; once the page scrolls it draws in to a floating frosted pill, clear of the top and sides. On a phone the section links fold away behind a Menu button, and the pill opens out into a card with them in large type. Language is a small menu (EN ▾) beside the theme button.
-- Below the work, the CV follows the same language as the top of the page: an uppercase two-tone statement opens About and Contact, the portrait sits beside the statement and the story told one city at a time, experience is numbered rows, skills are set large and run on, every other way to reach me (phone, WhatsApp, city, profiles) sits under the email in one even grid of hairline cells, and blocks of text float up as they scroll in.
+- Below the work, the CV follows the same language as the top of the page: an uppercase two-tone statement opens About and Contact, the portrait sits beside the statement and the story told one city at a time, experience is numbered rows, skills are set large and run on, every other way to reach me (city, profiles; no phone number) sits under the email in one even grid of hairline cells, and blocks of text float up as they scroll in.
 - The footer shows the time in Istanbul, large, beside London, New York, Dubai and Tokyo with their difference from Istanbul (set in the visitor's browser), and a link back to the top. A round back-to-top button also comes up in the corner once the page is a screen down, and steps aside at the footer.
 - English, Arabic and Turkish. The Arabic and Turkish text is machine-translated and needs a native read, especially the claims above and the Arabic spelling of the name (أواب الخليل). Case-study diagrams stay in English.
 - Favicon: an "AE" monogram, drawn from Switzer Bold (the site's earlier typeface) (public/icon.svg, favicon.ico, apple-icon.png), inverting with the system colour scheme.
