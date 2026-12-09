@@ -20,7 +20,7 @@ export type ArchiveProject = {
   kind: Kind[];
   cap: string;
   imgs: Img[];
-  /* Card image: the cover made of its pictures (scripts/covers/archive.cjs), in place of the first one. */
+  /* Card image: one of its pieces set as a cover (scripts/covers/single-archive.cjs), in place of the first one. */
   thumb?: string;
 };
 export type Era = { title: string; years: string; note: string | null; projects: ArchiveProject[] };

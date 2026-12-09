@@ -5,9 +5,8 @@ import type { ArchiveProject } from "@/data/archive";
 import { images, plain } from "@/data/work";
 import { localeOf, localized } from "@/i18n/ui";
 
-/* One project in the archive: its cover (its own pieces on a ground of its colour, made by
-   scripts/covers/archive.cjs) or, without one, its first picture whole in a 4:3 frame; then name, year
-   and a line on it. */
+/* One project in the archive: its cover (one of its pieces, made by scripts/covers/single-archive.cjs) or,
+   without one, its first picture whole in a 4:3 frame; then name, year and a line on it. */
 interface Props {
   project: ArchiveProject;
   sizes: string;

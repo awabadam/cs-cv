@@ -49,9 +49,8 @@ export type Project = {
 /* The order the filter chips take; their labels are in src/i18n/ui.ts. */
 const KINDS: Kind[] = ["brand", "web", "product", "campaign", "3d", "motion", "print", "photo"];
 
-/* Projects whose index card shows a composed cover (the brand assets arranged, untouched)
-   rather than a single work image. The sites and products from saphire-dent on had no Behance
-   cover; theirs are their own screens set out the same way. */
+/* Projects with a composed cover (the Behance covers recut to 4:3, and for the sites and products their
+   screens set out): the products' pages show it to a phone in place of the wide system cover. */
 const COVERED = [
   "ubuntu-taxi",
   "burger-chefs",
@@ -73,17 +72,36 @@ const COVERED = [
   "call-coaching",
 ];
 
-/* The system covers of the products and sites say too much for a small card, so the index shows a
-   plainer one (scripts/covers/card.cjs); the system cover still opens the page. */
+/* Every index card shows one strong element of its project, made by scripts/covers/single.cjs from
+   single-specs.json; the project page still opens on its own cover. Italy Pizza, Pasgianos and Motion keep
+   their cover picture or loop. */
 const CARDS = [
+  "saphire-dent-identity",
+  "saphire-dent",
+  "yasmina-beauty",
+  "bespoke-clinics",
+  "omega-implants",
+  "campaign-system",
+  "jouvence",
+  "esteexpert",
+  "omar-marketing",
+  "awab-design",
+  "dentbazaar",
+  "waterboy",
+  "taku",
+  "ubuntu-taxi",
+  "burger-chefs",
+  "blue-mesh",
+  "nenzo",
+  "early-logos",
+  "branded-equipment",
+  "key-visuals",
+  "boost",
+  "promex",
+  "sequence",
   "vuedent",
   "saphire-app",
   "call-coaching",
-  "dentbazaar",
-  "saphire-dent",
-  "jouvence",
-  "awab-design",
-  "esteexpert",
 ];
 
 const systemCover = (id: string, l: Locale): Img => ({
@@ -131,12 +149,12 @@ export const images: Record<string, { w: number; h: number; src: string; video?:
   ),
   "cs-app-lp-hero": { w: 2400, h: 1500, src: "/images/case-studies/saphire-app/lp-hero.webp" },
   /* Card covers at the card's 4:3: the Behance covers recut, and for the sites and products, the parts of
-     each set out in order (the cover the phone opens the page with, where CARDS gives the index its own). */
+     each set out in order (the cover the phone opens the page with). */
   ...Object.fromEntries(
     COVERED.map((id) => [`cover-${id}`, { w: 1616, h: 1212, src: `/work/cover-${id}.webp` }])
   ),
-  /* Those index cards, set like the brand covers: the screens on the brand colour, no words. */
-  ...Object.fromEntries(CARDS.map((id) => [`card-${id}`, { w: 1616, h: 1212, src: `/work/card-${id}.webp` }])),
+  /* The index cards: one element each (scripts/covers/single.cjs). */
+  ...Object.fromEntries(CARDS.map((id) => [`card-${id}`, { w: 1600, h: 1200, src: `/work/card-${id}.webp` }])),
   /* The same story, wide, opening each of those project pages. */
   ...Object.fromEntries(
     Object.keys(SYSTEM).map((id) => [`pagecover-${id}`, { w: 3168, h: 1440, src: `/work/pagecover-${id}.webp` }])
@@ -174,10 +192,7 @@ function fromStudy(
   };
 }
 
-const THUMBS: Record<string, string> = Object.fromEntries([
-  ...COVERED.map((id) => [id, `cover-${id}`]),
-  ...CARDS.map((id) => [id, `card-${id}`]),
-]);
+const THUMBS: Record<string, string> = Object.fromEntries(CARDS.map((id) => [id, `card-${id}`]));
 
 /* The home page shows a selection, each row a brand, a campaign, picture or loop, and a site or
    product, then my own work. Every other project is on the More projects page (/work), in the order
