@@ -10,6 +10,7 @@
 
 import data from "./work.json";
 import archive from "./archive.json";
+import { archiveProjects } from "./archive";
 import { caseStudies } from "./content";
 import { studies, type Study } from "./studies";
 import { narrowCovers as NARROW, systemCovers as SYSTEM } from "./covers";
@@ -199,6 +200,8 @@ const LEAD = [
   "awab-design",
   "dentbazaar",
 ];
+/* Known brands from the Khartoum years: first on the More projects page, and on top of the archive. */
+export const KNOWN = ["pasgianos", "italy-pizza"];
 
 /* Every project in index order, its text in one language. */
 function ordered(l: Locale): Source[] {
@@ -300,7 +303,8 @@ function ordered(l: Locale): Source[] {
         : [{ title, note: null, rows: [lead] }, ...p.sections];
     return { ...p, cover: systemCover(p.id, l), sections };
   };
-  const rank = (id: string) => (LEAD.includes(id) ? LEAD.indexOf(id) : LEAD.length);
+  const first = [...LEAD, ...KNOWN];
+  const rank = (id: string) => (first.includes(id) ? first.indexOf(id) : first.length);
   return [...products, ...list.map(site)]
     .sort((a, b) => rank(a.id) - rank(b.id))
     .map((p) => ({ ...p, study: st[p.id] }));
@@ -344,12 +348,17 @@ export function projectsFor(l: Locale): Project[] {
 }
 
 /* The disciplines a set of projects covers, in the order of the filter. */
-export const kindsOf = (list: Project[]) => KINDS.filter((k) => list.some((p) => p.kind.includes(k)));
+export const kindsOf = (list: { kind: Kind[] }[]) => KINDS.filter((k) => list.some((p) => p.kind.includes(k)));
 
-/* The home page's selection and the rest, each in index order. */
+/* The home page's selection and the rest, each in index order; total counts the archive too, for the
+   link to All work. */
 export const groupsFor = (l: Locale) => {
   const all = projectsFor(l);
-  return { lead: all.filter((p) => LEAD.includes(p.id)), more: all.filter((p) => !LEAD.includes(p.id)) };
+  return {
+    lead: all.filter((p) => LEAD.includes(p.id)),
+    more: all.filter((p) => !LEAD.includes(p.id)),
+    total: all.length + archiveProjects(l).length,
+  };
 };
 
 /* Plain text of a caption, for alt text and aria labels. */

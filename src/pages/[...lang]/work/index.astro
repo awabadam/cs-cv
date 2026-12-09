@@ -4,18 +4,29 @@ import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import Words from "@/components/Words.astro";
 import WorkGrid from "@/components/WorkGrid.astro";
-import { groupsFor } from "@/data/work";
+import { archiveProjects, KNOWN_ARCHIVE } from "@/data/archive";
+import { KNOWN, projectsFor } from "@/data/work";
 import { localized, locales, ui, type Locale } from "@/i18n/ui";
 import Base from "@/layouts/Base.astro";
 
-/* More projects at /work, /ar/work and /tr/work: the projects with a page of their own that the
-   home page leaves out, with chips to filter them, then the way on to the archive. */
+/* All work at /work, /ar/work and /tr/work: every project with a page of its own, in index order, the
+   known archive brands after the known full ones, then every other archive project, in one grid with
+   chips to filter it; then the way on to the archive by era. */
 export const getStaticPaths = (() =>
   locales.map((l) => ({ params: { lang: l === "en" ? undefined : l }, props: { l } }))) satisfies GetStaticPaths;
 
 const l: Locale = Astro.props.l;
 const tx = ui[l];
-const { more } = groupsFor(l);
+const full = projectsFor(l);
+const archive = archiveProjects(l);
+const at = full.findIndex((p) => p.id === KNOWN.at(-1)) + 1;
+const known = archive.filter((p) => KNOWN_ARCHIVE.includes(p.id));
+const projects = [
+  ...full.slice(0, at),
+  ...known,
+  ...full.slice(at),
+  ...archive.filter((p) => !KNOWN_ARCHIVE.includes(p.id)),
+];
 const title = tx.more.title.replace(/[,،]$/, "");
 ---
 
@@ -34,7 +45,7 @@ const title = tx.more.title.replace(/[,،]$/, "");
     </div>
 
     <section class="wrap" aria-label={title}>
-      <WorkGrid projects={more} title={tx.nav.work} chips />
+      <WorkGrid projects={projects} title={tx.nav.work} chips />
       <p class="label mt-16 border-t border-line pt-3">
         <a href={localized("/archive", l)} class="text-muted hover:text-fg">{tx.archive.link}</a>
       </p>

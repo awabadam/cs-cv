@@ -1,10 +1,12 @@
 ---
 import type { GetStaticPaths } from "astro";
 import ArchiveCard from "@/components/ArchiveCard.astro";
+import ProjectCard from "@/components/ProjectCard.astro";
 import SiteFooter from "@/components/SiteFooter.astro";
 import SiteHeader from "@/components/SiteHeader.astro";
 import Words from "@/components/Words.astro";
-import { archiveFor } from "@/data/archive";
+import { archiveFor, archiveProjects, KNOWN_ARCHIVE } from "@/data/archive";
+import { KNOWN, projectsFor } from "@/data/work";
 import { localized, locales, ui, type Locale } from "@/i18n/ui";
 import Base from "@/layouts/Base.astro";
 
@@ -19,6 +21,10 @@ const eras = archiveFor(l);
 /* Each era can be linked to by the first word of its English title: #university, #personal … */
 const anchors = archiveFor("en").map((e) => e.title.split(" ")[0].toLowerCase());
 const title = tx.archive.link.replace(/\s*[←→]$/, "");
+/* The known brands lead: the full projects as the cards of their pages, then the archive ones. */
+const known = KNOWN.map((id) => projectsFor(l).find((p) => p.id === id)!);
+const knownArchive = archiveProjects(l).filter((p) => KNOWN_ARCHIVE.includes(p.id));
+const knownSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw";
 const cardSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-width: 1280px) 33vw, 25vw";
 ---
 
@@ -35,6 +41,29 @@ const cardSizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, (max-widt
       </h1>
       <p class="mt-6 max-w-[62ch] text-muted">{tx.archive.intro}</p>
     </div>
+
+    <section id="known" class="wrap section scroll-mt-6" aria-labelledby="era-known">
+      <div class="head flex flex-wrap items-baseline gap-x-6 gap-y-2">
+        <h2 id="era-known">{tx.archive.known}</h2>
+        <p class="text-sm normal-case tracking-normal text-muted max-w-[80ch]">{tx.archive.knownNote}</p>
+      </div>
+      <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
+        {
+          known.map((p) => (
+            <li>
+              <ProjectCard project={p} sizes={knownSizes} />
+            </li>
+          ))
+        }
+        {
+          knownArchive.map((p) => (
+            <li>
+              <ArchiveCard project={p} sizes={knownSizes} />
+            </li>
+          ))
+        }
+      </ul>
+    </section>
 
     {
       eras.map((e, i) => (

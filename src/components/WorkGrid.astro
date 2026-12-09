@@ -1,12 +1,15 @@
 ---
+import ArchiveCard from "@/components/ArchiveCard.astro";
 import ProjectCard from "@/components/ProjectCard.astro";
+import type { ArchiveProject } from "@/data/archive";
 import { kindsOf, type Project } from "@/data/work";
 import { localeOf, ui } from "@/i18n/ui";
 
-/* A set of projects under a heading with their count. With chips, they filter it by discipline,
-   only those the set covers; the filter only hides cards. */
+/* A set of projects under a heading with their count, full projects and archive ones mixed, each with
+   its own card. With chips, they filter it by discipline, only those the set covers; the filter only
+   hides cards. */
 interface Props {
-  projects: Project[];
+  projects: (Project | ArchiveProject)[];
   title: string;
   id?: string;
   chips?: boolean;
@@ -15,6 +18,7 @@ const { projects, title, id, chips = false } = Astro.props;
 const l = localeOf(Astro.url);
 const tx = ui[l];
 const kinds = chips ? kindsOf(projects) : [];
+const sizes = "(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw";
 const chipClass =
   "shrink-0 whitespace-nowrap px-3 py-1.5 rounded-full border border-line transition-colors aria-pressed:bg-fg aria-pressed:text-bg aria-pressed:border-fg hover:border-fg";
 ---
@@ -48,7 +52,7 @@ const chipClass =
     {
       projects.map((p) => (
         <li data-kinds={p.kind.join(" ")}>
-          <ProjectCard project={p} sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+          {"imgs" in p ? <ArchiveCard project={p} sizes={sizes} /> : <ProjectCard project={p} sizes={sizes} />}
         </li>
       ))
     }

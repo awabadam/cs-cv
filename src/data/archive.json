@@ -1732,6 +1732,86 @@
       }
      ],
      "thumb": "ar-k55-0"
+    },
+    {
+     "id": "K-58",
+     "slug": "test-contracting-electromechanical-company-profile-and-letterhead",
+     "client": "TEST Contracting & Electromechanical",
+     "title": "Company profile and letterhead",
+     "year": "2019",
+     "kind": [
+      "print"
+     ],
+     "cap": "22-page company profile and a letterhead for an electromechanical contracting company in Khartoum",
+     "imgs": [
+      {
+       "img": "ar-k58-1",
+       "cap": "About page in black, white and yellow, with angular shapes"
+      },
+      {
+       "img": "ar-k58-2",
+       "cap": "Cover, set over a render of one of the company’s projects"
+      },
+      {
+       "img": "ar-k58-3",
+       "cap": "Vision and mission, each with its own icon"
+      },
+      {
+       "img": "ar-k58-4",
+       "cap": "Principles and philosophy"
+      },
+      {
+       "img": "ar-k58-5",
+       "cap": "Values, listed beside a column of folded triangles"
+      },
+      {
+       "img": "ar-k58-6",
+       "cap": "Technical services across two pages, with a strip of equipment photos"
+      },
+      {
+       "img": "ar-k58-7",
+       "cap": "Engineering management, the office and site sides of the work"
+      },
+      {
+       "img": "ar-k58-8",
+       "cap": "Letterhead with the company’s address in the footer"
+      }
+     ],
+     "thumb": "ar-k58-0"
+    },
+    {
+     "id": "K-61",
+     "slug": "vsf-germany-project-brochures",
+     "client": "VSF Germany",
+     "title": "Project brochures",
+     "year": "2019",
+     "kind": [
+      "print"
+     ],
+     "cap": "Five folded brochures for VSF Germany, each reporting one programme in South Kordofan or Blue Nile State",
+     "imgs": [
+      {
+       "img": "ar-k61-1",
+       "cap": "Agricultural support services, the outside with the cover on the right"
+      },
+      {
+       "img": "ar-k61-2",
+       "cap": "Inside the same brochure: project title, outcome and numbered achievements"
+      },
+      {
+       "img": "ar-k61-3",
+       "cap": "Livestock interventions, back panel and cover"
+      },
+      {
+       "img": "ar-k61-4",
+       "cap": "Back panels of all five, with the donor, location and dates"
+      },
+      {
+       "img": "ar-k61-5",
+       "cap": "Income generation, an inside panel on soil-block training"
+      }
+     ],
+     "thumb": "ar-k61-0"
     }
    ]
   },
@@ -3310,6 +3390,66 @@
    "h": 1121
   },
   "ar-m01-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k58-1": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-2": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-3": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-4": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-5": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-6": {
+   "w": 1600,
+   "h": 566
+  },
+  "ar-k58-7": {
+   "w": 1600,
+   "h": 1131
+  },
+  "ar-k58-8": {
+   "w": 1159,
+   "h": 1600
+  },
+  "ar-k61-1": {
+   "w": 1600,
+   "h": 1244
+  },
+  "ar-k61-2": {
+   "w": 1368,
+   "h": 1600
+  },
+  "ar-k61-3": {
+   "w": 1358,
+   "h": 1600
+  },
+  "ar-k61-4": {
+   "w": 1600,
+   "h": 732
+  },
+  "ar-k61-5": {
+   "w": 688,
+   "h": 1600
+  },
+  "ar-k58-0": {
+   "w": 1600,
+   "h": 1200
+  },
+  "ar-k61-0": {
    "w": 1600,
    "h": 1200
   }

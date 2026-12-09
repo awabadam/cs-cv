@@ -86,15 +86,19 @@ clip at `public/work/<key>.mp4` (720 px short side), with the webp as its poster
 site, as in the print portfolio: `lp-implant-03`, `lp-implant-07`, `lp-mobile2`, `ads-smile-more` (patient
 imagery). Sarı Dental is left off the site at the owner's request; it stays in the knowledge base.
 
-Order: a mix up front, each row of three a brand, a campaign, picture or loop, and a site or product, then
-everything else in the order of `work.json` (`LEAD` in `src/data/work.ts`; the "Project NN" numbers, the "Next"
-links on each project page and the cross-links follow it).
+Order: the home page shows a selection (`LEAD` in `src/data/work.ts`), each row of three a brand, a campaign,
+picture or loop, and a site or product, then my own products. The known brands of the Khartoum years (`KNOWN`)
+come next, then everything else in the order of `work.json`; the "Project NN" numbers, the "Next" links on each
+project page and the cross-links follow it.
 01 Saphire Dent Brand Identity · 02 Campaign System · 03 Saphire Dent Main Site · 04 Yasmina Beauty · 05 Motion ·
-06 Vuedent · 07 Bespoke Clinics · 08 Photography · 09 Jouvence · 10 Saphire Dent Patient App · 11 Omega Implants ·
-12 Key Visuals · 13 EsteExpert · 14 Call Coaching Platform · 15 Omar Marketing · 16 awab.design · 17 DentBazaar ·
-18 WATERBOY · 19 TAKU · 20 Ubuntu Taxi · 21 Chef's Burger & Crepe · 22 Blue Mesh · 23 Nenzo · 24 Early Logos ·
-25 Italy Pizza · 26 Branded Equipment. The grid opens on All; the filter chips run brand, web, product, campaign,
-3D, motion, print, photo. A motion cover loops on its index card too.
+06 Bespoke Clinics · 07 Jouvence · 08 Saphire Dent Patient App · 09 Omega Implants · 10 Key Visuals · 11 EsteExpert ·
+12 Call Coaching Platform · 13 Vuedent · 14 awab.design · 15 DentBazaar · 16 Pasgianos · 17 Italy Pizza · 18 Omar
+Marketing · 19 WATERBOY · 20 TAKU · 21 Ubuntu Taxi · 22 Chef's Burger & Crepe · 23 Blue Mesh · 24 Nenzo · 25 Early
+Logos · 26 Branded Equipment · 27 Boost · 28 Promex · 29 Sequence.
+All work (`/work`) shows everything: the 29 projects in that order, with the known archive brands (`KNOWN_ARCHIVE`
+in `src/data/archive.ts`: Hala 96 FM, La Taste) after Italy Pizza, then every other archive project, in one grid
+with filter chips. The archive (`/archive`) opens on the known brands, Pasgianos, Italy Pizza, Hala 96 FM and
+La Taste, then the eras. The filter chips run brand, web, product, campaign, 3D, motion, print, photo. A motion cover loops on its index card too.
 
 Vuedent, the call-coaching platform and the patient app have no board set; they are built from their case studies in
 `src/data/work.ts`. Their screens are HTML rebuilds with invented data (from the claude.ai artifacts), never
@@ -184,3 +188,9 @@ From the KB case-study draft — do not harden these without verification:
 - The footer shows the time in Istanbul, large, beside London, New York, Dubai and Tokyo with their difference from Istanbul (set in the visitor's browser), and a link back to the top. A round back-to-top button also comes up in the corner once the page is a screen down, and steps aside at the footer.
 - English, Arabic and Turkish. The Arabic and Turkish text is machine-translated and needs a native read, especially the claims above and the Arabic spelling of the name (أواب الخليل). Case-study diagrams stay in English.
 - Favicon: an "AE" monogram, drawn from Switzer Bold (the site's earlier typeface) (public/icon.svg, favicon.ico, apple-icon.png), inverting with the system colour scheme.
+
+Italy Pizza: Awab designed the packaging and the menus, not the logo. An agency redesigned the brand in 2018;
+the page credits it and shows no logo or identity work as Awab's (the identity presentation pages and the logo
+sketches stay off it). Pasgianos and Italy Pizza gained images in December 2026 from the Career Retrospective
+folders, under the archive's privacy rules (no faces, no private details); they were added to `work.json`
+directly, so `convert.py` in the archive source no longer matches them and should not be rerun against HEAD.

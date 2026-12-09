@@ -42,6 +42,8 @@ module.exports = {
   "K-47": { bg: "#1f2a44", layout: "pair", pieces: [I("k47-1"), I("k47-2")] },
   "K-50": { bg: "#2f9650", pieces: [I("k50-1"), I("k50-2"), I("k50-3"), I("k50-4")] },
   "K-55": { bg: "#f2901c", shadow: 0.32, pieces: [I("k55-1"), I("k55-4"), I("k55-2"), I("k55-3")] },
+  "K-58": { bg: "#f2c230", shadow: 0.4, pieces: [I("k58-2"), I("k58-1"), I("k58-4"), I("k58-7"), I("k58-5")] },
+  "K-61": { bg: "#b5243a", shadow: 0.4, pieces: [I("k61-1"), I("k61-3"), I("k61-2"), I("k61-5")] },
 
   // University
   "U-02": { bg: "#4b7a2b", pieces: [I("u02-2"), I("u02-1"), I("u02-3"), I("u02-4")] },

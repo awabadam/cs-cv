@@ -84,7 +84,8 @@ type Strings = {
   themes: { auto: string; light: string; dark: string };
   notFound: { title: string; heading: string; body: string; back: string };
   /* The archive of earlier work (/archive), and the link to it under the work index. */
-  archive: { link: string; back: string; title: string; muted: string; intro: string; description: string };
+  /* known: the row of known brands on top of the archive (KNOWN in src/data/work.ts, KNOWN_ARCHIVE in archive.ts). */
+  archive: { link: string; back: string; title: string; muted: string; intro: string; description: string; known: string; knownNote: string };
   more: { link: (n: number) => string; title: string; muted: string; intro: string; description: string };
 };
 
@@ -174,14 +175,16 @@ export const ui: Record<Locale, Strings> = {
       intro:
         "Six years in Khartoum, from university to the studio I co-founded: client work, agency work at Boost and work of my own. These are the smaller projects, a few pictures each; the bigger ones are under More projects.",
       description: "Earlier work by Awab Elkhalil from Khartoum, 2014–2020: logos, print, campaigns, 3D, motion and photography.",
+      known: "Known brands",
+      knownNote: "Pasgianos drinks, Italy Pizza, the Hala 96 FM radio station and La Taste, all from Khartoum.",
     },
     more: {
-      link: (n) => `More projects (${n}) →`,
-      title: "More projects,",
-      muted: "2017–2026.",
+      link: (n) => `All work (${n}) →`,
+      title: "All work,",
+      muted: "2014–2026.",
       intro:
-        "The other projects with a page of their own, from Khartoum and Istanbul. The smaller projects of 2014–2020 are in the archive, a few pictures each.",
-      description: "More projects by Awab Elkhalil, 2017–2026: brands, sites, campaigns, print and 3D for clients in Khartoum and Istanbul.",
+        "Everything I have made, in one place: the projects with a page of their own first, then the earlier work from Khartoum, 2014–2020, a few pictures each.",
+      description: "All work by Awab Elkhalil, 2014–2026: brands, sites, products, campaigns, print, motion, 3D and photography, from Khartoum and Istanbul.",
     },
     notFound: {
       title: "Nothing here",
@@ -276,14 +279,16 @@ export const ui: Record<Locale, Strings> = {
       intro:
         "ست سنوات في الخرطوم، من الجامعة إلى الاستوديو الذي شاركت في تأسيسه: أعمال للعملاء، وأعمال في وكالة Boost، وأعمال خاصة بي. هنا المشاريع الأصغر ببضع صور لكل منها؛ أما الأكبر ففي «مشاريع أخرى».",
       description: "أعمال سابقة لأواب الخليل من الخرطوم، 2014–2020: شعارات ومطبوعات وحملات وتصميم ثلاثي الأبعاد وموشن وتصوير.",
+      known: "علامات معروفة",
+      knownNote: "مشروبات Pasgianos وItaly Pizza وإذاعة Hala 96 FM وLa Taste، كلها من الخرطوم.",
     },
     more: {
-      link: (n) => `مشاريع أخرى (${n}) ←`,
-      title: "مشاريع أخرى،",
-      muted: "2017–2026.",
+      link: (n) => `كل الأعمال (${n}) ←`,
+      title: "كل الأعمال،",
+      muted: "2014–2026.",
       intro:
-        "بقية المشاريع التي لها صفحاتها الخاصة، من الخرطوم وإسطنبول. المشاريع الأصغر من 2014–2020 في الأرشيف، ببضع صور لكل منها.",
-      description: "مشاريع أخرى لأواب الخليل، 2017–2026: هويات ومواقع وحملات ومطبوعات وتصميم ثلاثي الأبعاد لعملاء في الخرطوم وإسطنبول.",
+        "كل ما صنعته في مكان واحد: المشاريع التي لها صفحاتها الخاصة أولا، ثم الأعمال الأقدم من الخرطوم، 2014–2020، ببضع صور لكل منها.",
+      description: "كل أعمال أواب الخليل، 2014–2026: هويات ومواقع ومنتجات وحملات ومطبوعات وموشن وتصميم ثلاثي الأبعاد وتصوير، من الخرطوم وإسطنبول.",
     },
     notFound: {
       title: "لا شيء هنا",
@@ -378,14 +383,16 @@ export const ui: Record<Locale, Strings> = {
       intro:
         "Hartum'da altı yıl, üniversiteden kurucu ortağı olduğum stüdyoya: müşteri işleri, Boost ajansındaki işler ve kendi çalışmalarım. Burada küçük projeler var, her biri birkaç görselle; büyükler Diğer projeler sayfasında.",
       description: "Awab Elkhalil'in Hartum'daki önceki işleri, 2014–2020: logolar, basılı işler, kampanyalar, 3D, hareketli grafik ve fotoğraf.",
+      known: "Bilinen markalar",
+      knownNote: "Pasgianos içecekleri, Italy Pizza, Hala 96 FM radyosu ve La Taste, hepsi Hartum'dan.",
     },
     more: {
-      link: (n) => `Diğer projeler (${n}) →`,
-      title: "Diğer projeler,",
-      muted: "2017–2026.",
+      link: (n) => `Tüm işler (${n}) →`,
+      title: "Tüm işler,",
+      muted: "2014–2026.",
       intro:
-        "Kendi sayfası olan diğer projeler, Hartum ve İstanbul'dan. 2014–2020 arasının küçük projeleri arşivde, her biri birkaç görselle.",
-      description: "Awab Elkhalil'in diğer projeleri, 2017–2026: Hartum ve İstanbul'daki müşteriler için marka, web sitesi, kampanya, basılı iş ve 3D.",
+        "Yaptığım her şey tek bir yerde: önce kendi sayfası olan projeler, ardından Hartum'daki ilk işlerim, 2014–2020, her biri birkaç görselle.",
+      description: "Awab Elkhalil'in tüm işleri, 2014–2026: Hartum ve İstanbul'dan marka, web sitesi, ürün, kampanya, basılı iş, hareketli grafik, 3D ve fotoğraf.",
     },
     notFound: {
       title: "Burada bir şey yok",

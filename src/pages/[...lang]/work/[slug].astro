@@ -94,7 +94,7 @@ const share = cover && (await getImage({ src: asset(cover.src), width: Math.min(
     <nav class="wrap section" aria-label={tx.moreWork}>
       <div class="head flex items-baseline justify-between">
         <h2>{tx.next}</h2>
-        <a href={localized("/work", l)} class="text-muted hover:text-fg">{tx.more.link(groupsFor(l).more.length)}</a>
+        <a href={localized("/work", l)} class="text-muted hover:text-fg">{tx.more.link(groupsFor(l).total)}</a>
       </div>
       <ul class="grid gap-x-5 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
         {

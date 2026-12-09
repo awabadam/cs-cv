@@ -2782,6 +2782,16 @@
       ],
       [
        {
+        "img": "kh-options",
+        "cap": "Logo options 1 and 2: in the second, the three dots sit level"
+       },
+       {
+        "img": "kh-white",
+        "cap": "White version on Khafd red"
+       }
+      ],
+      [
+       {
         "img": "kh-app-login",
         "cap": "Mobile sign-in"
        },
@@ -2808,6 +2818,10 @@
        {
         "img": "kh-card-white",
         "cap": "Card front in white"
+       },
+       {
+        "img": "kh-card-photo",
+        "cap": "Card front with a photo band"
        },
        {
         "img": "kh-card-back",
@@ -2847,16 +2861,16 @@
   {
    "id": "italy-pizza",
    "client": "Italy Pizza",
-   "title": "Rebrand & Menu System",
+   "title": "Packaging & Menu System",
    "year": "2017–2020",
    "sector": "Restaurant, Khartoum",
    "disciplines": [
+    "Packaging",
     "Print menu",
     "Social menu",
     "Arabic / English"
    ],
    "kind": [
-    "brand",
     "print",
     "campaign",
     "motion"
@@ -2883,29 +2897,29 @@
      "source": "sampled"
     }
    ],
-   "summary": "A new identity, delivery mark and packaging for a Khartoum pizza restaurant, carried into a bilingual trifold menu and social plates.",
+   "summary": "Packaging, menus, stickers and ads for a pizza and broast restaurant in Khartoum, in Arabic and English.",
    "copy": [
     {
      "lead": "The brief.",
-     "text": "Italy Pizza & Broast is a pizza and broasted-chicken restaurant in Khartoum with its own delivery line, 2613. My first jobs for it used the earlier running-man logo: a short logo reveal in 2017 and a wide counter ad in 2018. Then came a new identity and packaging, and later a menu that had to live in two places: folded in a customer’s hands, and scrolling past them on a phone."
+     "text": "Italy Pizza & Broast is a pizza and broasted-chicken restaurant in Khartoum with its own delivery line, 2613. In 2018 an agency redesigned the brand, and did a great job of it; I took it on from there and designed the packaging and the menus. The logo is the agency’s, not mine. Before the redesign, my jobs for the restaurant were a short animation of its earlier running-man logo in 2017 and a wide counter ad in 2018."
     },
     {
-     "lead": "The rebrand.",
-     "text": "I presented the new identity in October 2018: a hand-lettered ITALY PIZZA wordmark whose A is a pizza slice, a small Italian-flag mark, a palette of yellow, black, red and green, and a bilingual slogan. I gave the 2613 delivery line its own mark, then carried the system onto a range of takeaway boxes and a set of menu-board stickers."
+     "lead": "The packaging.",
+     "text": "In November 2018 I drew the takeaway range as print-ready dielines: pizza, meal and family boxes in six colourways, covered in a pattern of pizza slices, with the flag stripe over the lid and the 2613 mark on the side, and a set of menu-board stickers to match."
     },
     {
      "lead": "The menus.",
-     "text": "I designed six cover options, then set the printed trifold — full range, both languages on one sheet, priced. Then I rebuilt it for social: twenty square plates, one per category, each produced twice — Arabic and English — so the feed could speak to either customer without a translated screenshot."
+     "text": "I set a black two-sided menu first, then six cover options and a printed trifold in 2019 — full range, both languages on one sheet, priced. Then I rebuilt it for social: twenty square plates, one per category, each produced twice — Arabic and English — so the feed could speak to either customer without a translated screenshot. Roll-up and narrow banners followed in 2020."
     },
     {
      "lead": "The result.",
-     "text": "The slice wordmark, the slogan and the 2613 mark run through the boxes, the printed menu and the 2020 social plates. The menu holds its prices and its appetite appeal at trifold scale and at thumbnail scale, in two languages."
+     "text": "The boxes, the printed menu and the 2020 social plates share one look. The menu holds its prices and its appetite appeal at trifold scale and at thumbnail scale, in two languages."
     }
    ],
    "facts": [
     {
      "k": "Deliverables",
-     "v": "Logo reveal · counter ad · identity and delivery mark · packaging range · menu-board stickers · menu covers · printed trifold menu · 20 social plates"
+     "v": "Logo animation · counter ads · packaging range · menu-board stickers · black menu · menu covers · printed trifold menu · 20 social plates · banners"
     },
     {
      "k": "Languages",
@@ -2922,13 +2936,13 @@
    ],
    "link": null,
    "cover": {
-    "img": "pizza-trifold",
-    "cap": "The printed trifold"
+    "img": "pzx-counter-2",
+    "cap": "Counter ad: a meal, the 2613 hotline and the social handles, 2018"
    },
    "sections": [
     {
-     "title": "Before the Rebrand",
-     "note": "Early work around the restaurant's earlier running-man ITALY logo: a short logo reveal in 2017, and two directions for a wide 8×4 counter ad in August 2018, both built around the 2613 delivery line. “ايطالي طعم ياخدك بعيداً” means Italy: a taste that takes you far; “إتصل الآن” means call now.",
+     "title": "Early Work",
+     "note": "Work with the restaurant's earlier running-man ITALY logo: a short logo reveal in 2017, and two directions for a wide 8×4 counter ad in August 2018, both built around the 2613 delivery line. “ايطالي طعم ياخدك بعيداً” means Italy: a taste that takes you far; “إتصل الآن” means call now.",
      "rows": [
       [
        {
@@ -2939,47 +2953,7 @@
       [
        {
         "img": "pzx-counter-1",
-        "cap": "Counter ad, option 1: the hotline over flying toppings"
-       },
-       {
-        "img": "pzx-counter-2",
-        "cap": "Counter ad, option 2: meal, hotline and social handles"
-       }
-      ]
-     ]
-    },
-    {
-     "title": "A New Identity",
-     "note": "Presented in October 2018 as “Option 1”. The A in ITALY is a pizza slice, a small Italian-flag mark sits under the wordmark, and the palette is yellow, black, red and green. The slogan “طعم.. يأخذك بعيدا” (ta‘m.. ya’khudhak ba‘īdan) means a taste that takes you far, and the English version is A taste that takes you there. The 2613 delivery line got its own mark: a rider on a scooter.",
-     "rows": [
-      [
-       {
-        "img": "pzx-sign",
-        "cap": "Round shop sign, from the presentation"
-       },
-       {
-        "img": "pzx-logo-build",
-        "cap": "How the logo is built: the A as a pizza slice, the flag colours, the free space"
-       }
-      ],
-      [
-       {
-        "img": "pzx-palette",
-        "cap": "The logo on each brand colour, and the palette"
-       },
-       {
-        "img": "pzx-delivery",
-        "cap": "The 2613 delivery mark and its tags in three colours"
-       }
-      ],
-      [
-       {
-        "img": "pzx-aframe",
-        "cap": "A-frame board with the slogan in Arabic and English"
-       },
-       {
-        "img": "pzx-poster",
-        "cap": "Wall poster mock-up"
+        "cap": "Counter ad, option 1: the hotline over flying toppings; option 2 opens this page"
        }
       ]
      ]
@@ -3010,12 +2984,48 @@
       ],
       [
        {
+        "img": "pzx-pizza-box-stripes",
+        "cap": "Pizza box, option one of two, with diagonal flag stripes"
+       },
+       {
+        "img": "pzx-family-box-charcoal",
+        "cap": "Super family box dieline, charcoal version"
+       }
+      ],
+      [
+       {
         "img": "pzx-sticker-strips",
         "cap": "Menu-board sticker; “وجبة إستربس” (wajbat istrips) means strips meal"
        },
        {
         "img": "pzx-sticker-logo",
-        "cap": "Menu-board sticker with the new logo"
+        "cap": "Menu-board sticker with the logo"
+       },
+       {
+        "img": "pzx-sticker-zinger",
+        "cap": "Menu-board sticker; “زينجر سوبريم” (zinger subrim) is Zinger Supreme"
+       },
+       {
+        "img": "pzx-sticker-sandwich",
+        "cap": "Photo sticker from the same set"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "The Black Menu",
+     "note": "A black two-sided menu, first set in October 2018 and shown here as updated in July 2019, before the 2019 trifold. Arabic and English names share each line, with a price per size.",
+     "rows": [
+      [
+       {
+        "img": "pzx-black-menu-1",
+        "cap": "Face 1: calzones, appetizers, desserts, juices and the cover panel"
+       }
+      ],
+      [
+       {
+        "img": "pzx-black-menu-2",
+        "cap": "Face 2: classic pizza, upgrades and toppings, sandwiches, meals and extras"
        }
       ]
      ]
@@ -3086,6 +3096,36 @@
        {
         "img": "pizza-en-juice",
         "cap": "Juices"
+       }
+      ],
+      [
+       {
+        "img": "pzx-menu-plate",
+        "cap": "Cover plate for the social menu; “المنيو” (al-minyu) means the menu"
+       },
+       {
+        "img": "pzx-upgrade-post",
+        "cap": "Upgrades and toppings plate"
+       }
+      ]
+     ]
+    },
+    {
+     "title": "Banners",
+     "note": "Two roll-up banners, and two narrower banners from a 2020 file of ads in the same style. “بيتزا و بروست في نفس المكان” means pizza and broast in the same place; “مكان البيتزا المفضل لديك” means your favourite pizza place.",
+     "rows": [
+      [
+       {
+        "img": "pzx-rollup-broast",
+        "cap": "Roll-up banner: Better Broast at ITALY"
+       },
+       {
+        "img": "pzx-rollup-fresh",
+        "cap": "Roll-up banner for fresh juices"
+       },
+       {
+        "img": "pzx-banners",
+        "cap": "Two narrow banners: pizza and broast, and your favourite pizza place"
        }
       ]
      ]
@@ -3508,8 +3548,8 @@
    ],
    "link": null,
    "cover": {
-    "img": "pas-cover",
-    "cap": "The ad visual: the cap flies off in a red splash and the label peels away into particles"
+    "img": "pas-red-glow",
+    "cap": "The 330 ml bottle against a red glow, February 2018"
    },
    "sections": [
     {
@@ -3518,8 +3558,18 @@
      "rows": [
       [
        {
+        "img": "pas-cover",
+        "cap": "The ad visual: the cap flies off in a red splash and the label peels away into particles"
+       }
+      ],
+      [
+       {
         "img": "pas-ad-unwrap",
         "cap": "Early render for the ad: the label unwinding from the bottle"
+       },
+       {
+        "img": "pas-ad-splash",
+        "cap": "Early render with the red splash and the whole label"
        },
        {
         "img": "pas-ad-breakup",
@@ -3528,15 +3578,9 @@
       ],
       [
        {
-        "img": "pas-red-glow",
-        "cap": "The 330 ml bottle against a red glow, February 2018"
-       },
-       {
         "img": "pas-two-sizes",
         "cap": "Small and large bottles on blue-grey, May 2018"
-       }
-      ],
-      [
+       },
        {
         "img": "pas-three-sizes",
         "cap": "Three bottle sizes"
@@ -3548,6 +3592,24 @@
        {
         "img": "pas-glass",
         "cap": "A glass etched with the shield and the Arabic name, بزيانوس"
+       }
+      ],
+      [
+       {
+        "img": "pas-label-close",
+        "cap": "Low-angle close-up on the label and shield, February 2018"
+       },
+       {
+        "stack": [
+         {
+          "img": "pas-front-back",
+          "cap": "Front and back of the 330 ml bottle on a grey studio floor, February 2018"
+         },
+         {
+          "img": "pas-living-room",
+          "cap": "The same pair composited into a room by a window"
+         }
+        ]
        }
       ]
      ]
@@ -3574,6 +3636,24 @@
          {
           "img": "pas-forat-lemon",
           "cap": "The same pose in green, for lemon"
+         }
+        ]
+       }
+      ],
+      [
+       {
+        "img": "pas-aseel-upright",
+        "cap": "Aseel pear upright on light grey, November 2018"
+       },
+       {
+        "stack": [
+         {
+          "img": "pas-cap-clear",
+          "cap": "The cap-off pose with clear water, September 2018"
+         },
+         {
+          "img": "pas-cap-orange",
+          "cap": "The same pose with orange liquid"
          }
         ]
        }
@@ -3634,7 +3714,7 @@
     },
     {
      "title": "Product Photography",
-     "note": "A studio shoot of Forat and Aseel bottles in November 2018, backlit or rim-lit on a reflective black surface. Six frames were retouched; three of them are here, with one unretouched frame.",
+     "note": "A studio shoot of Forat and Aseel bottles in two sizes on 3 and 5 November 2018, backlit or rim-lit on a reflective black surface against white, blue, green and black backdrops. Six frames were retouched; five of them are here, with unretouched frames and one frame that shows the lighting.",
      "rows": [
       [
        {
@@ -3652,6 +3732,38 @@
        {
         "img": "pas-photo-dark",
         "cap": "Forat orange rim-lit on black, unretouched"
+       }
+      ],
+      [
+       {
+        "img": "pas-photo-orange-small",
+        "cap": "Small Forat orange bottle on white, retouched"
+       },
+       {
+        "img": "pas-photo-lemon-small",
+        "cap": "Small Forat lemon bottle on green, retouched"
+       },
+       {
+        "img": "pas-photo-lemon-blue",
+        "cap": "Forat lemon backlit against blue (“ليمون” means lemon)"
+       }
+      ],
+      [
+       {
+        "img": "pas-photo-setup",
+        "cap": "A light panel held over a small Forat orange bottle, left in the frame"
+       },
+       {
+        "img": "pas-photo-lemon-glow",
+        "cap": "Small Forat lemon bottle glowing on black"
+       },
+       {
+        "img": "pas-photo-pear",
+        "cap": "Aseel pear rim-lit on black (“كمثرى” means pear)"
+       },
+       {
+        "img": "pas-photo-pineapple",
+        "cap": "Aseel pineapple backlit on white, the label in silhouette"
        }
       ]
      ]
@@ -5592,6 +5704,118 @@
   "ubx-brand": {
    "w": 1000,
    "h": 1000
+  },
+  "pas-ad-splash": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-label-close": {
+   "w": 1080,
+   "h": 1920
+  },
+  "pas-front-back": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-living-room": {
+   "w": 1920,
+   "h": 1080
+  },
+  "pas-aseel-upright": {
+   "w": 1125,
+   "h": 2000
+  },
+  "pas-cap-clear": {
+   "w": 1500,
+   "h": 1080
+  },
+  "pas-cap-orange": {
+   "w": 1500,
+   "h": 1080
+  },
+  "pas-photo-orange-small": {
+   "w": 1221,
+   "h": 2000
+  },
+  "pas-photo-lemon-small": {
+   "w": 1260,
+   "h": 2000
+  },
+  "pas-photo-lemon-blue": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pas-photo-setup": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pas-photo-lemon-glow": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pas-photo-pear": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pas-photo-pineapple": {
+   "w": 1333,
+   "h": 2000
+  },
+  "pzx-pizza-box-stripes": {
+   "w": 1307,
+   "h": 1191
+  },
+  "pzx-family-box-charcoal": {
+   "w": 1533,
+   "h": 1500
+  },
+  "pzx-sticker-zinger": {
+   "w": 955,
+   "h": 1989
+  },
+  "pzx-sticker-sandwich": {
+   "w": 955,
+   "h": 1989
+  },
+  "pzx-black-menu-1": {
+   "w": 2000,
+   "h": 779
+  },
+  "pzx-black-menu-2": {
+   "w": 2000,
+   "h": 779
+  },
+  "pzx-menu-plate": {
+   "w": 1000,
+   "h": 1000
+  },
+  "pzx-upgrade-post": {
+   "w": 942,
+   "h": 942
+  },
+  "pzx-rollup-broast": {
+   "w": 796,
+   "h": 2000
+  },
+  "pzx-rollup-fresh": {
+   "w": 799,
+   "h": 2000
+  },
+  "pzx-banners": {
+   "w": 502,
+   "h": 942
+  },
+  "kh-options": {
+   "w": 986,
+   "h": 414
+  },
+  "kh-white": {
+   "w": 2000,
+   "h": 840
+  },
+  "kh-card-photo": {
+   "w": 1013,
+   "h": 638
   }
  }
 }

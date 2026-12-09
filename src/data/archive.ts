@@ -31,3 +31,6 @@ export const archiveFor = (l: Locale): Era[] => localize(data.eras as Era[], l);
 export const archiveProjects = (l: Locale) =>
   archiveFor(l).flatMap((e) => e.projects.map((p) => ({ ...p, era: e.title })));
 
+/* Known brands among them, shown again beside the full projects of KNOWN (src/data/work.ts): on top of
+   the archive and after those on All work. */
+export const KNOWN_ARCHIVE = ["B-08", "K-55"];
