@@ -88,6 +88,16 @@ export const expertise = {
 
 export const caseStudies = [
   {
+    slug: "plum-store",
+    number: "V",
+    headline: "What Is Left for the Shop to Design",
+    subtitle: "Plum Store",
+    description:
+      "A concept for a fictional kids’ clothing shop in Dublin: what the shop still designs when an AI assistant approves and pays in its own app. The receipt and order page, cancelling and returns, a store admin that shows each check on its own, held orders, a dispute screen, and the checkout underneath.",
+    category: "Product Design · Concept",
+    year: "2026",
+  },
+  {
     slug: "saphire-dent",
     number: "IV",
     headline: "From the Logo to the Lead",

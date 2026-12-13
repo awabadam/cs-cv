@@ -22,6 +22,58 @@ export type Study = {
 };
 
 export const studies: Record<string, Study> = {
+  "plum-store": {
+    number: "V",
+    title: "What Is Left for the Shop to Design",
+    subtitle: "Plum Store",
+    category: "Product Design · Concept",
+    year: "2026",
+    role: "Product designer",
+    url: "https://www.behance.net/gallery/259896241/When-an-AI-buys-what-is-left-for-the-shop-to-design",
+    facts: [
+      { label: "Type", value: "Concept. No users, no live data" },
+      { label: "Timeline", value: "December 2026 · self-initiated" },
+      { label: "Brands", value: "Plum Store, Orbit and Lumen are fictional" },
+      { label: "Made", value: "10 buyer and 5 admin screens, a five-check model, and the checkout underneath" },
+      { label: "Images", value: "Scenes, product shots and logo images are AI-generated (Nano Banana, Dec 2026)" },
+      { label: "AI assistance", value: "Claude (Anthropic) helped draft the copy and build the pages. The decisions are mine" },
+    ],
+    stats: [
+      { value: "17%", label: "of European AI users use AI at checkout (Deloitte Netherlands, July 2026)" },
+      {
+        value: "31%",
+        label: "open to leaving the final purchase to AI, against 47% not willing (Deloitte Netherlands, July 2026; base not stated)",
+      },
+      {
+        value: "19%",
+        label: "of US shoppers who abandoned a checkout didn’t trust the site with their card (Baymard Institute, updated Oct 2026)",
+      },
+    ],
+    quote: "Design what the shop controls, and say plainly what it doesn’t.",
+    lede: "Plum Store is a fictional kids’ clothing shop in Dublin. I designed what it still owns when an assistant buys. Assistants approve and pay in their own app, and the shop still owns everything after. So I followed one order, designed what the shop controls, and labelled what it doesn’t.",
+    sections: [
+      {
+        heading: "The Yes Moved Out of the Shop",
+        body: "Shoppers are starting to let assistants pay. ChatGPT Wallet (US only, November 2026) confirms with Face ID or a fingerprint, then sends shoppers to the merchant for everything after. Approval and spending limits now live in the assistant’s app. In this study the assistants are Orbit and Lumen, both fictional.",
+      },
+      {
+        heading: "One Order, Start to Finish",
+        body: "The study follows order EU-20418, from approval to free returns. After the yes, the shop is the source of truth: the receipt comes from Plum Store and names the assistant that placed the order, Plum Store keeps the order page, and the shopper can cancel from the receipt until it ships.",
+      },
+      {
+        heading: "There Is No Single Verified Flag",
+        body: "Up to five checks come from four parties, and only one of them ties a person to the cart. So the store team sees each check on its own: a normal order, plus a channel tag and a Verification column. “Not provided” isn’t “failed”. Every status is an icon plus a word, never colour alone (WCAG 2.2, 1.4.1).",
+      },
+      {
+        heading: "Hold, Don’t Block",
+        body: "With no signed approval, a first order over €100 waits for a person. When a charge is disputed, the shop sends evidence and the card issuer decides; card networks haven’t said how they weigh a signed approval. Six calls came out of it: design what the shop controls, the receipt comes from the shop, “not provided” isn’t “failed”, hold, don’t block, cancel until it ships, and never colour alone. Four of them have a cost.",
+      },
+      {
+        heading: "The Checkout Underneath",
+        body: "Under all of it is the checkout the shop still runs: guest checkout, a running total, and a bank timeout you can resend, with ten edge states from a declined card to Reduce Transparency. The project started as a checkout UI and became a question of responsibility.",
+      },
+    ],
+  },
   "saphire-dent": {
     number: "IV",
     title: "From the Logo to the Lead",

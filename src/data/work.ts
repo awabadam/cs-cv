@@ -148,6 +148,31 @@ export const images: Record<string, { w: number; h: number; src: string; video?:
     ])
   ),
   "cs-app-lp-hero": { w: 2400, h: 1500, src: "/images/case-studies/saphire-app/lp-hero.webp" },
+  /* Plum Store: the concept's shots as exported from the case study, and its screens playing. */
+  ...Object.fromEntries(
+    (
+      [
+        ["cover", 1800],
+        ["final-work", 1800],
+        ["normal-order", 1800],
+        ["didnt-place", 1800],
+        ["order-held", 2391],
+        ["five-checks", 1800],
+        ["dispute", 2160],
+        ["checkout-main", 1800],
+        ["checkout-edges", 2248],
+        ["a11y-spec", 2357],
+        ["brand", 1800],
+      ] as const
+    ).map(([k, h]) => [`cs-ps-${k}`, { w: 2400, h, src: `/images/case-studies/plum-store/${k}.webp` }])
+  ),
+  "cs-ps-card": { w: 920, h: 690, src: "/images/case-studies/plum-store/card.webp" },
+  ...Object.fromEntries(
+    ["normal-order", "didnt-place", "checkout-main", "checkout-edges"].map((k) => [
+      `ps-${k}`,
+      { w: 1600, h: 1200, src: `/work/ps-${k}.webp`, video: `/work/ps-${k}.mp4` },
+    ])
+  ),
   /* Card covers at the card's 4:3: the Behance covers recut, and for the sites and products, the parts of
      each set out in order (the cover the phone opens the page with). */
   ...Object.fromEntries(
@@ -223,6 +248,58 @@ function ordered(l: Locale): Source[] {
   const st = localize(studies, l);
   const list = [...localize(data.projects as unknown as Source[], l)];
   const products = [
+    {
+      ...fromStudy(l, st, "plum-store", ["product"], { img: "cs-ps-cover", cap: t("Plum Store, a fictional kids’ clothing shop in Dublin", l) }, [
+        {
+          title: t("The buyer", l),
+          note: t(
+            "A concept: no users, no live data. Plum Store, Orbit and Lumen are fictional; scenes, product shots and logo images are AI-generated.",
+            l
+          ),
+          rows: [
+            [{ img: "cs-ps-final-work", cap: t("10 buyer and 5 admin screens, a five-check model, and the checkout underneath", l) }],
+            [
+              { img: "cs-ps-normal-order", cap: t("The normal order: Plum Store sends the receipt and keeps the order page", l) },
+              { img: "cs-ps-didnt-place", cap: t("“I didn’t place this order”: cancel from the receipt, before it ships", l) },
+            ],
+            [
+              { img: "ps-normal-order", cap: t("The normal order, playing", l) },
+              { img: "ps-didnt-place", cap: t("Cancelling from the receipt, playing", l) },
+            ],
+          ],
+        },
+        {
+          title: t("The store team", l),
+          note: null,
+          rows: [
+            [
+              { img: "cs-ps-order-held", cap: t("Order held for review: no signed approval, so a first order over €100 waits for a person", l) },
+              { img: "cs-ps-five-checks", cap: t("One badge against five checks from four parties; only one ties a person to the cart", l) },
+            ],
+            [{ img: "cs-ps-dispute", cap: t("A dispute: the shop sends evidence, the card issuer decides", l) }],
+          ],
+        },
+        {
+          title: t("The checkout underneath", l),
+          note: null,
+          rows: [
+            [
+              { img: "cs-ps-checkout-main", cap: t("Guest checkout, a running total, and a bank timeout you can resend", l) },
+              { img: "cs-ps-checkout-edges", cap: t("Ten edge states, from a declined card to Reduce Transparency", l) },
+            ],
+            [
+              { img: "ps-checkout-main", cap: t("The checkout, start to finish, playing", l) },
+              { img: "ps-checkout-edges", cap: t("The edge states, playing", l) },
+            ],
+            [
+              { img: "cs-ps-a11y-spec", cap: t("Accessibility spec for a declined card: the numbers are the WCAG 2.2 criteria it was checked against", l) },
+              { img: "cs-ps-brand", cap: t("Plum Store: a soft mark in fuchsia and butter", l) },
+            ],
+          ],
+        },
+      ]),
+      thumb: "cs-ps-card",
+    },
     fromStudy(
       l,
       st,
@@ -347,7 +424,7 @@ export function projectsFor(l: Locale): Project[] {
   const list = ordered(l).map((p) => ({
     ...p,
     num: NUM[p.id],
-    thumb: THUMBS[p.id],
+    thumb: THUMBS[p.id] ?? p.thumb,
     copy: p.copy.map((c) => ({ ...c, text: relink(c.text, l) })),
     cover: p.cover && relinkImg(p.cover),
     sections: p.sections.map((s) => ({
