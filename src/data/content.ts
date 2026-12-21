@@ -98,6 +98,26 @@ export const caseStudies = [
     year: "2026",
   },
   {
+    slug: "ferah-ux",
+    number: "VI",
+    headline: "What a Clinic Owes a Patient After the Flight Home",
+    subtitle: "Ferah · UX",
+    description:
+      "A concept for a fictional dental clinic in Istanbul: desk research, an audit of 16 products, Turkish rules, patient journeys, user flows, a service blueprint and a test plan, around what a clinic owes a patient after they fly home.",
+    category: "UX Research & Service Design · Concept",
+    year: "2026",
+  },
+  {
+    slug: "ferah-ui",
+    number: "VII",
+    headline: "One Visual System in English and Arabic",
+    subtitle: "Ferah · UI",
+    description:
+      "The UI half of the Ferah concept: a patient app in English and Arabic, a Turkish sample and an 11-screen clinic dashboard on one monochrome design system, where blue only marks your turn.",
+    category: "UI & Design System · Concept",
+    year: "2026",
+  },
+  {
     slug: "saphire-dent",
     number: "IV",
     headline: "From the Logo to the Lead",

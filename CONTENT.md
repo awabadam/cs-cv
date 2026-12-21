@@ -143,6 +143,8 @@ Numbered in the order the grid shows them (the numerals are data only, not rende
 | VI | `jouvence` | Jouvence Medical Aesthetic | Web Design & Development | 2025 – 2026 |
 | VII | `esteexpert` | EsteExpert Clinic | Web Design & Development | 2026 |
 | VIII | `omar-marketing` | Omar Marketing | Web & Motion | 2026 |
+| VI | `ferah-ux` | Ferah · UX (concept) | UX Research & Service Design · Concept | 2026 |
+| VII | `ferah-ui` | Ferah · UI (concept) | UI & Design System · Concept | 2026 |
 
 Each renders under the work on `/work/<slug>`. `/case-studies/<slug>` redirects there (308).
 
@@ -194,3 +196,9 @@ the page credits it and shows no logo or identity work as Awab's (the identity p
 sketches stay off it). Pasgianos and Italy Pizza gained images in December 2026 from the Career Retrospective
 folders, under the archive's privacy rules (no faces, no private details); they were added to `work.json`
 directly, so `convert.py` in the archive source no longer matches them and should not be rerun against HEAD.
+
+Ferah (December 2026) is a self-initiated concept in two projects, UX and UI, built like Plum Store from their
+studies (`ferah-ux`, `ferah-ui` in `studies.ts`). Boards are the Behance exports at 2400 x 1500; the two loops
+(`public/work/fe-*.mp4`) are 3D renders of the real screens. Ferah, its patients and staff are fictional and all values
+are example data; scenes are AI-generated with the real screens placed on them. The audit numbers on the UX page come
+from the project's own audit of 16 public products (13 Dec 2026). Text is English only for now.

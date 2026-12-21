@@ -74,6 +74,102 @@ export const studies: Record<string, Study> = {
       },
     ],
   },
+  "ferah-ux": {
+    number: "VI",
+    title: "What a Clinic Owes a Patient After the Flight Home",
+    subtitle: "Ferah · UX",
+    category: "UX Research & Service Design · Concept",
+    year: "2026",
+    role: "Product designer",
+    facts: [
+      { label: "Type", value: "Concept. Desk research only, no users tested yet" },
+      { label: "Timeline", value: "December 2026 · self-initiated" },
+      { label: "People", value: "Ferah, Hannah Price, Noura Al-Qahtani and the clinic team are fictional" },
+      { label: "Made", value: "An audit of 16 products, journeys, user flows, a service blueprint, rules and a test plan" },
+      { label: "Not yet reviewed", value: "250 Arabic strings, 6 Turkish screens and 39 clinical statements" },
+      { label: "Images", value: "The opening room photo is AI-generated" },
+      { label: "AI assistance", value: "Claude (Anthropic) helped draft the copy, make the scene and build the pages. The decisions are mine" },
+    ],
+    stats: [
+      { value: "0 of 7", label: "clinics and marketplaces showed a plan or consent before travel (my audit of 16 public products, December 2026)" },
+      { value: "1", label: "product handed over records for the patient’s dentist at home" },
+      { value: "1 of 16", label: "products had Arabic done fully" },
+    ],
+    quote: "Products are strongest at the first contact and weakest at the written commitment before travel and the care after the patient flies home.",
+    lede: "Ferah is a fictional dental clinic in Şişli, Istanbul, for people who live in the city and people who fly in from the UK, Europe and the Gulf. I asked one question: what does a clinic owe a patient after they fly home? The answer shaped a patient app in English and Arabic and the staff dashboard behind it. This half is the research and the structure; the screens are in the UI half.",
+    sections: [
+      {
+        heading: "The Two Thin Ends",
+        body: "I audited 16 public products: Istanbul clinic sites, marketplaces, local booking sites and staff software. They handle the first contact well. Two stages are thin. Before travel, 0 of the 7 clinics and marketplaces where it applies showed a plan or consent document, and prices were mostly “from” ranges. After the flight home, “remote support” usually had no channel, hours or escalation path, and only one product handed over records for the patient’s dentist at home. Arabic was present in 7 of 16 and done fully in one.",
+      },
+      {
+        heading: "A Plan You Can Hold",
+        body: "Hannah, a fictional patient from Leeds, can look around first: two screens to the app as a guest, down from fifteen. “Get a plan” asks each question when it is needed, names the dentist who reviews her photos and says when they reply. The plan is a trip timeline with the price beside each trip, versioned when her X-rays change it, with the deposit and refund terms and a plain consent explainer before she pays or signs.",
+      },
+      {
+        heading: "After the Flight Home",
+        body: "At home she has a named dentist, a reply time, a day 3 check-in and records she can hand on. “Something feels wrong” is always on Home and leads with the reply promise, four working hours, which is Ferah’s own aim and not a rule. The dental chart never mirrors, and sharing it with her dentist at home is her choice.",
+      },
+      {
+        heading: "Where You Live Decides What You See",
+        body: "Turkish rules limit prices and testimonials in promotion aimed at local residents, so the second screen asks where you live. Someone in Türkiye sees the same app without prices or reviews; Ferah takes the cautious reading.",
+      },
+      {
+        heading: "Behind the Screens",
+        body: "The service blueprint ties each patient screen to the staff work and the clinic system behind it. Ferah plugs into the clinic’s existing CRM, practice software and ERP and owns only the gap between them. Nothing about a guest enters the CRM until they send photos or save their progress to send a message.",
+      },
+      {
+        heading: "Not Tested Yet",
+        body: "None of this has met a patient. The test plan is written: two usability sessions, one before treatment and one after, interviews with 5 patients and 1 or 2 staff, 20 minutes each with written consent, and three reads before anything ships, by native Arabic and Turkish readers and one dentist.",
+      },
+    ],
+  },
+  "ferah-ui": {
+    number: "VII",
+    title: "One Visual System in English and Arabic",
+    subtitle: "Ferah · UI",
+    category: "UI & Design System · Concept",
+    year: "2026",
+    role: "Product designer",
+    facts: [
+      { label: "Type", value: "Concept. No users tested yet" },
+      { label: "Timeline", value: "December 2026 · self-initiated" },
+      { label: "Made", value: "46 app screens in English, 27 in Arabic, 6 in Turkish and 11 dashboard screens on one design system, Ferah Mono" },
+      { label: "Data", value: "Names, prices, reviews and dashboard values are example data" },
+      { label: "Images", value: "Lifestyle scenes are AI-generated (Magnific and Gemini); the screens on them are the real design. The printed plan and the two loops are 3D renders of the real screens" },
+      { label: "Credits", value: "Tooth outlines by dododentist.com · Photos: Unsplash (Anna Berdnik, benjamin lehman) · Dashboard patterns inspired by Bdentist by Nina on Behance" },
+      { label: "AI assistance", value: "Claude (Anthropic) helped draft the copy, make the scenes and build the pages. The decisions are mine" },
+    ],
+    stats: [
+      { value: "46", label: "patient app screens in English" },
+      { value: "27", label: "in Arabic, mirrored, with Western digits" },
+      { value: "11", label: "clinic dashboard screens on the same system" },
+    ],
+    quote: "Blue means it’s your turn. Everything else is black, grey and white.",
+    lede: "The UI half of Ferah, a fictional dental clinic in Şişli, Istanbul: a patient app in English and Arabic, a Turkish resident sample, and a clinic dashboard, all on one monochrome design system, Ferah Mono. Black, greys and white cards keep the screens quiet so the one colour can do its job.",
+    sections: [
+      {
+        heading: "One Colour, One Job",
+        body: "Blue marks your turn and links, and nothing else. Today’s task sits in the single blue panel; every other surface is black, grey or white. Status is shown by fill, stroke or pattern as well as colour, so it still reads for people who can’t tell colours apart.",
+      },
+      {
+        heading: "Mirrored, Except the Chart",
+        body: "The 27 Arabic screens mirror the layout, keep Western digits and put the currency last. The wording stays neutral until the patient signs up, then the app speaks to her in the feminine. One thing never mirrors: the dental chart is drawn as you face the patient, so her left stays left in every language.",
+      },
+      {
+        heading: "The Plan as a Trip Timeline",
+        body: "The plan is laid out as trips: what happens on each, what it costs beside it, and the healing time at home between them, set by the dentist. Each version says what changed after the X-rays and needs the patient’s approval before it replaces the last.",
+      },
+      {
+        heading: "Who Replies, and When",
+        body: "“Something feels wrong” leads with who replies and how soon, shows the clinic hours in both time zones, and says what to do outside them. The same promise runs through the clinic side: every message in the aftercare inbox shows how long it has waited, and in which language.",
+      },
+      {
+        heading: "The Clinic Side",
+        body: "Eleven dashboard screens keep the app’s promises: six morning questions on Today, every patient in one table with their journey rail, the aftercare inbox, and a five-surface clinical chart in FDI notation.",
+      },
+    ],
+  },
   "saphire-dent": {
     number: "IV",
     title: "From the Logo to the Lead",

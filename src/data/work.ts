@@ -173,6 +173,27 @@ export const images: Record<string, { w: number; h: number; src: string; video?:
       { w: 1600, h: 1200, src: `/work/ps-${k}.webp`, video: `/work/ps-${k}.mp4` },
     ])
   ),
+  /* Ferah: the two concept case studies' boards, as exported for Behance, and two loops of the real screens. */
+  ...Object.fromEntries(
+    [
+      "cover", "overview", "audit", "mindmap", "problem-map", "journey", "ia", "browse-first", "flows", "blueprint",
+      "loop", "systems", "rules", "test-plan",
+    ].map((k) => [`cs-fx-${k}`, { w: 2400, h: 1500, src: `/images/case-studies/ferah-ux/${k}.webp` }])
+  ),
+  ...Object.fromEntries(
+    [
+      "cover", "final-work", "bento", "screen-wall", "anno-home", "dossier", "print-plan", "anno-plan", "ferry", "street",
+      "bathroom", "anno-wrong", "duo", "riyadh", "diptych", "clinic", "patients", "charting",
+    ].map((k) => [`cs-fi-${k}`, { w: 2400, h: 1500, src: `/images/case-studies/ferah-ui/${k}.webp` }])
+  ),
+  "cs-fx-card": { w: 920, h: 690, src: "/images/case-studies/ferah-ux/card.webp" },
+  "cs-fi-card": { w: 920, h: 690, src: "/images/case-studies/ferah-ui/card.webp" },
+  ...Object.fromEntries(
+    ["phone-home", "laptop-today"].map((k) => [
+      `fe-${k}`,
+      { w: 1280, h: 720, src: `/work/fe-${k}.webp`, video: `/work/fe-${k}.mp4` },
+    ])
+  ),
   /* Card covers at the card's 4:3: the Behance covers recut, and for the sites and products, the parts of
      each set out in order (the cover the phone opens the page with). */
   ...Object.fromEntries(
@@ -299,6 +320,114 @@ function ordered(l: Locale): Source[] {
         },
       ]),
       thumb: "cs-ps-card",
+    },
+    {
+      ...fromStudy(l, st, "ferah-ux", ["product"], { img: "cs-fx-cover", cap: t("Ferah, a fictional dental clinic in Şişli, Istanbul", l) }, [
+        {
+          title: t("The research", l),
+          note: t(
+            "A concept: desk research only, no users tested yet. Ferah, its patients and the clinic team are fictional; prices, reviews and dashboard values are example data. The opening room photo is AI-generated.",
+            l
+          ),
+          rows: [
+            [{ img: "cs-fx-overview", cap: t("What Ferah solves for patients and clinics", l) }],
+            [
+              { img: "cs-fx-audit", cap: t("Strong at first contact. Weakest before travel and at home.", l) },
+              { img: "cs-fx-problem-map", cap: t("How every patient and clinic problem maps to the product", l) },
+            ],
+            [{ img: "cs-fx-mindmap", cap: t("Everything Ferah has to hold together, on one map", l) }],
+          ],
+        },
+        {
+          title: t("The patient", l),
+          note: null,
+          rows: [
+            [{ img: "cs-fx-journey", cap: t("Hannah’s five stages, where trust breaks, and what Ferah gives", l) }],
+            [
+              { img: "cs-fx-ia", cap: t("Information architecture: 46 patient screens in 4 tabs", l) },
+              { img: "cs-fx-browse-first", cap: t("From 15 screens before Home to 2", l) },
+            ],
+            [{ img: "cs-fx-flows", cap: t("Two patient flows, one shared clinic workflow", l) }],
+          ],
+        },
+        {
+          title: t("The clinic", l),
+          note: null,
+          rows: [
+            [{ img: "cs-fx-blueprint", cap: t("Frontstage screens backed by backstage staff and clinic systems", l) }],
+            [
+              { img: "cs-fx-loop", cap: t("From the patient’s day 3 check-in to the clinic inbox", l) },
+              { img: "cs-fx-systems", cap: t("Ferah plugs into existing clinic software and owns only the gap", l) },
+            ],
+            [
+              { img: "cs-fx-rules", cap: t("Where you live decides what you see: Turkish rules as UX logic", l) },
+              { img: "cs-fx-test-plan", cap: t("The test plan is written and ready to run", l) },
+            ],
+          ],
+        },
+      ]),
+      thumb: "cs-fx-card",
+    },
+    {
+      ...fromStudy(l, st, "ferah-ui", ["product"], { img: "cs-fi-cover", cap: t("Home after the visit, in a patient’s hands", l) }, [
+        {
+          title: t("The system", l),
+          note: t(
+            "A concept: names, prices, reviews and dashboard values are example data. Scenes are AI-generated with the real screens placed on them; the printed plan and the loops are 3D renders of the real screens.",
+            l
+          ),
+          rows: [
+            [{ img: "cs-fi-final-work", cap: t("A patient app and a clinic dashboard on one design system", l) }],
+            [
+              { img: "cs-fi-bento", cap: t("One visual system across English, Arabic and staff tools", l) },
+              { img: "cs-fi-screen-wall", cap: t("One rhythm across three languages", l) },
+            ],
+          ],
+        },
+        {
+          title: t("The patient app", l),
+          note: null,
+          rows: [
+            [
+              { img: "cs-fi-anno-home", cap: t("Blue marks your turn and links. Everything else is black and grey.", l) },
+              { img: "fe-phone-home", cap: t("Home after the visit, playing", l) },
+            ],
+            [
+              { img: "cs-fi-dossier", cap: t("A written plan with trips and price, before anyone books a flight", l) },
+              { img: "cs-fi-print-plan", cap: t("A plan you can hold, on screen and on paper", l) },
+            ],
+            [{ img: "cs-fi-anno-plan", cap: t("The plan is a trip timeline, with each trip’s cost beside it", l) }],
+            [
+              { img: "cs-fi-ferry", cap: t("Morning schedule, named coordinator, and nervous handover switch", l) },
+              { img: "cs-fi-street", cap: t("Hours, metro and transfers, before you book", l) },
+            ],
+            [
+              { img: "cs-fi-bathroom", cap: t("Day 3 at home: a photo in daylight and three quick taps", l) },
+              { img: "cs-fi-anno-wrong", cap: t("Who replies, and when, comes before anything else", l) },
+            ],
+            [
+              { img: "cs-fi-duo", cap: t("27 screens in Arabic: mirrored layout, Western digits, currency last", l) },
+              { img: "cs-fi-riyadh", cap: t("Neutral before sign-up, feminine once she joins", l) },
+            ],
+          ],
+        },
+        {
+          title: t("The clinic", l),
+          note: null,
+          rows: [
+            [{ img: "cs-fi-diptych", cap: t("A morning check-in in Leeds lands in the Şişli clinic inbox", l) }],
+            [
+              { img: "cs-fi-clinic", cap: t("Six morning questions, one card each", l) },
+              { img: "fe-laptop-today", cap: t("The clinic’s Today, playing", l) },
+            ],
+            [
+              { img: "cs-fi-patients", cap: t("Every patient in one table", l) },
+              { img: "cs-fi-charting", cap: t("Five-surface clinical odontogram, never mirrored in Arabic", l) },
+            ],
+          ],
+        },
+      ]),
+      thumb: "cs-fi-card",
     },
     fromStudy(
       l,
