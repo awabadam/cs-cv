@@ -6,7 +6,7 @@
 ## Identity
 - **Full name:** Awab Elsheilkh Adam Elkhalil
 - **Title on site:** Designer & Developer
-- **Current positioning:** Designer and developer: a decade of graphic design (identity, campaigns, print, motion, 3D, photography) and now websites and products, designed and built end to end. The site shows the whole range side by side rather than leading with any one discipline. Multilingual, mostly with Arabic. The job titles in the experience stay the real ones.
+- **Current positioning:** Designer and developer: graphic design (identity, campaigns, print, motion, 3D, photography) and now websites and products, designed and built end to end. The site shows the whole range side by side rather than leading with any one discipline. Multilingual, mostly with Arabic. The job titles in the experience stay the real ones. Don't state years of experience ("a decade", "10 years") in the intro or bios: the dated timeline shows it.
 - **Location:** Istanbul, Türkiye — open to relocation and remote
 - **Languages:** Arabic (Native), English (Full Professional), Turkish (Working)
 - **Education:** B.A. Graphic Design — The Future University, Khartoum, 2014–2018
